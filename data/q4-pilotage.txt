@@ -1,0 +1,391 @@
+@instances 1 | IH2EF, Conseil d'administration
+? Combien de membres compte le CA d'un collège de 550 élèves sans SEGPA ?
++ 24
+- 14
+- 30
+- 36
+> 24 membres sous 600 élèves sans SEGPA. 30 pour les lycées, les collèges de 600 élèves et plus et ceux qui ont une SEGPA.
+
+@instances 1 | IH2EF, Conseil d'administration
+? Comment est composé le CA ?
++ Un tiers administration et collectivités, un tiers personnels, un tiers parents et élèves
+- La moitié d'enseignants élus, la moitié de parents d'élèves et de délégués élèves
+- Un tiers d'enseignants, un tiers de parents d'élèves, un tiers de délégués élèves
+- Des représentants de la seule collectivité de rattachement et de l'autorité académique
+> C'est le principe tripartite. Les personnalités qualifiées sont comptées dans le premier tiers.
+
+@instances 1 | IH2EF, Conseil d'administration
+? Quel est le délai de convocation du CA ?
++ 8 jours, réduit à 1 jour en urgence
+- 5 jours, réduit à 2 jours en urgence
+- 10 jours, sans exception possible
+- 15 jours, réduit à 3 jours en urgence
+> Depuis le décret du 21 décembre 2020. L'ancien délai de 10 jours traîne dans de vieux documents.
+
+@instances 2 | IH2EF, Conseil d'administration
+? Le quorum du CA n'est pas atteint. Que fais-tu ?
++ Je convoque une nouvelle réunion, 8 à 15 jours plus tard
+- Je tiens la séance, les votes étant valables
+- Je demande des pouvoirs aux absents
+- Je décide seul de tous les points
+> 3 jours en urgence. Le conseil délibère alors valablement quel que soit le nombre de présents. Il n'existe pas de procuration au CA. Le quorum s'apprécie en début de séance.
+
+@instances 1 | IH2EF, Conseil d'administration
+? Combien de séances ordinaires le CA tient-il au minimum chaque année ?
++ 3
+- 1
+- 6
+- 10
+> Une séance extraordinaire peut être demandée par le recteur, la collectivité, le chef d'établissement ou la moitié au moins des membres.
+
+@instances 2 | IH2EF, Conseil d'administration ; code de l'éducation R421-20
+? Sur quels sujets le CA prend-il une décision, et non un simple avis ?
++ Le règlement intérieur
++ Le projet d'établissement
++ Le budget et le compte financier
++ L'emploi des dotations horaires
+- Le choix des manuels scolaires
+- La création ou la suppression d'une option
+> Pour les manuels et les sections ou options, il donne un avis. L'ouverture d'une option relève de l'autorité académique.
+
+@instances 2 | IH2EF, Conseil d'administration
+? Associe chaque type d'acte à son délai d'exécution.
+~ Acte budgétaire => 30 jours après transmission
+~ Acte transmis à l'autorité académique => 15 jours après transmission
+~ Acte non soumis à transmission => Dès sa publication
+> Transmission par Dém'Act. Le contrôle de légalité est exercé par la DSDEN pour les collèges et par le rectorat pour les lycées.
+
+@instances 2 | Décret n° 2020-1632 du 21 décembre 2020
+? La commission permanente est obligatoire dans tous les EPLE.
+F
+> Depuis le décret de 2020, le CA décide de sa création et des compétences qu'il lui délègue. Elle prépare les travaux du CA.
+
+@instances 1 | Code de l'éducation L421-5
+? Quel est le rôle du conseil pédagogique ?
++ Favoriser la concertation et préparer la partie pédagogique du projet d'établissement
+- Voter la répartition de la dotation horaire entre les disciplines et les niveaux
+- Prononcer les mesures de responsabilisation proposées par les professeurs
+- Évaluer les enseignants, en lien avec les corps d'inspection
+> Présidé par le chef d'établissement : au moins un professeur principal par niveau, un professeur par champ disciplinaire et un CPE. C'est ton premier levier de leadership pédagogique.
+
+@instances 1 | Instances de la vie des élèves
+? Associe chaque instance à son périmètre.
+~ CVC => Vie collégienne
+~ CVL => Vie lycéenne dans l'établissement
+~ CAVL => Vie lycéenne dans l'académie
+~ MDL => Association gérée par les lycéens
+> Au lycée, le CVL se réunit avant chaque CA. Les élus lycéens sont dix, choisis par tous les élèves. Le CVC existe depuis 2016.
+
+@instances 1 | Code de l'éducation L401-4
+? Qui préside conjointement le conseil école-collège ?
++ Le principal et l'IEN de circonscription
+- Le maire et le principal
+- Le DASEN et un directeur d'école
+- Deux enseignants élus
+> Au moins deux réunions par an et un programme d'actions soumis au CA du collège et aux conseils d'école. Objet central : la continuité des apprentissages au cycle 3.
+
+@instances 2 | Conseil de classe
+? Quelles affirmations sur le conseil de classe sont exactes ?
++ Il est présidé par le chef d'établissement ou son représentant
++ Il se réunit au moins trois fois par an
++ Il comprend deux délégués des élèves et deux des parents
+- Il vote les sanctions disciplinaires
+- Il décide de l'affectation des élèves
+> Il examine la vie de la classe, le suivi des acquis et émet des propositions d'orientation. Dans un établissement en semestres, l'organisation peut être adaptée dans le cadre de l'autonomie.
+
+@instances 2 | Association sportive et FSE
+? Qui préside l'association sportive de l'établissement ?
++ Le chef d'établissement
+- Un professeur d'EPS élu
+- Un parent d'élève
+- Un élu du département
+> Elle est obligatoire dans chaque EPLE et affiliée à l'UNSS. Le foyer socio-éducatif (FSE), lui, est une association loi 1901 indépendante, que le chef d'établissement ne préside pas.
+
+@instances 3 | Mini-cas
+? Au CA, un élu dépose une motion contre la baisse de la DHG. Quelle est la conduite la plus juste ?
++ La laisser s'exprimer dans le cadre des vœux du CA, garder la neutralité et la transmettre
+- Refuser tout débat sur ce sujet, car il porte sur une décision politique
+- La signer avec les élus, pour montrer sa solidarité avec les équipes
+- Suspendre la séance et la reporter après la fin de la contestation
+> Le CA peut adopter des vœux sur les questions intéressant la vie de l'établissement. En tant que représentant de l'État, tu expliques la décision et tu ne prends pas part à la contestation.
+
+@rh 1 | Décret n° 2014-940 du 20 août 2014
+? Associe chaque corps à son service hebdomadaire.
+~ Professeur certifié => 18 heures
+~ Professeur agrégé => 15 heures
+~ Professeur documentaliste => 30 h + 6 h
+~ Professeur des écoles en SEGPA => 21 heures
+> Le décret d'août 2014 fixe obligations de service et missions. Missions liées au service : préparation, suivi des élèves, travail en équipe, relations avec les parents.
+
+@rh 2 | Décret n° 2014-940
+? Combien d'heures supplémentaires annuelles peut-on imposer à un enseignant à temps complet ?
++ 2 heures par semaine
+- Aucune
+- 1 heure par semaine
+- 4 heures par semaine
+> Dans l'intérêt du service et sauf raison de santé. Au-delà, il faut l'accord de l'intéressé.
+
+@rh 1 | PPCR
+? Combien de rendez-vous de carrière jalonnent le parcours d'un enseignant ?
++ 3
+- 1
+- 5
+- Un par an
+> Ils se situent aux 6e, 8e et 9e échelons de la classe normale. Dans le second degré : inspection, entretien avec l'inspecteur, puis entretien avec le chef d'établissement.
+
+@rh 2 | PPCR
+? Quelle est la contribution du chef d'établissement au rendez-vous de carrière d'un professeur certifié ?
++ Un entretien et une évaluation de compétences, avec l'inspecteur
+- L'attribution d'une note administrative chiffrée sur quarante
+- La décision finale sur l'avancement d'échelon du professeur
+- Un simple avis oral, transmis sur demande de l'inspecteur
+> L'appréciation finale est arrêtée par le recteur. La « note administrative » a disparu avec le PPCR.
+
+@rh 1 | CGFP, L134-1 et suivants
+? Un professeur est menacé par un parent. Qui accorde la protection fonctionnelle ?
++ Le recteur
+- Le chef d'établissement
+- Le maire
+- Le tribunal administratif
+> Le chef d'établissement accompagne : écoute, rapport, aide à la plainte, signalement, transmission rapide de la demande. La circulaire de rentrée 2026 demande de la déclencher sans délai.
+
+@rh 1 | Droit de grève
+? Dans le second degré, un enseignant doit déclarer son intention de faire grève 48 heures à l'avance.
+F
+> Cette obligation ne concerne que le premier degré. Tu peux inviter à se signaler pour organiser l'accueil, sans l'exiger. Le service non fait entraîne une retenue d'un trentième par jour.
+
+@rh 2 | Remplacement de courte durée
+? Que recouvre le RCD ?
++ Le remplacement des absences de moins de quinze jours, organisé dans l'établissement
+- Le remplacement par des TZR des congés de longue maladie, géré par le rectorat
+- Le recrutement par le département de contractuels pour les postes restés vacants
+- Le rattrapage obligatoire des cours perdus, organisé pendant les petites vacances
+> Un plan annuel est présenté au CA. Moyens : Pacte, HSE, ressources pédagogiques (Program'cours est ouvert à tous les collèges depuis 2026). Les absences longues relèvent du rectorat.
+
+@rh 2 | Pacte enseignant
+? Quelles affirmations sur le Pacte enseignant sont exactes ?
++ Il repose sur le volontariat
++ Il rémunère des missions complémentaires par parts
+- Il est obligatoire pour les professeurs principaux
+- Il remplace la prime d'attractivité
+> Une part vaut 1 250 € bruts. Dans le second degré, le remplacement de courte durée correspond à 18 heures par part. L'attribution se discute au conseil pédagogique et se présente au CA.
+
+@rh 1 | Personnels de l'EPLE
+? Associe chaque personnel à son autorité hiérarchique ou employeur.
+~ Agents d'entretien d'un collège => Département
+~ Enseignants => État, recteur
+~ AED => L'EPLE qui les recrute
+> Le chef d'établissement a autorité sur l'ensemble des personnels affectés ou mis à disposition (R421-10). Des AED en CDI peuvent relever du rectorat.
+
+@rh 2 | Santé et sécurité au travail
+? Associe chaque document à son objet.
+~ DUERP => Évaluation des risques professionnels
+~ RSST => Observations des agents sur la sécurité
+~ Registre de danger grave et imminent => Exercice du droit de retrait
+> Le DUERP est mis à jour régulièrement et sert à bâtir le programme de prévention. Appui : l'assistant de prévention.
+
+@rh 2 | Corps d'inspection
+? Associe chaque inspecteur à son champ.
+~ IA-IPR => Second degré, discipline ou vie scolaire
+~ IEN-ET/EG => Voie professionnelle
+~ IEN de circonscription => Premier degré
+> L'IA-IPR Établissements et vie scolaire (EVS) est un interlocuteur privilégié de la direction. Beaucoup d'académies désignent un inspecteur référent par établissement.
+
+@rh 3 | Mini-cas
+? Un enseignant expérimenté multiplie les conflits et les retards. Remets les étapes dans l'ordre.
+1. Recueillir des faits précis et datés
+2. Le recevoir en entretien et écouter ses explications
+3. Fixer des attentes écrites et proposer un accompagnement
+4. Faire un point à la date prévue
+5. Saisir l'autorité académique si rien ne change
+> Appuis : RH de proximité, inspecteur, médecine de prévention, PsyRH. Le respect de la personne et la trace écrite vont ensemble. La sanction relève de l'autorité hiérarchique.
+
+@rh 2 | RH
+? Qu'est-ce que la RH de proximité ?
++ Un conseil personnalisé et confidentiel aux agents, au plus près du terrain
+- Une délégation au maire du recrutement des personnels contractuels
+- Un service de paie installé dans chaque établissement scolaire
+- Une inspection administrative menée par des chefs d'établissement
+> Un conseiller RH de proximité reçoit les personnels : mobilité, évolution, difficultés. C'est aussi un appui pour les chefs d'établissement.
+
+@peda 1 | Loi du 26 juillet 2019 ; Conseil d'évaluation de l'école
+? À quel rythme un établissement est-il évalué ?
++ Tous les 5 ans environ
+- Une fois par an
+- Tous les 2 ans environ
+- Tous les 10 ans environ
+> Autoévaluation, évaluation externe par une équipe de pairs et d'inspecteurs, puis rapport. Le but est l'amélioration, pas le contrôle ni le classement.
+
+@peda 1 | Schéma ministériel, évaluation des établissements
+? Remets dans l'ordre la démarche stratégique de l'établissement.
+1. Autoévaluation
+2. Évaluation externe
+3. Rapport final et axes stratégiques
+4. Projet d'établissement
+5. Contrat d'objectifs
+6. Suivi et bilan annuel devant le CA
+> Cette chaîne donne une colonne vertébrale à toute piste d'action : l'action part du diagnostic et revient en évaluation.
+
+@peda 2 | Projet d'établissement et contrat d'objectifs
+? Quelle est la différence entre projet d'établissement et contrat d'objectifs ?
++ Le projet est celui de l'établissement, le contrat engage l'autorité académique
+- Le projet porte sur les finances, le contrat sur la seule pédagogie
+- Le projet reste interne et confidentiel, le contrat est publié
+- Le projet est annuel, le contrat couvre une durée de dix ans
+> Le contrat d'objectifs peut être tripartite, avec la collectivité (COT). Il fixe des objectifs, des indicateurs et des moyens. Il est approuvé par le CA.
+
+@peda 1 | Indicateurs
+? Associe chaque indicateur à ce qu'il éclaire.
+~ IPS => Milieu social des élèves
+~ IVAL et IVAC => Valeur ajoutée du lycée ou du collège
+~ H/E => Heures d'enseignement par élève
+~ Taux d'accès => Élèves menés d'un niveau à un autre
+> Le jury reproche aux copies de citer les indicateurs sans les comparer ni les exploiter. Compare toujours : évolution, département, académie, France.
+
+@peda 2 | Méthode de la piste d'action
+? Quels éléments le jury attend-il dans une piste d'action ?
++ Un objectif relié au diagnostic
++ Les acteurs et les instances mobilisés
++ Un calendrier
++ Des indicateurs d'évaluation
+- Un catalogue du plus grand nombre d'idées possible
+- La reproduction des documents du dossier
+> Deux actions, trois au plus, décrites : pourquoi, quoi, comment, avec qui, quand, avec quels effets sur les élèves. Ajoute les limites et les conditions de réussite.
+
+@peda 1 | Formation des personnels
+? Qui met en œuvre la formation continue des personnels dans l'académie ?
++ L'EAFC
+- L'IH2EF
+- Le CNED
+- La DEPP
+> École académique de la formation continue. L'établissement peut demander une formation d'initiative locale (FIL), très pertinente dans une piste d'action. L'IH2EF forme les cadres.
+
+@peda 2 | Innovation
+? Associe chaque sigle à son rôle.
+~ CARDIE => Accompagner l'innovation et l'expérimentation
+~ CSEN => Éclairer par la recherche scientifique
+~ Réseau Canopé => Former et outiller les enseignants
+~ CNR et NEFLE => Financer des projets d'équipe
+> « Notre école, faisons-la ensemble » finance des projets par le fonds d'innovation pédagogique. Le jury 2026 citait la CARDIE parmi les partenaires oubliés.
+
+@peda 2 | Leadership pédagogique
+? Quels leviers relèvent du leadership pédagogique d'un chef d'établissement ?
++ Animer le conseil pédagogique sur un objet précis
++ Exploiter les évaluations nationales avec les équipes
++ Organiser l'observation croisée entre pairs volontaires
+- Imposer une méthode unique d'enseignement
+- Corriger les copies des examens blancs
+> Piloter, c'est créer les conditions : temps commun, objectifs, formation, valorisation. Le respect de la liberté pédagogique n'interdit pas d'exiger un travail d'équipe.
+
+@peda 2 | Conduite du changement
+? Quelle erreur est la plus fréquente dans les copies, selon le jury 2026 ?
++ Un chef d'établissement simple « animateur de réunion », sans pilotage précis
+- Un excès de références scientifiques, au détriment des textes officiels
+- Un usage trop technique des indicateurs, sans lien avec le ministère
+- Des actions décrites avec trop de détails, de calendrier et de moyens
+> Le jury attend impulsion, coordination, conduite du changement, suivi, budget. Autre reproche : tout faire reposer sur les professeurs principaux.
+
+@peda 1 | Évaluations nationales, rentrée 2026
+? À quels niveaux du second degré des évaluations nationales sont-elles organisées ?
++ De la 6e à la 4e
++ En 2de
++ En première année de CAP
+- En première générale
+- En terminale
+> Elles ont lieu en septembre, avec des résultats rapidement accessibles. Usage attendu : identifier les besoins et organiser l'accompagnement, sans classer les classes ni les professeurs.
+
+@peda 3 | Mini-cas
+? Les résultats en compréhension de l'écrit baissent en 6e. Quelle réponse est la plus stratégique ?
++ Un plan lecture de trois ans, partagé avec les écoles, avec formation, temps commun et mesure annuelle
+- Une heure de dictée supplémentaire par semaine, décidée par le principal pour toutes les classes
+- Une demande de moyens au DASEN pour créer un poste supplémentaire de professeur de français
+- Une réunion des professeurs de français, chargés de proposer une solution pour la rentrée
+> La lecture concerne toutes les disciplines. Leviers : cycle 3, conseil école-collège, CDI, fluence, quart d'heure lecture, Devoirs faits. Cohérent avec la priorité au langage de la circulaire 2026.
+
+@deonto 1 | Éthique et déontologie
+? Quelle est la différence entre éthique et déontologie ?
++ La déontologie est un ensemble de règles professionnelles, l'éthique une réflexion sur le juste
+- La déontologie est une conviction personnelle, l'éthique un ensemble de règles juridiques
+- La déontologie concerne les professions de santé, l'éthique les métiers de l'enseignement
+- Ce sont deux synonymes, le code général de la fonction publique retenant le premier
+> Le manquement déontologique peut entraîner une sanction. L'éthique guide la décision quand la règle ne suffit pas. Tes trois boussoles restent un bon plan : valeurs, normes, éthique.
+
+@deonto 1 | CGFP, L121-10
+? Dans quel cas un agent doit-il refuser d'obéir à un ordre ?
++ Ordre manifestement illégal et de nature à compromettre gravement un intérêt public
+- Ordre contraire à ses convictions personnelles, dès lors qu'il l'a signalé par écrit
+- Ordre donné oralement, sans confirmation écrite dans les vingt-quatre heures
+- Ordre contesté par une organisation syndicale représentative dans l'établissement
+> Les deux conditions se cumulent. Dans les autres cas, l'agent exécute, et peut demander un ordre écrit ou former un recours.
+
+@deonto 1 | Neutralité
+? À qui s'applique l'obligation de neutralité religieuse dans un établissement public ?
++ Aux agents publics, titulaires ou contractuels
+- Aux élèves uniquement
+- Aux parents qui viennent en réunion
+- Aux seuls enseignants
+> Les élèves relèvent de la loi de 2004 (signes ostensibles). Les parents, y compris accompagnateurs de sorties, sont des usagers : pas de neutralité imposée par principe, sauf prosélytisme ou trouble au bon fonctionnement.
+
+@deonto 2 | Loi du 15 mars 2004
+? Où s'applique la loi du 15 mars 2004 ?
++ Dans les écoles, collèges et lycées publics
+- Dans les universités
+- Dans les établissements privés sous contrat
+- Dans l'espace public en général
+> Elle interdit les signes et tenues manifestant ostensiblement une appartenance religieuse. Les signes discrets restent admis. Une note de 2023 rappelle que l'abaya et le qamis entrent dans l'interdiction.
+
+@deonto 1 | Secret, discrétion, réserve
+? Associe chaque notion à sa définition.
+~ Secret professionnel => Protège les informations sur les personnes
+~ Discrétion professionnelle => Porte sur les faits et documents du service
+~ Obligation de réserve => Mesure dans l'expression publique des opinions
+~ Désintéressement => Interdit de tirer un avantage de ses fonctions
+> La réserve s'apprécie selon le rang : elle est plus forte pour un chef d'établissement.
+
+@deonto 2 | Conflit d'intérêts
+? Le fils du principal passe en conseil de discipline dans son établissement. Que doit faire le principal ?
++ Se déporter et saisir l'autorité académique
+- Présider, en restant impartial
+- S'abstenir seulement au moment du vote
+- Demander l'accord des membres du conseil
+> Il faut prévenir ou faire cesser immédiatement tout conflit d'intérêts, y compris apparent. Le référent déontologue peut être consulté.
+
+@deonto 2 | Relation à la hiérarchie
+? Tu désapprouves une réforme que tu dois mettre en œuvre. Quelle posture adoptes-tu ?
++ La mettre en œuvre loyalement et faire remonter les difficultés par la voie hiérarchique
+- L'appliquer, tout en exprimant ton désaccord devant les parents et la presse
+- La suspendre, jusqu'à ce que le conseil d'administration se soit prononcé
+- Laisser chaque équipe décider si elle souhaite ou non la mettre en œuvre
+> Loyauté ne signifie pas silence : le dialogue de gestion avec le DASEN est le bon lieu. Devant l'équipe, tu donnes du sens et tu cherches les marges d'autonomie.
+
+@deonto 2 | Laïcité
+? Quels acteurs peuvent t'aider en cas d'atteinte à la laïcité ?
++ L'équipe académique Valeurs de la République
++ Le référent laïcité
+- Le conseil pastoral du secteur
+- L'agent comptable
+> Dialoguer, consigner, signaler dans Faits établissement, demander de l'appui. La charte de la laïcité (2013) est affichée et expliquée. Le 9 décembre est la journée de la laïcité.
+
+@deonto 1 | Valeurs
+? Quels sont les grands principes du service public ?
++ Continuité, égalité et adaptabilité
+- Autorité, hiérarchie et rapidité
+- Rentabilité, qualité et concurrence
+- Gratuité, sélection et mérite
+> Lois de Rolland. La neutralité découle de l'égalité. Ces principes aident à justifier une décision : accueil en cas de grève, remplacement, inclusion.
+
+@deonto 3 | Mini-cas
+? Un élu local te demande la liste nominative des familles ayant des impayés de cantine. Que réponds-tu ?
++ Refus : ces données ne sont communicables qu'aux personnes habilitées, pour une finalité légitime
+- Accord, puisque la collectivité finance la restauration et a donc un droit de regard sur elle
+- Accord oral seulement, sans rien écrire, pour préserver la bonne relation avec les élus
+- Transmission de la liste après suppression des prénoms, en gardant les noms de famille
+> Secret, RGPD et respect des familles. Tu peux proposer des données agrégées et un travail commun sur l'accès à la cantine.
+
+@deonto 2 | Droit local
+? Dans un collège public alsacien, une élève demande à ne plus suivre l'enseignement religieux. Que réponds-tu ?
++ C'est possible, à la demande de ses représentants légaux
+- C'est impossible, l'enseignement est obligatoire pour l'élève
+- Il lui faut l'accord de l'autorité religieuse
+- Il lui faut un vote du CA
+> Obligation d'organisation pour l'établissement, faculté de dispense pour la famille. Ce particularisme local coexiste avec la neutralité des agents et la loi de 2004.

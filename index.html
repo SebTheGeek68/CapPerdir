@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CapPerdir</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#2b2a6b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CapPerdir">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/180.png">
+<link rel="icon" href="icons/192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav id="nav" aria-label="Rubriques">
+  <a href="#jour">Aujourd'hui</a>
+  <a href="#entrainement">S'entraîner</a>
+  <a href="#fiches">Fiches</a>
+  <a href="#progres">Progrès</a>
+  <a href="#reglages">Réglages</a>
+</nav>
+<main id="app"><p class="charge">Chargement des questions…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="moteur.js"></script>
+<script src="claude.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

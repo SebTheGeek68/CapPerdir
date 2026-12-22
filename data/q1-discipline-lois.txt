@@ -1,0 +1,551 @@
+@discipline 1 | IH2EF, Procédures disciplinaires ; code de l'éducation R511-13
+? Quelles mesures figurent dans l'échelle réglementaire des sanctions applicables aux élèves ?
++ L'avertissement
++ Le blâme
++ La mesure de responsabilisation
+- La retenue en dehors des heures de cours
+- L'inscription d'un mot dans le carnet de correspondance
+> L'échelle (R511-13) : avertissement, blâme, mesure de responsabilisation, exclusion temporaire de la classe, exclusion temporaire de l'établissement ou d'un service annexe, exclusion définitive. La retenue et le mot au carnet sont des punitions scolaires.
+
+@discipline 1 | IH2EF, Procédures disciplinaires ; code de l'éducation R511-13
+? Remets les sanctions dans l'ordre croissant de gravité.
+1. Avertissement
+2. Blâme
+3. Mesure de responsabilisation
+4. Exclusion temporaire de la classe
+5. Exclusion temporaire de l'établissement
+6. Exclusion définitive de l'établissement
+> C'est l'ordre de l'article R511-13. L'échelle doit être reproduite dans le règlement intérieur : une sanction qui n'y figure pas ne peut pas être prononcée.
+
+@discipline 1 | IH2EF, Procédures disciplinaires
+? Quelle est la durée maximale d'une exclusion temporaire de la classe ou de l'établissement ?
++ 8 jours
+- 5 jours
+- 15 jours
+- 1 mois
+> Huit jours maximum dans les deux cas. Pendant une exclusion de la classe, l'élève reste accueilli dans l'établissement.
+
+@discipline 1 | IH2EF, Procédures disciplinaires
+? Qui peut prononcer l'exclusion définitive d'un élève ?
++ Le conseil de discipline uniquement
+- Le chef d'établissement seul
+- Le chef d'établissement après avis du CPE
+- La commission éducative
+> Le chef d'établissement peut prononcer seul toutes les sanctions jusqu'à l'exclusion temporaire de 8 jours. L'exclusion définitive relève du seul conseil de discipline.
+
+@discipline 1 | IH2EF, Procédures disciplinaires
+? Une punition scolaire peut être prononcée par un enseignant ou un personnel de vie scolaire.
+V
+> Les punitions répondent à des manquements mineurs. Elles sont prononcées par les personnels de direction, d'éducation, de surveillance et d'enseignement. Les sanctions relèvent du chef d'établissement (ou de l'adjoint par délégation) et du conseil de discipline.
+
+@discipline 1 | IH2EF, Procédures disciplinaires
+? Quel délai minimum doit être laissé à l'élève pour présenter sa défense quand le chef d'établissement envisage une sanction sans conseil de discipline ?
++ 2 jours ouvrables
+- 24 heures
+- 5 jours francs
+- 8 jours
+> C'est le principe du contradictoire (R421-10-1) : l'élève et ses représentants légaux connaissent les griefs et disposent d'au moins deux jours ouvrables pour s'expliquer, par oral ou par écrit, assistés s'ils le souhaitent.
+
+@discipline 2 | Code de l'éducation R421-10 ; décret n° 2023-782 du 16 août 2023
+? Dans quels cas le chef d'établissement est-il tenu d'engager une procédure disciplinaire ?
++ Violence verbale à l'égard d'un membre du personnel
++ Acte grave à l'égard d'un personnel ou d'un autre élève
++ Harcèlement d'un élève, y compris d'un autre établissement
++ Atteinte grave aux principes de la République, dont la laïcité
+- Absentéisme de plus de quatre demi-journées dans le mois
+- Refus répété de faire ses devoirs
+> Hors de ces cas, l'engagement d'une procédure relève de l'appréciation du chef d'établissement. « Engager une procédure » n'oblige pas à sanctionner. L'absentéisme suit une procédure distincte.
+
+@discipline 2 | Décret n° 2025-609 du 1er juillet 2025 ; code de l'éducation R421-10
+? Dans quels cas la saisine du conseil de discipline est-elle obligatoire ?
++ Violence physique contre un membre du personnel
++ Introduction ou port d'une arme dans l'établissement
+- Violence verbale contre un membre du personnel
+- Bagarre entre deux élèves
+- Fraude à un contrôle
+> La violence physique contre un personnel impose la saisine. Depuis le décret du 1er juillet 2025, l'introduction ou le port d'une arme aussi. La violence verbale impose d'engager une procédure, sans imposer le conseil.
+
+@discipline 2 | Ministère, saisine obligatoire en cas de port d'arme (3 juillet 2025)
+? Un élève de 4e est trouvé avec un couteau dans son sac, sans menace envers quiconque. Que fais-tu ?
++ Je saisis le conseil de discipline et je signale les faits au procureur
+- Je confisque le couteau et je prononce un avertissement
+- Je réunis la commission éducative avant toute décision
+- J'exclus l'élève 8 jours sans autre formalité
+> Depuis le décret n° 2025-609, la saisine du conseil est automatique dès qu'il y a port ou introduction d'une arme, même sans usage. Le signalement au procureur l'accompagne. Une mesure conservatoire peut être prise en attendant.
+
+@discipline 2 | IH2EF, Conseil de discipline
+? Quelle est la composition du conseil de discipline d'un collège disposant d'un principal adjoint ?
++ 14 membres
+- 10 membres
+- 24 membres
+- 30 membres
+> Principal, adjoint, un CPE, l'adjoint gestionnaire (secrétaire général), 5 représentants des personnels (4 enseignants/éducation, 1 ATSS), 3 parents et 2 élèves au collège. Sans adjoint, il compte 13 membres.
+
+@discipline 3 | IH2EF, Conseil de discipline
+? Au conseil de discipline, comment se répartissent parents et élèves ?
+~ Parents au collège => 3 représentants
+~ Élèves au collège => 2 délégués
+~ Parents au lycée => 2 représentants
+~ Élèves au lycée => 3 délégués
+> La répartition s'inverse : 3 parents et 2 élèves au collège, 2 parents et 3 élèves au lycée. Les élèves sont élus par l'assemblée générale des délégués.
+
+@discipline 1 | IH2EF, Conseil de discipline
+? Quel est le délai minimum de convocation au conseil de discipline ?
++ 5 jours avant la séance
+- 48 heures avant la séance
+- 8 jours avant la séance
+- 15 jours avant la séance
+> Au moins cinq jours avant, sans compter le jour d'envoi ni celui de la séance. Le non-respect de ce délai rend la sanction illégale. L'ancien délai de 8 jours figure encore dans des documents périmés.
+
+@discipline 2 | IH2EF, Conseil de discipline
+? Comment convoquer valablement l'élève et son représentant légal au conseil de discipline ?
++ Par pli recommandé avec accusé de réception
++ Par remise en main propre contre signature
+- Par un message sur l'ENT
+- Par un appel téléphonique consigné par la vie scolaire
+> Il faut une preuve de réception. Les autres membres et les témoins peuvent être convoqués par tout moyen, y compris par courriel.
+
+@discipline 2 | IH2EF, Conseil de discipline
+? Comment se déroule le vote au conseil de discipline ?
++ À bulletin secret, voix prépondérante du président en cas d'égalité
+- À main levée, à la majorité des deux tiers
+- À bulletin secret, la sanction la plus légère l'emportant à égalité
+- À main levée, le chef d'établissement ne votant pas
+> Le président propose une sanction. Sans majorité, une sanction plus légère est proposée, et ainsi de suite. À égalité, sa voix est prépondérante.
+
+@discipline 2 | IH2EF, Conseil de discipline
+? Remets dans l'ordre les étapes d'une séance de conseil de discipline.
+1. Présentation des membres et désignation du secrétaire
+2. Lecture du rapport par le président
+3. Audition de l'élève, de sa famille et des témoins
+4. Sortie de l'élève et de sa famille, puis délibération à huis clos
+5. Vote à bulletin secret
+6. Retour de l'élève, notification orale et information sur l'appel
+> La notification orale est confirmée par pli recommandé le jour même, avec motivation et voies de recours.
+
+@discipline 1 | IH2EF, Conseil de discipline
+? Dans quel délai peut-on faire appel d'une décision du conseil de discipline, et devant qui ?
++ 8 jours, devant le recteur
+- 15 jours, devant le DASEN
+- 2 mois, devant le recteur
+- 8 jours, devant le conseil d'administration
+> Le délai de 8 jours court à compter de la notification écrite. Le recteur décide après avis de la commission académique d'appel.
+
+@discipline 2 | IH2EF, Conseil de discipline
+? L'appel devant le recteur suspend l'exécution de la sanction.
+F
+> La sanction est immédiatement exécutoire malgré l'appel. À ne pas confondre avec le sursis, décidé au moment de la sanction.
+
+@discipline 2 | IH2EF, Procédures disciplinaires
+? Une famille veut saisir le tribunal administratif contre une exclusion définitive prononcée par le conseil de discipline. Que doit-elle faire d'abord ?
++ Former un appel préalable devant le recteur
+- Obtenir l'accord du DASEN
+- Saisir le médiateur académique
+- Rien, le recours au tribunal est direct
+> C'est un recours administratif préalable obligatoire. Contre une sanction prononcée par le seul chef d'établissement, le recours contentieux est ouvert dans les deux mois, sans ce préalable.
+
+@discipline 2 | IH2EF, Procédures disciplinaires
+? Associe chaque sanction à sa date d'effacement du dossier administratif.
+~ Avertissement => Fin de l'année scolaire en cours
+~ Blâme => Fin de l'année scolaire suivante
+~ Exclusion temporaire => Fin de la deuxième année scolaire suivante
+~ Exclusion définitive => Fin de la scolarité dans le second degré
+> La mesure de responsabilisation suit le régime du blâme. Au terme de la scolarité secondaire, toutes les sanctions sont effacées.
+
+@discipline 1 | IH2EF, Procédures disciplinaires
+? Quelle est la durée maximale d'une mesure de responsabilisation ?
++ 20 heures
+- 8 heures
+- 35 heures
+- 8 jours
+> Activités de solidarité, culturelles ou de formation à des fins éducatives, hors temps d'enseignement. Si elle se déroule hors de l'établissement, une convention avec la structure d'accueil est nécessaire.
+
+@discipline 3 | IH2EF, Procédures disciplinaires
+? Un élève accepte et exécute une mesure de responsabilisation proposée comme alternative à une exclusion temporaire. Que garde-t-on au dossier ?
++ Seulement la mesure de responsabilisation
+- L'exclusion temporaire et la mesure
+- Seulement l'exclusion temporaire
+- Rien du tout
+> L'exclusion est effacée si l'engagement est tenu. S'il ne l'est pas, l'exclusion initiale est exécutée et inscrite au dossier.
+
+@discipline 2 | IH2EF, Procédures disciplinaires
+? Quelles sanctions peuvent être assorties d'un sursis ?
++ La mesure de responsabilisation
++ L'exclusion temporaire
++ L'exclusion définitive
+- L'avertissement
+- Le blâme
+> Le sursis porte sur l'exécution : la sanction est bien prononcée. Il couvre au moins l'année scolaire en cours et au plus les deux suivantes. Une nouvelle faute n'entraîne sa révocation que si une nouvelle procédure est menée.
+
+@discipline 1 | IH2EF, Procédures disciplinaires
+? La mesure conservatoire est une sanction.
+F
+> Elle interdit provisoirement l'accès à l'établissement, le temps de la procédure, pour garantir l'ordre. Elle ne préjuge pas de la décision et n'est pas inscrite comme sanction au dossier.
+
+@discipline 1 | IH2EF, Procédures disciplinaires
+? Que peut faire la commission éducative ?
++ Rechercher une réponse éducative personnalisée
+- Prononcer une exclusion temporaire de la classe
+- Voter un avertissement ou un blâme
+- Statuer sur l'appel d'une sanction
+> Ce n'est pas une instance disciplinaire. Sa composition est arrêtée par le CA ; elle comprend au moins un professeur et un parent d'élève. Elle est présidée par le chef d'établissement ou son représentant.
+
+@discipline 2 | Principes généraux du droit ; circulaire n° 2014-059 du 27 mai 2014
+? Associe chaque principe à sa traduction concrète.
+~ Légalité => La sanction figure au règlement intérieur
+~ Contradictoire => L'élève peut s'expliquer avant la décision
+~ Non bis in idem => Pas deux sanctions pour les mêmes faits
+~ Proportionnalité => La sanction tient compte de la gravité des faits
+~ Individualisation => Pas de sanction collective
+> Ajoute l'obligation de motivation : la décision écrite énonce les faits et les raisons. Ces principes sont la grille de lecture de tout cas disciplinaire.
+
+@discipline 2 | Principes généraux du droit ; circulaire n° 2014-059
+? Après des jets d'objets sans auteur identifié, un professeur demande de « sanctionner toute la classe ». Quelle réponse est juridiquement tenable ?
++ Refuser : une sanction est toujours individuelle
+- Accepter si le CPE est d'accord
+- Accepter si les délégués de classe sont consultés
+- Accepter à condition de prononcer un simple avertissement
+> L'individualisation interdit la sanction collective. Piste éducative : heure de vie de classe avec le professeur principal et le CPE, travail sur le règlement, recherche des responsabilités individuelles.
+
+@discipline 2 | Circulaire n° 2014-059
+? Un enseignant baisse la moyenne d'un élève pour son comportement en classe. C'est autorisé si le règlement intérieur le prévoit.
+F
+> L'évaluation du travail scolaire et la discipline sont deux domaines distincts. Un zéro ou une baisse de note pour comportement est irrégulier, même prévu au règlement intérieur.
+
+@discipline 3 | IH2EF, Conseil de discipline
+? Dans quel cas le chef d'établissement peut-il demander au DASEN de saisir le conseil de discipline départemental ?
++ Atteinte grave aux personnes ou aux biens, avec un risque pour l'ordre et la sécurité
+- Désaccord persistant entre le principal et le conseil pédagogique sur la sanction
+- Absence de quorum répétée au conseil de discipline de l'établissement
+- Demande écrite de la famille, qui conteste l'impartialité du principal
+> Autre option : délocaliser le conseil dans un autre établissement ou à la DSDEN lorsque la sérénité des débats n'est pas assurée.
+
+@discipline 2 | Code de l'éducation L131-8
+? À partir de quel seuil d'absences sans motif légitime le DASEN est-il saisi ?
++ 4 demi-journées dans le mois
+- 2 demi-journées dans le mois
+- 10 demi-journées dans le mois
+- 4 journées dans le trimestre
+> Le DASEN adresse alors un avertissement aux responsables. À 10 demi-journées dans le mois, l'établissement réunit la communauté éducative concernée et désigne un personnel référent.
+
+@discipline 1 | Circulaire n° 2014-059
+? L'exclusion ponctuelle d'un cours est…
++ une punition, exceptionnelle et accompagnée d'une prise en charge
+- une sanction, à inscrire au dossier administratif
+- une mesure conservatoire
+- interdite par le code de l'éducation
+> Elle suppose que l'élève soit accompagné et pris en charge par la vie scolaire, et donne lieu à un rapport écrit. Des exclusions de cours fréquentes signalent un problème à traiter au niveau du pilotage.
+
+@discipline 3 | IH2EF, Procédures disciplinaires
+? Un professeur demande par écrit la réunion du conseil de discipline. Tu estimes qu'elle n'est pas justifiée. Que dois-tu faire ?
++ Notifier un refus écrit et motivé
+- Réunir le conseil : la demande t'y oblige
+- Soumettre la demande au vote du CA
+- Laisser la demande sans réponse
+> Tout membre de la communauté éducative peut demander la saisine. Le chef d'établissement décide, sauf cas de saisine obligatoire, et motive son refus par écrit.
+
+@discipline 3 | Code de l'éducation D511-43 ; IH2EF
+? Un élève de 14 ans est exclu définitivement. Que devient sa scolarité ?
++ L'autorité académique l'affecte dans un autre établissement
+- La famille doit trouver seule un établissement privé
+- Il est automatiquement inscrit au CNED jusqu'à 16 ans
+- Il est dispensé d'instruction jusqu'à la rentrée suivante
+> L'instruction est obligatoire de 3 à 16 ans : la continuité est due. En posture de pilote, prépare la transmission avec l'établissement d'accueil et la DSDEN.
+
+@discipline 2 | Loi n° 2004-228 du 15 mars 2004 ; code de l'éducation L141-5-1
+? Un élève porte un signe religieux ostensible. Quelle est la première étape avant toute procédure disciplinaire ?
++ Un dialogue avec l'élève
+- Un conseil de discipline
+- Une exclusion conservatoire
+- Un signalement au procureur
+> Le dialogue préalable est prévu par la loi. S'il échoue, la procédure disciplinaire est engagée. L'équipe académique Valeurs de la République peut être sollicitée.
+
+@discipline 3 | IH2EF, Conseil de discipline
+? Combien de temps après la séance le procès-verbal du conseil de discipline est-il transmis à l'autorité académique ?
++ Dans les 5 jours
+- Le jour même
+- Dans les 15 jours
+- Dans le mois
+> Il est transmis au recteur ou au DASEN dans les 5 jours, et l'original est conservé 10 ans dans l'établissement.
+
+@discipline 1 | Code de l'éducation R421-5 ; IH2EF, Conseil d'administration
+? Qui adopte le règlement intérieur de l'établissement ?
++ Le conseil d'administration
+- Le chef d'établissement seul
+- Le conseil pédagogique
+- L'autorité académique
+> Il est adopté par le CA, après consultation des instances (CVL au lycée, CVC au collège). Il comporte l'échelle des sanctions et s'impose à tous les membres de la communauté éducative.
+
+@discipline 2 | Code de procédure pénale, article 40
+? Que prévoit l'article 40 du code de procédure pénale ?
++ Tout fonctionnaire qui a connaissance d'un crime ou d'un délit en avise sans délai le procureur
+- Le chef d'établissement ouvre une enquête interne avant toute saisine de la justice
+- Le dépôt de plainte de la victime est obligatoire avant tout signalement par un agent
+- Seul le recteur peut aviser le procureur, sur rapport du chef d'établissement
+> L'obligation pèse sur chaque agent dans l'exercice de ses fonctions. En pratique, le chef d'établissement coordonne le signalement et informe la DSDEN. Procédures pénale et disciplinaire sont indépendantes.
+
+@discipline 3 | Principe d'indépendance des procédures
+? Un élève est poursuivi pénalement pour des faits commis dans l'établissement. Faut-il attendre le jugement pour le sanctionner ?
++ Non, les deux procédures sont indépendantes
+- Oui, le pénal tient toujours le disciplinaire en l'état
+- Oui, sauf accord écrit du procureur
+- Non, mais seule la commission éducative est compétente
+> Le conseil de discipline apprécie lui-même les faits. Une juridiction pénale qui juge que les faits n'ont pas été commis peut toutefois fragiliser la sanction.
+
+@lois 1 | Code de l'éducation L111-1
+? Comment commence le code de l'éducation (L111-1) ?
++ L'éducation est la première priorité nationale
+- L'enseignement est libre
+- L'instruction est obligatoire de 3 à 16 ans
+- L'école est gratuite, laïque et obligatoire
+> L111-1 pose aussi que le service public est organisé en fonction des élèves, contribue à l'égalité des chances, lutte contre les inégalités et reconnaît que tous les enfants partagent la capacité d'apprendre et de progresser.
+
+@lois 1 | Repères historiques
+? Associe chaque loi à son apport principal.
+~ Loi Ferry, 1881 => Gratuité de l'école primaire publique
+~ Loi Ferry, 1882 => Instruction obligatoire et laïque
+~ Loi Goblet, 1886 => Laïcité du personnel enseignant
+~ Loi Debré, 1959 => Contrats avec l'enseignement privé
+~ Loi Haby, 1975 => Collège unique
+> Chronologie de base à pouvoir citer. La loi Goblet confie l'enseignement public primaire à un personnel laïque.
+
+@lois 1 | Loi n° 89-486 du 10 juillet 1989
+? Quelle loi place l'élève au centre du système éducatif et rend obligatoire le projet d'établissement ?
++ Loi Jospin, 1989
+- Loi Haby, 1975
+- Loi Fillon, 2005
+- Loi Peillon, 2013
+> La loi d'orientation du 10 juillet 1989 institue aussi les cycles à l'école primaire et la communauté éducative.
+
+@lois 1 | Loi n° 2005-380 du 23 avril 2005
+? Quelle loi crée le socle commun et le conseil pédagogique ?
++ Loi Fillon, 2005
+- Loi Jospin, 1989
+- Loi Peillon, 2013
+- Loi Blanquer, 2019
+> La loi d'orientation du 23 avril 2005 crée le socle, les PPRE et le conseil pédagogique. La loi de 2013 rénovera le socle « de connaissances, de compétences et de culture ».
+
+@lois 1 | Loi n° 2005-102 du 11 février 2005
+? Quel est l'apport central de la loi du 11 février 2005 ?
++ Le droit à la scolarisation en milieu ordinaire, dans l'établissement de référence
+- La création des SEGPA, pour les élèves en grande difficulté scolaire durable
+- L'interdiction des signes religieux ostensibles dans les écoles publiques
+- La création du socle commun et des programmes personnalisés de réussite
+> Elle crée aussi les MDPH, la CDAPH et le PPS, et définit le handicap. Ne la confonds pas avec la loi Fillon d'avril 2005.
+
+@lois 1 | Loi n° 2013-595 du 8 juillet 2013
+? Quels éléments relèvent de la loi de refondation de l'École (2013) ?
++ L'affirmation de l'école inclusive
++ La création du conseil école-collège
++ La création des ESPÉ, devenues INSPÉ
+- L'instruction obligatoire dès 3 ans
+- La création des EPLE
+> Loi Peillon. Elle crée aussi le Conseil supérieur des programmes et introduit l'enseignement moral et civique. L'instruction à 3 ans date de 2019, les EPLE des lois de décentralisation.
+
+@lois 1 | Loi n° 2019-791 du 26 juillet 2019
+? Quels éléments relèvent de la loi pour une école de la confiance (2019) ?
++ Instruction obligatoire dès 3 ans
++ Obligation de formation de 16 à 18 ans
++ Conseil d'évaluation de l'école
+- Création du conseil pédagogique
+- Interdiction du téléphone au lycée
+> Loi Blanquer. L'évaluation des établissements repose sur ce texte. Elle crée aussi un service public de l'école inclusive (PIAL).
+
+@lois 1 | Code de l'éducation L131-1 et L114-1
+? Associe chaque tranche d'âge à l'obligation correspondante.
+~ 3 à 16 ans => Instruction obligatoire
+~ 16 à 18 ans => Obligation de formation
+> L'obligation de formation peut être remplie par la scolarité, l'apprentissage, la formation professionnelle, l'emploi, le service civique ou un accompagnement. Les missions locales assurent le contrôle.
+
+@lois 2 | Code général de la fonction publique, en vigueur depuis le 1er mars 2022
+? Où figurent aujourd'hui les droits et obligations des fonctionnaires issus de la loi Le Pors de 1983 ?
++ Dans le code général de la fonction publique
+- Dans le code de l'éducation, livre IV
+- Dans le code du travail
+- Dans la loi du 13 juillet 1983, inchangée
+> Point à corriger dans beaucoup de fiches, dont les tiennes : la loi de 1983 est codifiée depuis le 1er mars 2022. Cite « le CGFP, issu de la loi Le Pors » dans ta copie.
+
+@lois 2 | CGFP, articles L121-1 à L121-10
+? Associe chaque obligation à son article du CGFP.
+~ Dignité, impartialité, intégrité, probité => L121-1
+~ Neutralité et laïcité => L121-2
+~ Secret professionnel => L121-6
+~ Discrétion professionnelle => L121-7
+~ Obéissance hiérarchique => L121-10
+> Secret : informations sur les personnes, sanction pénale. Discrétion : faits de service, sanction disciplinaire. L'obligation de réserve, elle, vient de la jurisprudence.
+
+@lois 2 | Loi n° 85-97 du 25 janvier 1985 ; décret n° 85-924 du 30 août 1985 ; code de l'éducation L421-1
+? Quel texte de 1985 fixe l'organisation des EPLE, aujourd'hui codifié ?
++ Le décret du 30 août 1985
+- La loi du 10 juillet 1989
+- L'ordonnance du 6 janvier 1959
+- La circulaire du 23 mai 1997
+> L'EPLE naît des lois de décentralisation (1983-1985). Le décret n° 85-924 est codifié dans la partie réglementaire, livre IV (R421-1 et suivants).
+
+@lois 2 | Code de l'éducation L401-1
+? Pour quelle durée le projet d'établissement est-il adopté ?
++ De 3 à 5 ans
+- 1 an, renouvelable
+- 2 ans
+- 6 ans
+> L401-1. Il définit les modalités particulières de mise en œuvre des objectifs et programmes nationaux. Le CA l'adopte ; le conseil pédagogique en prépare la partie pédagogique.
+
+@lois 2 | Code de l'éducation L421-3 et L421-4
+? Quelle est la double qualité du chef d'établissement ?
++ Représentant de l'État et organe exécutif de l'établissement
+- Agent de la collectivité et représentant de l'État
+- Ordonnateur et comptable public
+- Président du CA et représentant du préfet
+> Représentant de l'État (R421-10) : autorité sur les personnels, ordre, sécurité, enseignements. Organe exécutif (R421-9) : représente l'EPLE, prépare et exécute les délibérations du CA et le budget.
+
+@lois 2 | Code de l'éducation R421-9 et R421-10
+? Classe chaque mission selon la qualité au titre de laquelle le chef d'établissement l'exerce.
+~ Ordonner recettes et dépenses => Organe exécutif de l'EPLE
+~ Avoir autorité sur l'ensemble des personnels => Représentant de l'État
+~ Présider le CA et exécuter ses délibérations => Exécutif de l'établissement
+~ Engager les actions disciplinaires contre un élève => Représentant de l'État dans l'EPLE
+> R421-9 : exécutif. R421-10 : État. Cette distinction explique pourquoi certaines décisions ne passent pas par un vote du CA.
+
+@lois 2 | Code de l'éducation L912-1-1
+? La liberté pédagogique de l'enseignant s'exerce…
++ dans le respect des programmes, des instructions ministérielles et du projet d'établissement
+- sans autre limite que la liberté d'expression reconnue à tout agent public
+- sous réserve de l'accord préalable du conseil pédagogique de l'établissement
+- uniquement dans le choix des manuels scolaires et des supports de cours
+> L912-1-1. Elle s'exerce aussi avec le conseil et sous le contrôle des corps d'inspection. Le conseil pédagogique ne peut pas y porter atteinte.
+
+@lois 2 | Loi n° 2018-166 du 8 mars 2018
+? Quelle loi crée le cadre de Parcoursup ?
++ La loi ORE, 2018
+- La loi Blanquer, 2019
+- La loi LRU, 2007
+- La loi Peillon, 2013
+> Orientation et réussite des étudiants. Elle prévoit l'examen des vœux par les formations et les réponses « oui » ou « oui si ».
+
+@lois 2 | Loi n° 2018-771 du 5 septembre 2018
+? Qu'a changé la loi « Avenir professionnel » de 2018 pour l'orientation ?
++ Les régions informent sur les métiers et les formations
+- Les CIO sont supprimés
+- Les départements affectent les élèves en seconde
+- L'Onisep devient un établissement régional
+> L'État garde l'affectation et la définition de la politique d'orientation. La région organise l'information sur les métiers et les formations. Conséquence en établissement : le partenariat région-État devient incontournable.
+
+@lois 2 | Loi n° 2021-1109 du 24 août 2021
+? Que prévoit la loi du 24 août 2021 confortant le respect des principes de la République ?
++ L'autorisation préalable pour l'instruction en famille
++ La désignation de référents laïcité dans les administrations
+- L'interdiction du voile pour les parents accompagnateurs
+- La fin du régime local d'Alsace-Moselle
+> L'instruction en famille passe d'un régime de déclaration à un régime d'autorisation, accordée pour des motifs limités (santé, sport ou arts, itinérance, situation propre à l'enfant).
+
+@lois 2 | Loi n° 2022-299 du 2 mars 2022 ; code de l'éducation L111-6
+? Que crée la loi du 2 mars 2022 visant à combattre le harcèlement scolaire ?
++ Un délit de harcèlement scolaire
+- Le programme pHARe
+- Le numéro 3018
+- Le conseil de discipline départemental
+> Elle inscrit aussi le droit à une scolarité sans harcèlement (L111-6). Les peines vont jusqu'à dix ans d'emprisonnement et 150 000 € d'amende en cas de suicide ou de tentative de suicide de la victime.
+
+@lois 2 | Loi n° 2022-217 du 21 février 2022, dite 3DS
+? Qu'apporte la loi 3DS de 2022 à la relation entre collectivité et EPLE ?
++ Une autorité fonctionnelle de la collectivité sur l'adjoint gestionnaire pour ses compétences
+- Le transfert à la collectivité du recrutement et de la carrière des adjoints gestionnaires
+- Le transfert du pouvoir disciplinaire sur les élèves au président de la collectivité
+- La suppression des agences comptables au profit des services financiers des départements
+> L'autorité est limitée aux missions relevant de la collectivité (restauration, entretien, hébergement…). L'adjoint gestionnaire reste un agent de l'État, sous l'autorité hiérarchique du chef d'établissement.
+
+@lois 2 | Loi n° 2026-813 du 24 août 2026
+? Quel est l'effet de la loi du 24 août 2026 dans les établissements ?
++ L'interdiction d'utiliser le téléphone portable est étendue aux lycées
+- L'accès aux réseaux sociaux est interdit avant 15 ans
+- La simple détention d'un téléphone est interdite au collège
+- Les ENT sont supprimés au lycée
+> Le règlement intérieur fixe modalités et exceptions. L'interdiction des réseaux sociaux aux moins de 15 ans, votée dans le même texte, a été censurée par le Conseil constitutionnel (décision n° 2026-911 DC du 14 août 2026).
+
+@lois 3 | Conseil constitutionnel, décision n° 2026-911 DC
+? L'accès aux réseaux sociaux est interdit aux moins de 15 ans depuis la rentrée 2026.
+F
+> Piège d'actualité : la mesure a été votée puis censurée avant promulgation. Seule l'extension de l'interdiction du téléphone au lycée est entrée en vigueur.
+
+@lois 2 | Lois de décentralisation ; loi n° 2004-809 du 13 août 2004
+? Associe chaque collectivité à l'établissement dont elle a la charge.
+~ Commune => École
+~ Département => Collège
+~ Région => Lycée
+> Construction, équipement, fonctionnement, entretien, restauration. Depuis la loi du 13 août 2004, elles emploient aussi les agents techniques. En Alsace, le département est la Collectivité européenne d'Alsace.
+
+@lois 2 | Hiérarchie des normes
+? Remets ces textes dans l'ordre, du plus élevé au moins élevé.
+1. Constitution
+2. Loi
+3. Décret
+4. Arrêté
+5. Circulaire
+> Une circulaire explique et oriente ; en principe elle ne crée pas de règle nouvelle. Dans ta copie, appuie-toi sur la loi et le décret avant la circulaire.
+
+@lois 1 | Code de l'éducation
+? Dans une référence comme « R421-20 », que signifie la lettre R ?
++ Partie réglementaire, décret en Conseil d'État
+- Règlement intérieur type des établissements
+- Partie législative, votée par le Parlement
+- Recommandation ministérielle non opposable
+> L : loi. R : décret en Conseil d'État. D : décret simple. Repère utile : 421 concerne les EPLE, 511 la vie scolaire et la discipline, 131 l'obligation scolaire.
+
+@lois 2 | Code de l'éducation
+? Associe chaque article à son contenu.
+~ L111-1 => Missions de l'école et égalité des chances
+~ L131-1 => Instruction obligatoire
+~ L141-5-1 => Signes religieux ostensibles des élèves
+~ L421-5 => Conseil pédagogique
+~ L511-5 => Téléphone portable
+> Cinq articles à citer sans hésiter. Ajoute L401-1 (projet d'établissement) et L912-1-1 (liberté pédagogique).
+
+@lois 2 | Code de l'éducation L111-3
+? Qui compose la communauté éducative selon le code de l'éducation ?
++ Les élèves et tous ceux qui participent à leur formation
+- Les seuls personnels de l'Éducation nationale
+- Les membres élus du conseil d'administration
+- Les enseignants et les parents élus
+> Personnels, parents, collectivités, acteurs institutionnels, économiques et sociaux associés au service public. Un argument utile pour justifier les partenariats.
+
+@lois 3 | Loi n° 2019-828 du 6 août 2019
+? Qu'apporte la loi de transformation de la fonction publique (2019) ?
++ La création des comités sociaux d'administration
+- La création des CAP
+- Le statut des personnels de direction
+- La création du CGFP
+> Les CSA fusionnent comités techniques et CHSCT, avec une formation spécialisée santé, sécurité et conditions de travail (F3SCT). La loi élargit aussi le recours aux contractuels et pose les lignes directrices de gestion.
+
+@lois 3 | Loi n° 2021-1716 du 21 décembre 2021
+? Que prévoit la loi Rilhac de 2021 ?
++ Une autorité fonctionnelle des directeurs d'école
+- La transformation des écoles en EPLE
+- Un statut de directeur adjoint de SEGPA
+- La création des cités scolaires
+> Le directeur d'école n'est pas le supérieur hiérarchique des enseignants : l'IEN le reste. À connaître pour piloter le conseil école-collège.
+
+@lois 3 | Droit local d'Alsace-Moselle
+? Quelles affirmations sur le régime local d'Alsace-Moselle sont exactes ?
++ La loi de 1905 n'y est pas appliquée
++ Un enseignement religieux y est organisé dans les établissements publics
++ Les parents peuvent demander une dispense
+- La loi de 2004 sur les signes religieux n'y est pas appliquée
+> Quatre cultes sont reconnus. Le Conseil constitutionnel a admis ce régime (décision n° 2012-297 QPC). La loi du 15 mars 2004, elle, s'applique partout, y compris dans ton académie.
+
+@lois 2 | Règlement (UE) 2016/679
+? Dans un EPLE, qui est responsable du traitement des données personnelles au sens du RGPD ?
++ Le chef d'établissement
+- L'administrateur de l'ENT
+- Le délégué académique à la protection des données
+- Le secrétaire général d'EPLE
+> Il tient le registre des traitements et consulte le DPD de l'académie. Une violation de données se notifie à la CNIL sous 72 heures lorsqu'elle présente un risque pour les personnes.
+
+@lois 3 | Repères historiques
+? Remets ces textes dans l'ordre chronologique.
+1. Loi Haby, collège unique
+2. Lois de décentralisation et création des EPLE
+3. Loi Jospin
+4. Loi sur les signes religieux ostensibles
+5. Loi de refondation de l'École
+6. Loi pour une école de la confiance
+> 1975, 1983-1985, 1989, 2004, 2013, 2019.

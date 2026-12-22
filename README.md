@@ -1,0 +1,25 @@
+# CapPerdir
+
+Révision des connaissances pour l'écrit du concours interne de personnel de direction, le mercredi 13 janvier 2027.
+
+- `data/q*.txt` : les questions. `data/sigles.txt` : le glossaire. `data/fiches.txt` : les fiches.
+- `moteur.js` : répétition espacée, niveaux, programme. `claude.js` : appels à l'API. `app.js` : interface.
+- Site statique : aucune compilation, aucun serveur, aucun compte.
+
+## Ajouter une question
+
+Un bloc par question, séparé par une ligne vide :
+
+    @budget 2 | Code de l'éducation R421-60
+    ? L'énoncé
+    + Une bonne réponse
+    - Une mauvaise réponse
+    > L'explication
+
+Plusieurs `+` : plusieurs bonnes réponses. `V` ou `F` seul : vrai ou faux. `1.`, `2.` : étapes à ordonner. `~ A => B` : associations.
+Le chiffre après le domaine est le niveau : 1 bases, 2 maîtrise, 3 expert.
+Modifier l'énoncé d'une question remet son suivi à zéro.
+
+## Clé API
+
+Elle est saisie dans l'app, reste dans le navigateur et part uniquement vers `api.anthropic.com`. Elle n'est ni dans ce dépôt, ni sur Vercel, ni dans les sauvegardes exportées.

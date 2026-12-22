@@ -1,0 +1,222 @@
+@internat 1 | Code de l'éducation R421-10
+? Qui est responsable de la sécurité des élèves internes pendant la nuit ?
++ Le chef d'établissement
+- L'AED présent dans le dortoir, à titre personnel
+- La collectivité propriétaire du bâtiment
+- Le correspondant désigné par la famille
+> L'internat est un service annexe de l'établissement. Le chef d'établissement répond de l'ordre et de la sécurité, de jour comme de nuit. Il organise la surveillance avec le CPE, les AED et une astreinte de direction, et chacun garde sa responsabilité dans les tâches confiées.
+
+@internat 1 | Organisation de l'internat
+? Associe chaque acteur à son rôle à l'internat.
+~ CPE => Organise la vie éducative et le service des AED
+~ AED => Assure la présence, la surveillance et l'aide au travail
+~ Secrétaire général d'EPLE => Suit l'hébergement, la facturation et la sécurité des locaux
+~ Infirmier => Prend en charge la santé et prépare le protocole d'urgence
+~ Collectivité => Finance le bâtiment et fixe les tarifs
+> Un internat bien piloté repose sur des consignes écrites : fiches de poste, cahier de liaison jour et nuit, numéros d'astreinte, conduite à tenir en urgence.
+
+@internat 1 | Admission à l'internat
+? Quelle affirmation décrit le mieux l'admission à l'internat ?
++ L'internat est un service facultatif, avec une admission prononcée par le chef d'établissement
+- L'internat est un droit opposable pour tout élève affecté dans l'établissement
+- L'internat est attribué par le DASEN en même temps que l'affectation
+- L'internat est réservé aux élèves boursiers et à ceux des zones rurales
+> Une commission peut examiner les demandes selon des critères connus : éloignement, situation sociale ou familiale, projet scolaire. Des critères écrits et présentés au CA garantissent la transparence.
+
+@internat 2 | Règlement intérieur
+? Quel texte fixe les règles de vie propres à l'internat ?
++ Le règlement intérieur, ou un règlement de l'internat annexé, adopté par le CA
+- Une note de service du CPE, renouvelée chaque trimestre
+- Une convention signée par chaque famille avec la collectivité
+- Le règlement type national publié au Bulletin officiel
+> Horaires, sorties, études, téléphone, mixité, visites, objets interdits. Le règlement s'explique aux élèves et aux familles, et les internes sont associés à son évolution.
+
+@internat 2 | Code de l'éducation R511-13
+? Qui peut exclure définitivement un élève de l'internat pour un motif disciplinaire ?
++ Le conseil de discipline
+- Le chef d'établissement seul
+- Le CPE responsable de l'internat
+- Le secrétaire général d'EPLE
+> L'internat est un service annexe au sens de l'article R511-13. Le chef d'établissement peut en exclure 8 jours au plus. Attention à la conséquence concrète : sans internat, un élève éloigné risque de décrocher. Cherche une solution d'hébergement et de scolarité.
+
+@internat 2 | Décret n° 2026-369 du 13 mai 2026
+? À quelle fréquence les internes sont-ils invités à remplir le questionnaire « Brisons le silence » ?
++ Au moins deux fois par an
+- Une seule fois dans la scolarité
+- Chaque semaine
+- Uniquement après un incident
+> Il concerne aussi les élèves au retour d'un voyage avec nuitée, dans le public et le privé sous contrat. Il faut prévoir la passation, une équipe qui lit les réponses rapidement et une procédure de protection et de signalement.
+
+@internat 2 | Décret n° 2026-369 du 13 mai 2026
+? Dans quel contexte est né le plan « Brisons le silence, agissons ensemble » ?
++ Les révélations sur les violences subies par des élèves de Bétharram
+- La réforme du lycée professionnel
+- La création des internats d'excellence
+- L'interdiction du téléphone portable
+> Lancé en mars 2025 : remontée des faits par l'application Faits établissement, y compris dans le privé sous contrat, recueil de la parole des élèves et contrôles renforcés.
+
+@internat 1 | Eduscol, L'internat d'excellence
+? À qui s'adresse un internat d'excellence ?
++ À tout collégien ou lycéen motivé, notamment si son cadre de vie freine sa réussite
+- Aux seuls élèves ayant plus de 15 de moyenne générale
+- Aux seuls élèves des quartiers prioritaires de la ville
+- Aux élèves exclus de plusieurs établissements
+> Idée fausse à écarter : l'excellence scolaire n'est pas un critère de sélection. L'enjeu est l'égalité des chances. Les élèves en rupture relèvent d'autres dispositifs, comme les internats tremplins.
+
+@internat 2 | Eduscol, L'internat d'excellence
+? Pour combien de temps le label « Internat d'excellence » est-il accordé ?
++ 5 ans
+- 1 an
+- 3 ans
+- Sans limite de durée
+> Il est renouvelable après une évaluation du projet éducatif. Pense à l'intégrer à l'autoévaluation et au projet d'établissement. Beaucoup de labels datent de 2021 : la question du renouvellement est d'actualité.
+
+@internat 2 | Eduscol, L'internat d'excellence
+? Quels critères figurent au cahier des charges du label « Internat d'excellence » ?
++ L'ancrage territorial
++ Un projet pédagogique et éducatif
++ Des équipes formées et un pilotage formalisé
++ Un hébergement attractif et sécurisant
+- Une moyenne minimale à l'entrée
+- Un partenariat obligatoire avec une grande école
+> Ajoute les modalités de recrutement et d'accueil des élèves. Le label rural de 2023 retient sept critères, dont un cadre favorable aux apprentissages.
+
+@internat 2 | Eduscol, L'internat d'excellence
+? Combien d'internats d'excellence compte le réseau, avec les labels ruraux ?
++ Environ 470
+- Environ 50
+- Environ 1 500
+- Environ 3 000
+> 304 labels en 2021, avec au moins un internat par département, puis des labels ruraux en 2024 dans le cadre de France Ruralités. Eduscol indique 466 établissements au total.
+
+@internat 1 | Aides financières, 2026-2027
+? Quelle aide nationale est versée aux internes boursiers ?
++ La prime à l'internat
+- L'allocation de rentrée des internes
+- La bourse au mérite
+- Le chèque hébergement
+> De 327 à 672 € par an selon l'échelon de bourse en 2026-2027, déduite de la facture, sans démarche particulière. Les fonds sociaux et des aides de la collectivité complètent. L'argent ne doit pas être un obstacle à l'accès.
+
+@internat 2 | Gestion financière de l'internat
+? Dans quel service du budget retrouve-t-on l'hébergement et la restauration ?
++ Le SRH
+- Le service AP
+- Le service VE
+- La section OPC
+> Service de restauration et d'hébergement, un service spécial, parfois en budget annexe. Les tarifs sont fixés par la collectivité. Les animations éducatives de l'internat, elles, se rattachent plutôt à la vie de l'élève.
+
+@internat 2 | Gestion financière de l'internat
+? Un interne part trois semaines en PFMP. Que peut demander sa famille ?
++ Une remise d'ordre sur la pension
+- Le remboursement de la prime à l'internat
+- Une décision budgétaire modificative
+- Une bourse supplémentaire
+> La remise d'ordre réduit la facture quand l'élève n'utilise pas le service, dans les conditions fixées par le règlement du service d'hébergement. Point sensible en lycée professionnel.
+
+@internat 2 | Sécurité incendie
+? Quelle particularité l'internat ajoute-t-il aux exercices d'évacuation ?
++ Des exercices de nuit, en situation réaliste
+- La présence obligatoire des parents
+- Une autorisation préalable du CA
+- Une fréquence hebdomadaire
+> Les locaux à sommeil sont un risque majeur : système de sécurité incendie, rondes, listes de présence à jour, formation des AED. Un internat accueillant des mineurs peut faire l'objet d'une vigilance particulière de la commission de sécurité.
+
+@internat 2 | Santé à l'internat
+? Un interne asthmatique fait une crise à 2 heures du matin. Qu'est-ce qui doit avoir été préparé ?
++ Le PAI connu de l'AED de service et un protocole d'urgence affiché
++ Un numéro d'astreinte de direction
+- Un médecin présent chaque nuit dans l'établissement
+- Une autorisation écrite du recteur pour appeler le 15
+> L'AED appelle le 15, applique le PAI, prévient l'astreinte ; la famille est informée. Fais tester ce scénario à la rentrée : c'est une vraie compétence de pilote.
+
+@internat 2 | Concessions de logement
+? Quel est le lien entre logement de fonction et internat ?
++ Un personnel logé par nécessité absolue de service participe aux astreintes et à la sécurité
+- Le logement est une prime, sans contrepartie de service
+- Seuls les AED d'internat peuvent être logés dans l'établissement
+- Le logement est réservé à l'agent comptable de l'établissement
+> Le CA propose la répartition des logements ; la collectivité propriétaire accorde les concessions. Le tableau des astreintes assure la continuité, week-ends et vacances compris.
+
+@internat 3 | Mini-cas
+? Dans l'internat de ton lycée rural, 40 % des places sont vides. Quelle démarche est la plus solide ?
++ Un diagnostic avec la collectivité et les collèges, puis un projet éducatif, des immersions et un suivi des demandes
+- Une baisse des tarifs décidée par le chef d'établissement, annoncée aux familles dès la rentrée suivante
+- La fermeture d'un étage, pour réaliser immédiatement des économies de chauffage et de personnel
+- Une campagne d'affichage dans la ville, confiée aux AED et aux élèves internes volontaires
+> Un internat attractif soutient la carte des formations et l'ambition des élèves. Leviers : bassin, IEN-IO, Cordées de la réussite, nuits découverte, ouverture à des internes d'autres établissements. Indicateurs : taux d'occupation, réussite et assiduité des internes.
+
+@internat 3 | Mini-cas
+? Une interne de 5e confie à une AED qu'un élève entre la nuit dans sa chambre. Remets les actions dans l'ordre.
+1. Mettre l'élève en sécurité et prévenir l'astreinte de direction
+2. Recueillir ses mots exacts, sans enquêter
+3. Signaler au procureur et à la DSDEN, informer les familles selon les consignes reçues
+4. Engager la procédure disciplinaire et les mesures conservatoires
+5. Revoir l'organisation des nuits et accompagner les internes
+> Protection d'abord. L'enquête relève de la justice. Associe l'infirmier, l'assistant social et les conseillers techniques. Trace chaque étape dans Faits établissement.
+
+@internat 3 | Mini-cas
+? Tu veux donner une vraie plus-value éducative à l'internat. Quelle piste d'action est la mieux construite ?
++ Des études encadrées avec des professeurs, un parcours culturel et sportif, un conseil des internes et un bilan annuel au CA
+- L'allongement de l'étude obligatoire jusqu'à 22 heures, avec retrait des téléphones et contrôle des cahiers par les AED
+- L'inscription de tous les internes à un même club, choisi par le CPE selon les intervenants disponibles le mercredi
+- Une charte affichée dans les chambres, rappelant les horaires et les sanctions, avec la signature de chaque famille
+> Inscris le projet d'internat dans le projet d'établissement. Moyens : Pacte ou HSE, associations, AS, fonds de vie lycéenne, pass Culture. Évite la sur-sollicitation : le repos et l'intimité comptent.
+
+@ep 1 | Instruction du 24 août 2026, Collèges en progrès
+? Quel critère de difficulté a servi à repérer les « Collèges en progrès » ?
++ Au moins 4 élèves sur 10 sous 8/20 en français et en mathématiques à l'écrit du brevet
+- Un indice de position sociale inférieur à 80, constaté pendant trois années de suite
+- Plus de la moitié d'élèves boursiers, avec un taux d'encadrement jugé insuffisant
+- Un taux d'absentéisme des élèves supérieur à la moyenne de leur académie
+> Un critère scolaire, et non social : c'est la grande différence avec l'éducation prioritaire. La liste a été ajustée par les académies. 756 collèges publics sont concernés.
+
+@ep 1 | Instruction du 24 août 2026, Collèges en progrès
+? Remets dans l'ordre l'histoire du plan « Collèges en progrès ».
+1. Instruction aux recteurs du 17 décembre 2025
+2. Lancement public par le ministre en janvier 2026
+3. Diagnostic et feuille de route avant l'été 2026
+4. Instruction du 24 août 2026, qui installe la démarche dans la durée
+> Édouard Geffray veut « agir à 360 degrés ». La démarche couvre trois ans : elle est prolongée pour 2026-2027 et 2027-2028.
+
+@ep 2 | Instruction du 24 août 2026, Collèges en progrès
+? Quel temps collectif est prévu pour les équipes des Collèges en progrès ?
++ Quatre demi-journées par an
+- Une heure par semaine, prise sur la dotation
+- Une semaine complète avant la rentrée
+- Aucun, la démarche étant individuelle
+> Elles servent à analyser les résultats du DNB et des évaluations, partager des méthodes efficaces et ajuster les actions. À toi, pilote, de leur donner un ordre du jour précis et un suivi.
+
+@ep 2 | Instruction du 24 août 2026, Collèges en progrès
+? Sur quels appuis un principal de « Collège en progrès » peut-il compter ?
++ Une équipe ressource académique
++ L'EAFC pour la formation
++ Le DASEN, qui suit chaque établissement
++ L'enquête Climat scolaire 360
+- Un classement automatique en REP+
+- Un doublement de la dotation horaire garanti par le texte
+> L'instruction insiste aussi sur les fonds sociaux et la réactivité des remplacements. Elle ne fixe ni montant ni indicateur national : la feuille de route locale doit les définir.
+
+@ep 2 | Ministère, Collèges en progrès
+? Quels leviers pédagogiques sont cités pour les Collèges en progrès ?
++ Le travail en petits groupes sur des compétences ciblées
++ La lecture quotidienne renforcée
++ La co-intervention dans les classes
+- Le redoublement systématique en 6e
+- La suppression des évaluations nationales
+> S'y ajoutent tutorat, Devoirs faits, stages de réussite, lien avec les familles et santé. Les choix restent locaux, selon le diagnostic.
+
+@ep 3 | Collèges en progrès et éducation prioritaire
+? Quelle critique revient le plus chez les organisations syndicales à propos de ce plan ?
++ Il contournerait la révision attendue de la carte de l'éducation prioritaire
+- Il supprimerait les évaluations nationales au collège
+- Il réserverait les moyens aux collèges privés
+- Il imposerait l'uniforme dans les collèges concernés
+> Le SNES-FSU et la CGT y voient un critère scolaire substitué au critère social, avec des moyens contractualisés. Le ministère met en avant une réponse rapide, locale et ciblée sur les élèves. Dans la copie, présente les faits et les enjeux, sans prendre parti.
+
+@ep 3 | Mini-cas, Collèges en progrès
+? Ton collège entre dans la démarche. Quelle première étape montre une vraie posture de pilote ?
++ Un diagnostic partagé sur les acquis, l'enseignement, le climat et les familles, puis deux priorités suivies dans le temps
+- Une feuille de route écrite par la direction pendant l'été et présentée à l'équipe le jour de la prérentrée
+- Un inventaire complet des dispositifs disponibles, afin d'en ouvrir le plus grand nombre dès le mois de septembre
+- Une commande de formation générale sur l'autorité, à suivre par tous les personnels avant les vacances de Noël
+> Associe conseil pédagogique, CPE, pôle médico-social, inspecteur référent et écoles. Fixe une cible, par exemple la part d'élèves sous 8/20 au DNB blanc, et un point d'étape au CA.

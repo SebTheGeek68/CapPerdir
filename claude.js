@@ -1,0 +1,104 @@
+/* Appels à l'API Claude, directement depuis le navigateur. La clé reste sur l'appareil : aucun serveur ne la voit, à part l'API d'Anthropic. */
+'use strict';
+
+const MODELES = {
+  'claude-opus-5-6': ['Opus 5.6, le plus fiable', 4, 20],
+  'claude-sonnet-5-6': ['Sonnet 5.6, deux fois moins cher', 2, 10]
+};
+const SITES = ['education.gouv.fr', 'eduscol.education.gouv.fr', 'ih2ef.gouv.fr', 'legifrance.gouv.fr', 'vie-publique.fr', 'info.gouv.fr', 'ac-strasbourg.fr', 'cafepedagogique.net'];
+
+const lireCle = () => { try { return localStorage.getItem('capperdir.cle') || sessionStorage.getItem('capperdir.cle') || ''; } catch { return ''; } };
+function garderCle(cle, durable) {
+  try { localStorage.removeItem('capperdir.cle'); sessionStorage.removeItem('capperdir.cle'); if (cle) (durable ? localStorage : sessionStorage).setItem('capperdir.cle', cle); } catch { }
+}
+
+async function demander(consigne, message, { web = false, modele = 'claude-opus-5-6', max = 16000, signal } = {}) {
+  const cle = lireCle();
+  if (!cle) throw new Error('Ajoute ta clé API dans les réglages.');
+  const messages = [{ role: 'user', content: message }];
+  let entree = 0, sortie = 0, recherches = 0, texte = '';
+  for (let tour = 0; tour < 5; tour++) {
+    const corps = { model: modele, max_tokens: max, system: consigne, messages };
+    if (web) corps.tools = [{ type: 'web_search_20250305', name: 'web_search', max_uses: 5, allowed_domains: SITES }];
+    let r;
+    try {
+      r = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST', signal,
+        headers: { 'content-type': 'application/json', 'x-api-key': cle, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' },
+        body: JSON.stringify(corps)
+      });
+    } catch (e) { if (e.name === 'AbortError') throw e; throw new Error('Pas de connexion à l’API. Les questions déjà dans l’app restent disponibles.'); }
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) {
+      const m = (d.error && d.error.message) || '';
+      if (r.status === 401) throw new Error('Clé API refusée. Vérifie-la dans les réglages.');
+      if (/credit|billing/i.test(m)) throw new Error('Crédit API épuisé. Recharge ton compte sur la console Claude.');
+      if (r.status === 429) throw new Error('Trop de demandes à la suite. Réessaie dans une minute.');
+      if (r.status >= 500) throw new Error('L’API est surchargée. Réessaie dans un instant.');
+      throw new Error('Demande refusée par l’API : ' + (m || r.status));
+    }
+    const u = d.usage || {};
+    entree += (u.input_tokens || 0) + (u.cache_read_input_tokens || 0) + (u.cache_creation_input_tokens || 0); sortie += u.output_tokens || 0;
+    recherches += (u.server_tool_use && u.server_tool_use.web_search_requests) || 0;
+    texte += (d.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
+    if (d.stop_reason === 'pause_turn') { messages.push({ role: 'assistant', content: d.content }); continue; }
+    if (d.stop_reason === 'max_tokens') throw new Error('Réponse trop longue, coupée avant la fin. Demande moins de questions.');
+    if (d.stop_reason === 'refusal') throw new Error('Claude n’a pas répondu à cette demande.');
+    break;
+  }
+  const [, pe, ps] = MODELES[modele];
+  return { texte, cout: entree / 1e6 * pe + sortie / 1e6 * ps + recherches * .01 };
+}
+
+const ROLE = `Tu prépares un candidat à l'écrit du concours interne de personnel de direction (CRPD), le 13 janvier 2027 : une note de synthèse de 5 heures suivie de pistes d'action concrètes. Il est faisant fonction de principal adjoint en collège depuis deux mois et maîtrise la méthode. Il révise ses connaissances du système éducatif, à la rentrée 2026-2027.
+Exactitude avant tout : appuie-toi sur les textes en vigueur. Si tu n'es pas certain d'un chiffre, d'un délai ou d'un article, ne l'utilise pas. Distingue ce qui est en vigueur, annoncé ou en débat. Reste neutre sur les débats politiques.
+Écris en français clair, tutoie le candidat, phrases courtes, sigles développés à la première occurrence.`;
+
+function verifierQuestions(brut, cat) {
+  const m = /<json>([\s\S]*?)<\/json>/.exec(brut) || /(\[[\s\S]*\])/.exec(brut);
+  let t; try { t = JSON.parse(m[1]); } catch { throw new Error('Réponse illisible. Relance la génération.'); }
+  const txt = v => typeof v === 'string' && v.trim();
+  return (Array.isArray(t) ? t : []).filter(q => q && txt(q.question) && txt(q.explication) && Array.isArray(q.bonnes) && q.bonnes.length && q.bonnes.every(txt)
+    && Array.isArray(q.fausses) && q.fausses.length && q.fausses.every(txt) && q.bonnes.length + q.fausses.length <= 7 && !q.bonnes.some(b => q.fausses.includes(b))
+  ).map(q => ({
+    id: 'IA' + empreinte(cat + q.question), cat, niv: [1, 2, 3].includes(q.niveau) ? q.niveau : 2, type: q.bonnes.length > 1 ? 'multi' : 'qcm',
+    q: q.question.trim(), bonnes: q.bonnes, options: q.bonnes.concat(q.fausses), exp: q.explication, src: txt(q.source) || 'Claude, sans source citée',
+    url: /^https:\/\//.test(q.url || '') ? q.url : '', ia: 1, date: jourISO()
+  }));
+}
+
+async function genererQuestions({ cat, n, web, modele, fiche, connues, erreurs, niveau, precision, signal }) {
+  const message = `Écris ${n} questions à choix multiple sur le thème « ${CATS[cat][0]} ».
+Niveau visé : ${NIVEAUX[niveau]}. ${niveau === 3 ? 'Privilégie des mini-cas où il faut décider comme un chef d\'établissement.' : 'Mélange connaissances précises et une ou deux mises en situation courtes.'}
+${precision ? 'Demande du candidat : ' + precision + '\n' : ''}${web ? 'Fais d\'abord une recherche web sur les sources officielles pour vérifier les textes et l\'actualité la plus récente, et donne l\'adresse exacte de la page utilisée.\n' : ''}
+<fiche_du_candidat>
+${fiche}
+</fiche_du_candidat>
+
+<questions_deja_posees>
+${connues.join('\n')}
+</questions_deja_posees>
+${erreurs.length ? '\n<erreurs_recentes_a_retravailler_sous_un_autre_angle>\n' + erreurs.join('\n') + '\n</erreurs_recentes_a_retravailler_sous_un_autre_angle>\n' : ''}
+Règles :
+- Ne répète aucune question déjà posée, même reformulée.
+- 1 à 3 bonnes réponses et 2 à 4 mauvaises. Les mauvaises sont plausibles, de longueur voisine des bonnes, et clairement fausses pour un spécialiste.
+- L'explication (2 à 4 phrases) dit pourquoi la bonne réponse est juste, replace la règle dans son contexte et, si c'est utile, son usage dans une piste d'action.
+- source : le texte ou l'article précis.
+
+Réponds uniquement avec un tableau JSON entre <json> et </json> :
+[{"question":"…","bonnes":["…"],"fausses":["…"],"explication":"…","source":"…","url":"https://… ou vide","niveau":1}]`;
+  const r = await demander(ROLE, message, { web, modele, signal });
+  return { questions: verifierQuestions(r.texte, cat), cout: r.cout };
+}
+
+function expliquer(q, reponse, juste, modele) {
+  const bonne = q.type === 'assoc' ? q.paires.map(p => p.join(' : ')).join(' ; ') : q.type === 'ordre' ? q.ordre.map((x, i) => (i + 1) + '. ' + x).join(' ') : q.bonnes.join(' ; ');
+  return demander(ROLE, `Question : ${q.q}
+Bonne réponse : ${bonne}
+Réponse du candidat : ${reponse || 'aucune'} (${juste ? 'juste' : 'fausse'})
+Explication déjà affichée : ${q.exp}
+
+Complète cette explication en 150 mots au plus, sans la répéter, en trois courts paragraphes sans titre ni liste :
+${juste ? 'le point de vigilance ou le piège voisin' : 'la confusion probable derrière sa réponse, et comment ne plus la faire'} ; un exemple concret en établissement ; une phrase réutilisable dans une copie.
+Si la question ou l'explication te paraît inexacte ou périmée, dis-le en premier.`, { modele, max: 6000 });
+}

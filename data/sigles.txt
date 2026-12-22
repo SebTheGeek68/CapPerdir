@@ -1,0 +1,150 @@
+# SIGLE | signification | catégorie | précision
+AED | Assistant d'éducation | rh | Surveillance et encadrement, recruté par l'EPLE
+AESH | Accompagnant d'élèves en situation de handicap | inclusion | Aide humaine individuelle, mutualisée ou collective
+AFLP | Aptitude à la formation en lycée professionnel, épreuve d'EPS | lpro | -
+ALO | Administration et logistique | budget | Service du budget : viabilisation, entretien, fonctionnement
+AP | Activités pédagogiques | budget | Service du budget dédié aux enseignements
+APADHE | Accompagnement pédagogique à domicile, à l'hôpital ou à l'école | inclusion | Ancien SAPAD
+ARS | Agence régionale de santé | gouv | Partenaire santé et médico-social
+ASE | Aide sociale à l'enfance | climat | Service du département
+ASH | Adaptation scolaire et scolarisation des élèves handicapés | inclusion | IEN-ASH : inspecteur dédié
+ATSS | Administratifs, techniques, sociaux et de santé | rh | Personnels non enseignants de l'État
+BDE | Bureau des entreprises | lpro | Dans chaque lycée professionnel
+BFI | Baccalauréat français international | lgt | Remplace l'option internationale du bac
+CAEN | Conseil académique de l'Éducation nationale | gouv | Instance de concertation académique
+CAP | Commission administrative paritaire | rh | Situations individuelles des titulaires (aussi : certificat d'aptitude professionnelle)
+CARDIE | Cellule académique recherche, développement, innovation et expérimentation | peda | Accompagne les projets innovants
+CASNAV | Centre académique pour la scolarisation des élèves allophones et des enfants du voyage | inclusion | Appui aux UPE2A
+CAVL | Conseil académique de la vie lycéenne | instances | Présidé par le recteur
+CCF | Contrôle en cours de formation | lpro | Évaluation certificative pendant la formation
+CDAPH | Commission des droits et de l'autonomie des personnes handicapées | inclusion | Décide au sein de la MDPH
+CDEN | Conseil départemental de l'Éducation nationale | gouv | Consulté sur la carte scolaire
+CDOEASD | Commission départementale d'orientation vers les enseignements adaptés du second degré | inclusion | Avis d'orientation en SEGPA
+CEC | Conseil école-collège | instances | Continuité du cycle 3
+CEE | Conseil d'évaluation de l'école | peda | Cadre l'évaluation des établissements
+CESCE | Comité d'éducation à la santé, à la citoyenneté et à l'environnement | climat | Présidé par le chef d'établissement
+CFA | Centre de formation d'apprentis | lpro | -
+CGFP | Code général de la fonction publique | lois | En vigueur depuis mars 2022
+CIO | Centre d'information et d'orientation | orientation | Service de l'État, y travaillent les PsyEN
+CLA | Contrat local d'accompagnement | ep | Moyens contractualisés sur trois ans
+CLEE | Comité local école-entreprise | gouv | Réseau établissements-entreprises
+CLEMI | Centre pour l'éducation aux médias et à l'information | referents | Service de Réseau Canopé
+CLSPD | Conseil local de sécurité et de prévention de la délinquance | climat | Présidé par le maire
+CNED | Centre national d'enseignement à distance | gouv | -
+COP | Contrat d'objectifs pluriannuel | peda | Avec l'autorité académique
+COT | Contrat d'objectifs tripartite | peda | Avec l'autorité académique et la collectivité
+CPE | Conseiller principal d'éducation | rh | Politique éducative et vie scolaire
+CPS | Compétences psychosociales | climat | Cognitives, émotionnelles, sociales
+CRIP | Cellule de recueil des informations préoccupantes | climat | Au département
+CSA | Comité social d'administration | rh | Dialogue social depuis 2023
+CSE | Conseil supérieur de l'éducation | gouv | Consulté sur les textes nationaux
+CSEN | Conseil scientifique de l'éducation nationale | peda | Éclaire les pratiques par la recherche
+CSP | Conseil supérieur des programmes | gouv | Créé en 2013
+CVC | Conseil de vie collégienne | instances | Obligatoire depuis 2016
+CVL | Conseil de vie lycéenne | instances | Réuni avant chaque CA
+DAAC | Délégation académique à l'éducation artistique et culturelle | gouv | -
+DAR | Dispositif d'autorégulation | inclusion | Pour des élèves avec trouble du spectre de l'autisme
+DASEN | Directeur académique des services de l'Éducation nationale | gouv | Représente le recteur dans le département
+DBM | Décision budgétaire modificative | budget | Pour information ou pour vote
+DDFPT | Directeur délégué aux formations professionnelles et technologiques | lpro | Ancien chef de travaux
+DEPP | Direction de l'évaluation, de la prospective et de la performance | gouv | Statistiques du ministère
+DGESCO | Direction générale de l'enseignement scolaire | gouv | Politique éducative
+DGF | Dotation globale de fonctionnement | budget | Versée par la collectivité
+DGRH | Direction générale des ressources humaines | gouv | -
+DHG | Dotation horaire globale | budget | Heures postes et HSA
+DNB | Diplôme national du brevet | lgt | 60 % terminal, 40 % continu
+DPD | Délégué à la protection des données | num | Au rectorat
+DRAFPIC | Délégation de région académique à la formation professionnelle initiale et continue | lpro | -
+DRAIO | Délégation de région académique à l'information et à l'orientation | orientation | Partenaire cité par le jury
+DRAJES | Délégation régionale académique à la jeunesse, à l'engagement et aux sports | gouv | -
+DRANE | Délégation de région académique au numérique éducatif | num | -
+DRAREIC | Délégation de région académique aux relations européennes, internationales et à la coopération | gouv | -
+DSDEN | Direction des services départementaux de l'Éducation nationale | gouv | -
+DUERP | Document unique d'évaluation des risques professionnels | rh | Mis à jour par l'employeur
+E3D | École ou établissement en démarche de développement durable | referents | Label
+EAFC | École académique de la formation continue | peda | Formation des personnels
+EBEP | Élève à besoins éducatifs particuliers | inclusion | Notion plus large que le handicap
+EDT | Emploi du temps | peda | Aussi le nom d'un logiciel
+EDS | Enseignement de spécialité | lgt | 3 en première, 2 en terminale
+EMI | Éducation aux médias et à l'information | referents | -
+EMS | Équipe mobile de sécurité | climat | Au rectorat
+ENT | Espace numérique de travail | num | -
+EPLE | Établissement public local d'enseignement | lois | Collège, lycée ou EREA
+EREA | Établissement régional d'enseignement adapté | inclusion | Souvent avec internat éducatif
+ERSEH | Enseignant référent pour la scolarisation des élèves handicapés | inclusion | Anime l'ESS
+ESS | Équipe de suivi de la scolarisation | inclusion | Suit le PPS chaque année
+EVARS | Éducation à la vie affective, relationnelle et à la sexualité | climat | Trois séances par an
+F3SCT | Formation spécialisée en santé, sécurité et conditions de travail | rh | Émanation du CSA
+FCIL | Formation complémentaire d'initiative locale | lpro | -
+FIL | Formation d'initiative locale | peda | Demandée par l'établissement
+FSE | Foyer socio-éducatif | instances | Association loi 1901, au collège
+GAR | Gestionnaire d'accès aux ressources | num | Protège les données des élèves
+GEVA-Sco | Guide d'évaluation des besoins de compensation, volet scolarisation | inclusion | Transmis à la MDPH
+GFE | Gestion financière des élèves | budget | Module de SIECLE
+GPDS | Groupe de prévention du décrochage scolaire | orientation | -
+GRETA | Groupement d'établissements pour la formation continue des adultes | lpro | -
+HSA | Heure supplémentaire année | rh | Deux au plus peuvent être imposées
+HSE | Heure supplémentaire effective | rh | Ponctuelle
+IA-IPR | Inspecteur d'académie, inspecteur pédagogique régional | rh | Second degré
+IEN | Inspecteur de l'Éducation nationale | rh | Premier degré ou voie professionnelle
+IEN-IO | Inspecteur de l'Éducation nationale chargé de l'information et de l'orientation | orientation | Partenaire cité par le jury
+IGÉSR | Inspection générale de l'éducation, du sport et de la recherche | gouv | -
+IH2EF | Institut des hautes études de l'éducation et de la formation | gouv | Forme les cadres
+IME | Institut médico-éducatif | inclusion | -
+IMP | Indemnité pour mission particulière | rh | Avis du CA, décision du recteur
+INSPÉ | Institut national supérieur du professorat et de l'éducation | rh | Ex-ESPÉ
+IP | Information préoccupante | climat | Transmise à la CRIP
+IPS | Indice de position sociale | peda | -
+ITEP | Institut thérapeutique, éducatif et pédagogique | inclusion | -
+IVAC | Indicateurs de valeur ajoutée des collèges | peda | -
+IVAL | Indicateurs de valeur ajoutée des lycées | peda | -
+LPI | Livret de parcours inclusif | inclusion | -
+LSU | Livret scolaire unique | num | Du CP à la 3e
+MDL | Maison des lycéens | instances | Association gérée par les élèves
+MDPH | Maison départementale des personnes handicapées | inclusion | -
+MLDS | Mission de lutte contre le décrochage scolaire | orientation | -
+NEFLE | Notre école, faisons-la ensemble | peda | Financement de projets
+NSI | Numérique et sciences informatiques | lgt | Spécialité de la voie générale
+ONISEP | Office national d'information sur les enseignements et les professions | orientation | -
+OPC | Opérations en capital | budget | Section d'investissement
+PACTE | Missions complémentaires rémunérées, sur la base du volontariat | rh | -
+PAF | Plan ou programme académique de formation | peda | -
+PAFI | Parcours aménagé de formation initiale | orientation | -
+PAI | Projet d'accueil individualisé | inclusion | Maladie, allergie
+PAP | Plan d'accompagnement personnalisé | inclusion | Troubles des apprentissages
+PAS | Pôle d'appui à la scolarité | inclusion | -
+PEAC | Parcours d'éducation artistique et culturelle | gouv | -
+PFMP | Période de formation en milieu professionnel | lpro | -
+PIAL | Pôle inclusif d'accompagnement localisé | inclusion | -
+PJJ | Protection judiciaire de la jeunesse | climat | -
+PLP | Professeur de lycée professionnel | rh | 18 heures
+PPCR | Parcours professionnels, carrières et rémunérations | rh | Trois rendez-vous de carrière
+PPMS | Plan particulier de mise en sûreté | climat | -
+PPO | Programme pluriannuel d'éducation à l'orientation | orientation | Au cœur du sujet 2026
+PPRE | Programme personnalisé de réussite éducative | inclusion | -
+PPS | Projet personnalisé de scolarisation | inclusion | Suppose la CDAPH
+PRE | Programme de réussite éducative | ep | -
+PSAD | Plateforme de suivi et d'appui aux décrocheurs | orientation | -
+PsyEN | Psychologue de l'Éducation nationale | orientation | -
+QPV | Quartier prioritaire de la politique de la ville | ep | -
+RBDE | Responsable du bureau des entreprises | lpro | -
+RCD | Remplacement de courte durée | rh | Absences de moins de quinze jours
+REP | Réseau d'éducation prioritaire | ep | -
+RGPD | Règlement général sur la protection des données | num | -
+RSST | Registre santé et sécurité au travail | rh | -
+RUPN | Référent aux usages pédagogiques numériques | num | -
+SEGPA | Section d'enseignement général et professionnel adapté | inclusion | -
+SESSAD | Service d'éducation spéciale et de soins à domicile | inclusion | -
+SIECLE | Système d'information pour les élèves en collèges et lycées et pour les établissements | num | -
+SNT | Sciences numériques et technologie | lgt | Enseignement commun de 2de GT
+SRH | Service de restauration et d'hébergement | budget | Service spécial
+STS | Structures et services | num | Application STSWEB
+TER | Territoire éducatif rural | ep | -
+TRMD | Tableau de répartition des moyens par discipline | budget | -
+TZR | Titulaire sur zone de remplacement | rh | -
+UFA | Unité de formation par apprentissage | lpro | -
+ULIS | Unité localisée pour l'inclusion scolaire | inclusion | -
+UNSS | Union nationale du sport scolaire | instances | -
+UPE2A | Unité pédagogique pour élèves allophones arrivants | inclusion | -
+VE | Vie de l'élève | budget | Service du budget : fonds sociaux, CESCE
+VSS | Violences sexistes et sexuelles | climat | -

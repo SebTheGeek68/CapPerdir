@@ -1,0 +1,606 @@
+@budget 1 | IH2EF, De la préparation du budget à son exécution
+? Associe chaque acteur à son rôle financier.
+~ Chef d'établissement => Ordonnateur : il décide et engage
+~ Agent comptable => Il contrôle, paie et encaisse
+~ Conseil d'administration => Il adopte le budget
+~ Secrétaire général d'EPLE => Il prépare et seconde l'ordonnateur
+> La séparation de l'ordonnateur et du comptable est le principe de base des finances publiques (décret GBCP n° 2012-1246). L'agent comptable gère souvent plusieurs EPLE, dans une agence comptable.
+
+@budget 1 | IH2EF, De la préparation du budget à son exécution
+? Quelle période couvre le budget d'un EPLE ?
++ L'année civile
+- L'année scolaire
+- Deux exercices glissants
+- La durée du projet d'établissement
+> Du 1er janvier au 31 décembre : c'est l'annualité. Conséquence pratique : un projet pédagogique de l'année scolaire se finance sur deux budgets.
+
+@budget 1 | IH2EF, De la préparation du budget à son exécution
+? Remets dans l'ordre le calendrier budgétaire.
+1. La collectivité notifie sa dotation, avant le 1er novembre
+2. Le chef d'établissement prépare le projet de budget
+3. Le CA vote, dans les 30 jours suivant la notification
+4. L'acte est transmis aux autorités, dans les 5 jours
+5. Le budget devient exécutoire, 30 jours après réception
+> Retiens « 1er novembre, 30, 5, 30 ». Voté fin novembre, le budget est exécutoire au 1er janvier.
+
+@budget 1 | IH2EF, De la préparation du budget à son exécution
+? Combien de temps après sa réception par les autorités de contrôle le budget devient-il exécutoire ?
++ 30 jours
+- Immédiatement
+- 15 jours
+- 2 mois
+> 30 jours, sauf désaccord motivé de l'autorité académique ou de la collectivité. Les autres actes soumis à transmission sont en général exécutoires après 15 jours.
+
+@budget 2 | Code de l'éducation L421-11 ; IH2EF
+? Le CA rejette le projet de budget. Que se passe-t-il ?
++ La collectivité et l'autorité académique le règlent conjointement
+- Le chef d'établissement l'arrête seul
+- L'agent comptable reconduit le budget précédent
+- Le CA est dissous et de nouvelles élections ont lieu
+> Sans accord entre elles sous deux mois, le préfet le règle après avis de la chambre régionale des comptes. À distinguer de la DHG : en cas de second rejet, c'est le chef d'établissement qui l'arrête.
+
+@budget 2 | IH2EF, De la préparation du budget à son exécution
+? Associe chaque service de la section de fonctionnement à son contenu.
+~ AP => Activités pédagogiques
+~ VE => Vie de l'élève
+~ ALO => Administration et logistique
+~ SRH => Restauration et hébergement
+> AP, VE et ALO sont les services généraux. Le SRH est un service spécial. L'autre section est celle des opérations en capital (OPC), pour les investissements.
+
+@budget 2 | IH2EF, De la préparation du budget à son exécution
+? Dans quel service imputer les dépenses suivantes ?
+~ Sortie au musée d'une classe => Service AP
+~ Fonds social et actions du CESCE => Service VE
+~ Chauffage et contrats d'entretien => Service ALO
+~ Denrées alimentaires de la cantine => Service SRH
+> Le budget est présenté par destination : on lit la politique de l'établissement dans la répartition des services.
+
+@budget 1 | IH2EF, De la préparation du budget à son exécution
+? Quels sont des principes budgétaires applicables à l'EPLE ?
++ L'annualité
++ L'unité
++ L'universalité
++ L'équilibre
+- La gratuité
+- L'anonymat
+> Ajoute la spécialité et la sincérité. Universalité : toutes les recettes couvrent toutes les dépenses, sans compensation, sauf ressources affectées.
+
+@budget 2 | IH2EF, De la préparation du budget à son exécution
+? Qu'est-ce qu'une DBM ?
++ Une décision budgétaire modificative, qui ajuste le budget en cours d'année
+- Une dotation de base ministérielle, versée au début de l'exercice
+- Un document de bilan mensuel, établi par l'agent comptable
+- Une demande de bourse au mérite, instruite par l'établissement
+> Certaines DBM sont prises par l'ordonnateur et présentées au CA pour information (ressources affectées, par exemple). D'autres exigent un vote.
+
+@budget 3 | IH2EF ; code de l'éducation R421-60
+? Quelle décision budgétaire modificative doit être votée par le CA ?
++ Un prélèvement sur le fonds de roulement
+- L'inscription d'une subvention d'État affectée à un usage précis
+- L'ajustement des crédits de bourses nationales
+- Un virement de crédits à l'intérieur d'un même service
+> Le prélèvement engage les réserves de l'établissement : le CA se prononce. Les ressources affectées relèvent d'une DBM pour information.
+
+@budget 2 | Notions financières de l'EPLE
+? À quoi correspond le fonds de roulement ?
++ La réserve permettant de couvrir le décalage entre recettes et dépenses
+- Les sommes en espèces conservées dans la régie de l'établissement
+- Le montant annuel des bourses versées aux familles par l'État
+- La dotation versée chaque année par la collectivité de rattachement
+> On l'exprime souvent en jours de fonctionnement. Trop bas, il met l'établissement en risque. Trop élevé, il interroge la collectivité, qui peut réduire sa dotation.
+
+@budget 1 | Eduscol, Les documents budgétaires
+? Avant quelle date le compte financier de l'année écoulée est-il soumis au CA ?
++ Le 30 avril
+- Le 31 janvier
+- Le 30 juin
+- Le 1er décembre
+> L'agent comptable prépare le compte financier ; l'ordonnateur présente son rapport de gestion. Le CA l'arrête et décide de l'affectation du résultat.
+
+@budget 2 | IH2EF, De la préparation du budget à son exécution
+? Associe chaque application à son usage.
+~ Op@le => Gestion budgétaire et comptable
+~ Dém'Act => Transmission des actes de l'EPLE
+~ Chorus Pro => Réception des factures électroniques
+~ GFE => Droits constatés et facturation aux familles
+~ PRESTO => Gestion des stocks de denrées
+> Op@le remplace progressivement GFC. Tout passe par le portail ARENA.
+
+@budget 2 | Décret n° 2025-1386 du 29 décembre 2025
+? Depuis le 1er avril 2026, sous quel montant un marché de fournitures ou de services peut-il être passé sans publicité ni mise en concurrence préalables ?
++ 60 000 € HT
+- 25 000 € HT
+- 40 000 € HT
+- 90 000 € HT
+> Le seuil était de 40 000 € auparavant : des fiches anciennes ne sont plus à jour. Même sous le seuil, il faut choisir une offre pertinente, bien utiliser les deniers publics et ne pas toujours contracter avec le même prestataire.
+
+@budget 2 | Code de l'éducation R421-20
+? Pour signer une convention ou un contrat engageant l'EPLE, le chef d'établissement doit en principe…
++ avoir l'autorisation du CA
+- obtenir l'accord du recteur
+- consulter le seul agent comptable
+- attendre le vote du budget suivant
+> Le CA peut lui déléguer certaines compétences, par exemple pour les marchés à incidence financière annuelle. Il en rend alors compte.
+
+@budget 1 | Principe de gratuité ; code de l'éducation L132-2
+? Une sortie obligatoire sur le temps scolaire, dans les programmes, peut être financée en partie par les familles.
+F
+> Ce qui est obligatoire est gratuit. Une contribution n'est possible que pour les sorties et voyages facultatifs, après vote du CA. Aucun élève ne doit être écarté pour une raison financière.
+
+@budget 2 | Circulaire du 16 juillet 2024 ; principes budgétaires
+? Qui paie la part des accompagnateurs d'un voyage scolaire ?
++ L'établissement, sur ses ressources, jamais les familles
+- Les familles, par une majoration de leur participation
+- Les accompagnateurs eux-mêmes
+- Le professeur organisateur
+> Le coût des accompagnateurs ne peut pas être répercuté sur les familles. Le CA vote le programme, le budget, la contribution des familles et la charte des voyages.
+
+@budget 2 | Fonds sociaux
+? Une famille ne peut plus payer la cantine. Quelle est la meilleure réponse ?
++ Étudier une aide du fonds social, avec l'assistante sociale
+- Exclure l'élève de la demi-pension dès le premier impayé
+- Demander au professeur principal d'appeler la famille
+- Attendre la fin de l'exercice budgétaire
+> Le fonds social (collégien ou lycéen, cantine) est attribué par le chef d'établissement, après avis d'une commission selon les critères débattus au CA. Le respect de l'anonymat est essentiel.
+
+@budget 1 | Code de l'éducation R531-52
+? Qui fixe les tarifs de la restauration scolaire d'un collège public ?
++ Le département
+- Le conseil d'administration
+- L'agent comptable
+- Le rectorat
+> La collectivité de rattachement a la compétence de restauration et d'hébergement : le département pour les collèges, la région pour les lycées.
+
+@budget 2 | Ordonnance n° 2022-408 du 23 mars 2022
+? Depuis le 1er janvier 2023, quel est le régime de responsabilité financière ?
++ Un régime unifié, pour ordonnateurs et comptables, en cas de faute grave
+- La responsabilité personnelle et pécuniaire du seul comptable
+- L'absence de toute responsabilité financière de l'ordonnateur
+- Une responsabilité collective du conseil d'administration
+> C'est la responsabilité des gestionnaires publics (RGP), jugée par la Cour des comptes. Elle remplace la RPP des comptables. Elle vise la faute grave ayant causé un préjudice financier significatif.
+
+@budget 1 | Dotation horaire
+? Que contient la DHG d'un établissement ?
++ Des heures postes et des heures supplémentaires annuelles
+- Les crédits de fonctionnement du département
+- Les salaires des agents techniques
+- Les crédits de manuels scolaires
+> HP : heures postes, assurées dans les services. HSA : heures supplémentaires année. La DHG vient de l'État (DSDEN pour les collèges, rectorat pour les lycées). Ce sont des moyens, pas des euros.
+
+@budget 2 | IH2EF, Conseil d'administration ; code de l'éducation R421-9
+? Le CA rejette deux fois la proposition d'emploi de la dotation horaire. Qui décide ?
++ Le chef d'établissement, au nom de l'État
+- Le recteur, après avis du CSA
+- La collectivité et l'autorité académique, conjointement
+- Le conseil pédagogique
+> Le second vote a lieu dans les 10 jours. En cas de nouveau rejet, le chef d'établissement arrête l'emploi des dotations en qualité de représentant de l'État.
+
+@budget 2 | IH2EF, calendrier du CA
+? Associe chaque dossier à sa période habituelle au CA.
+~ Installation des instances => Octobre-novembre
+~ Budget de l'année N+1 => Fin novembre-décembre
+~ Dotation horaire => Février-mars
+~ Compte financier => Mars-avril
+~ Structure définitive et bilan => Juin-juillet
+> Cette trame est utile pour donner un calendrier crédible à tes pistes d'action.
+
+@budget 3 | Autonomie de l'EPLE
+? Avec une DHG constante, quelle marge de manœuvre un principal peut-il réellement mobiliser ?
++ Les heures de marge, pour dédoubler ou co-enseigner selon les priorités du projet
+- La suppression d'un enseignement obligatoire, pour financer des options locales
+- Le transfert de crédits de restauration vers des heures d'enseignement
+- Le recrutement direct de professeurs titulaires sur les postes vacants
+> La marge horaire est le levier de l'autonomie pédagogique. Le conseil pédagogique en débat, le CA vote. Relie toujours l'emploi des moyens à un diagnostic et à une évaluation.
+
+@budget 2 | Taxe d'apprentissage
+? Quels établissements peuvent percevoir le solde de la taxe d'apprentissage ?
++ Les lycées professionnels et technologiques
++ Les établissements dotés d'une SEGPA
+- Tous les collèges, pour leur fonctionnement général
+- Les écoles élémentaires
+> Les entreprises désignent les bénéficiaires habilités, via la plateforme SOLTéA. Les fonds servent aux dépenses des formations concernées. Vérifie l'habilitation de l'établissement auprès des services régionaux.
+
+@budget 3 | Régie
+? À quoi sert une régie dans un EPLE ?
++ Permettre à un agent d'encaisser ou de payer de petites sommes pour le compte du comptable
+- Élaborer avec la collectivité le projet de budget soumis au conseil d'administration
+- Contrôler la régularité des opérations passées par l'agent comptable de l'établissement
+- Gérer la répartition des heures supplémentaires entre les disciplines
+> Elle est créée par décision du chef d'établissement, avec l'accord de l'agent comptable. Hors régie, un personnel qui manie des fonds publics s'expose à une gestion de fait.
+
+@budget 2 | Association et EPLE
+? Un professeur encaisse l'argent d'un voyage sur son compte personnel, « pour simplifier ». Quel est le risque principal ?
++ Une gestion de fait
+- Un simple retard comptable
+- Une perte d'annualité
+- Aucun, si le CA est informé
+> Seul le comptable, ou un régisseur, manie les deniers publics. Le FSE ou la MDL peuvent soutenir un voyage par un don à l'EPLE, voté par l'association puis accepté par le CA.
+
+@budget 1 | Financement de l'EPLE
+? Associe chaque dépense à son financeur principal.
+~ Salaires des enseignants => État
+~ Entretien du bâtiment d'un collège => Le département
+~ Manuels scolaires du collège => État, crédits pédagogiques
+~ Équipement d'un lycée => La région
+> La dotation globale de fonctionnement (DGF) versée par la collectivité couvre surtout le service ALO et une partie de l'AP.
+
+@budget 3 | IH2EF, De la préparation du budget à son exécution
+? Que nous apprend le premier chiffre du code d'activité dans le budget ?
++ L'origine du financement
+- Le niveau de classe concerné
+- Le numéro de l'exercice
+- L'ordre de priorité de la dépense
+> 0 : établissement. 1 : État. 2 : collectivité. Cela permet de suivre les crédits affectés et d'en rendre compte au financeur.
+
+@budget 2 | Contrôle interne
+? Tu arrives dans un établissement. Quels documents demandes-tu d'abord pour un diagnostic financier ?
++ Les derniers comptes financiers et le fonds de roulement
++ Le budget en cours et ses DBM
++ L'état des créances des familles
+- Les bulletins de salaire des enseignants
+- Le relevé des notes du DNB
+> Complète par les contrats en cours, les conventions, les délégations de signature et un entretien avec l'agent comptable.
+
+@lpro 1 | Fiche lycée pro ; Eduscol, réforme des lycées professionnels
+? Que signifie PFMP ?
++ Période de formation en milieu professionnel
+- Parcours de formation aux métiers de la production
+- Plan de formation des maîtres de stage professionnels
+- Période de formation des métiers publics
+> Elle est obligatoire pour obtenir le diplôme, encadrée par une convention et évaluée. À distinguer du stage d'observation de 3e.
+
+@lpro 1 | Fiche lycée pro
+? Qui assure la coordination des enseignements professionnels et l'organisation des plateaux techniques ?
++ Le DDFPT
+- Le CPE
+- Le CFC du GRETA
+- L'IEN-IO
+> Directeur délégué aux formations professionnelles et technologiques, ancien « chef de travaux ». Il conseille le chef d'établissement, sans être personnel de direction.
+
+@lpro 2 | Service-public.gouv.fr ; arrêté du 22 avril 2026
+? Comment est organisée la terminale professionnelle depuis la rentrée 2026 ?
++ Deux semaines de parcours personnalisé avant la mi-mars
+- Six semaines de parcours différencié en mai et juin
+- Quatre semaines de parcours différencié en mai
+- Un trimestre entier en entreprise
+> Attention, ta fiche de 2025 décrit l'ancien « parcours en Y » : 6 semaines en 2024-2025, puis 4 en 2025-2026. Depuis la rentrée 2026, l'élève choisit 2 semaines supplémentaires en entreprise ou 2 semaines de préparation à la poursuite d'études, avant la clôture des vœux Parcoursup.
+
+@lpro 2 | Service-public.gouv.fr
+? Pendant les deux semaines du parcours personnalisé de terminale professionnelle, quelles options sont proposées ?
++ Deux semaines de formation en milieu professionnel, en plus des PFMP obligatoires
++ Un accompagnement préparant à la poursuite d'études
+- Deux semaines de vacances supplémentaires
+- Le passage anticipé des épreuves du bac
+> Les semaines en entreprise ouvrent droit à l'allocation versée par l'État. Cette organisation s'ajoute aux heures de soutien au parcours.
+
+@lpro 1 | Eduscol, Un bureau des entreprises dans chaque lycée professionnel
+? Quel est le rôle du bureau des entreprises ?
++ Développer les liens avec les entreprises, les stages et l'insertion
+- Gérer la taxe d'apprentissage pour le compte de la région académique
+- Recruter les enseignants contractuels des disciplines professionnelles
+- Assurer la vente au public des objets confectionnés par les élèves
+> Un dans chaque lycée professionnel, animé par un responsable (RBDE). Il aide à trouver des PFMP et suit l'insertion des anciens élèves.
+
+@lpro 1 | Réforme de la voie professionnelle
+? Qui finance l'allocation versée aux lycéens professionnels pendant leurs PFMP ?
++ L'État
+- L'entreprise d'accueil
+- La région
+- Le lycée, sur son budget
+> Versée par l'Agence de services et de paiement, elle augmente avec le niveau : 50 € par semaine la première année, 75 € la deuxième, 100 € la troisième. Le suivi se fait dans ApLyPro.
+
+@lpro 2 | Fiche lycée pro ; code de l'éducation L124-6
+? Un élève passe plus de 44 jours de PFMP dans la même entreprise pendant l'année. Quelle est la conséquence ?
++ L'entreprise doit lui verser une gratification
+- La convention devient un contrat de travail
+- L'allocation de l'État est supprimée
+- La PFMP n'est plus validée
+> La gratification est due au-delà de deux mois, soit 44 jours de présence effective, consécutifs ou non. Elle s'ajoute à l'allocation de l'État.
+
+@lpro 1 | Niveaux de qualification
+? Associe chaque diplôme à son niveau.
+~ CAP => Niveau 3
+~ Baccalauréat professionnel => Niveau 4
+~ BTS => Niveau 5
+~ Licence professionnelle et BUT => Niveau 6
+~ Master => Niveau 7
+> Les anciennes appellations (niveau V, IV, III…) ne sont plus en usage depuis 2019.
+
+@lpro 2 | Réforme de la voie professionnelle
+? Qu'est-ce qu'une famille de métiers ?
++ Une seconde professionnelle regroupant des spécialités proches, avant le choix en première
+- Un groupement d'entreprises partenaires d'un lycée, qui accueille ses élèves en stage
+- Une filière réservée aux élèves de SEGPA, avec un accès direct au CAP
+- Un réseau de lycées de même spécialité, qui mutualisent leurs plateaux techniques
+> Elle permet une spécialisation progressive. Toutes les spécialités de bac pro n'en font pas partie. Au collège, c'est un point clé pour accompagner l'orientation.
+
+@lpro 1 | GRETA
+? Qu'est-ce qu'un GRETA ?
++ Un groupement d'EPLE qui organise la formation continue des adultes
+- Un centre de formation d'apprentis géré par une branche professionnelle
+- Un service du rectorat chargé de l'orientation des élèves de lycée
+- Une association d'anciens élèves qui aide à l'insertion des diplômés
+> Un établissement support porte la gestion, avec une convention constitutive et une assemblée générale des chefs d'établissement membres. Outil de gestion : PROGRE.
+
+@lpro 2 | GRETA et CFA ; IH2EF, L'apprentissage en EPLE
+? Associe chaque sigle à son activité.
+~ GRETA => Formation continue des adultes
+~ CFA => Formation des apprentis
+~ UFA => Apprentissage au sein d'un établissement scolaire
+~ FCIL => Formation complémentaire d'initiative locale
+~ GIP FCIP => Appui académique à la formation continue et à l'insertion
+> Un même lycée peut accueillir des élèves, des apprentis et des stagiaires adultes. Mixer ces publics est un enjeu d'organisation pédagogique et de plateaux techniques.
+
+@lpro 1 | Fiche lycée pro, point corrigé
+? Que signifie PSAD dans la lutte contre le décrochage ?
++ Plateforme de suivi et d'appui aux décrocheurs
+- Prestataire de santé à domicile
+- Programme scolaire d'aide aux devoirs
+- Pôle de suivi des absences et départs
+> Erreur présente dans ta fiche lycée pro, à corriger. Les PSAD réunissent localement établissements, CIO, missions locales, MLDS et autres partenaires pour proposer une solution à chaque jeune.
+
+@lpro 2 | Fiche lycée pro ; circulaire « Tous droits ouverts », 2023
+? Qu'est-ce que le PAFI ?
++ Un parcours aménagé de formation initiale, pour prévenir le décrochage
+- Un plan d'aide au financement de l'internat, pour les familles modestes
+- Un programme d'accueil des formateurs industriels en lycée professionnel
+- Un projet académique de formation des inspecteurs et des chefs d'établissement
+> Le jeune garde son statut scolaire et découvre d'autres activités avec des partenaires. « Tous droits ouverts » s'appuie sur ce cadre.
+
+@lpro 2 | Fiche lycée pro
+? À qui s'adresse le parcours Ambition emploi (PAE) ?
++ Aux jeunes sans solution après leur formation professionnelle
+- Aux élèves de 3e volontaires pour la voie professionnelle
+- Aux apprentis en rupture de contrat uniquement
+- Aux enseignants en reconversion
+> Le lycée reste mobilisé après l'examen, avec la mission locale. Ne l'écris pas « ambition avenir », comme dans le glossaire de ta fiche.
+
+@lpro 2 | Fiche lycée pro
+? Qui intervient dans le dispositif Avenir Pro auprès des élèves de terminale professionnelle ?
++ France Travail et les missions locales
+- Les chambres régionales des comptes
+- Les CIO uniquement
+- Les inspecteurs du travail
+> Des ateliers de préparation à l'emploi, puis un accompagnement plus ciblé pour ceux qui visent une insertion directe.
+
+@lpro 2 | Code du travail, travaux réglementés
+? Un élève mineur doit utiliser une machine dangereuse en atelier. Quelle condition doit être remplie ?
++ Une déclaration de dérogation à l'inspection du travail
+- Une simple autorisation orale du professeur
+- Un vote annuel du conseil de discipline
+- L'accord de l'agent comptable
+> La déclaration est valable 3 ans et concerne l'établissement comme l'entreprise d'accueil. Elle suppose l'évaluation des risques (DUERP), une formation à la sécurité et l'aptitude médicale.
+
+@lpro 3 | Fiche lycée pro
+? Un enseignant de mécanique répare la voiture d'un collègue sans ordre de réparation. Pourquoi est-ce grave ?
++ En cas d'accident, la responsabilité du chef d'établissement peut être engagée
+- L'élève concerné ne peut plus valider son année ni son diplôme
+- Le GRETA doit rembourser à la région l'usage de l'atelier
+- Le DDFPT devient ordonnateur à la place du chef d'établissement
+> L'ordre de réparation formalise la commande, l'intérêt pédagogique et les responsabilités. Les tarifs et la vente des objets confectionnés relèvent du CA et passent par la comptabilité.
+
+@lpro 2 | Carte des formations
+? Qui arrête la carte régionale des formations professionnelles initiales sous statut scolaire ?
++ La région, en accord avec l'autorité académique
+- Le chef d'établissement, après vote du CA
+- Le département, pour les lycées de son territoire
+- Le ministère, spécialité par spécialité
+> C'est un partage de compétence. Le jury 2026 regrette que les candidats méconnaissent la carte des formations et les besoins de recrutement (ingénieurs, bâtiment). Les moyens en postes viennent de l'État.
+
+@lpro 1 | Label
+? Que distingue le label « Lycée des métiers » ?
++ Un établissement qui offre une palette de parcours autour d'un ensemble de métiers
+- Un lycée réservé aux apprentis, sous contrat avec un centre de formation
+- Un lycée classé en éducation prioritaire au titre de ses filières industrielles
+- Un lycée géré avec une entreprise, qui en finance les plateaux techniques
+> Autre label : « Campus des métiers et des qualifications », un réseau territorial (lycées, CFA, universités, entreprises, laboratoires) autour d'une filière. Il en existe près de 120.
+
+@lpro 2 | Évaluation dans la voie professionnelle
+? Que signifie CCF ?
++ Contrôle en cours de formation
+- Certificat complémentaire de formation
+- Commission consultative de la formation
+- Conseil du centre de formation
+> Une part des épreuves des diplômes professionnels est évaluée par les formateurs pendant la formation. L'organisation, l'équité et la traçabilité relèvent du pilotage de l'établissement.
+
+@lpro 2 | Voie professionnelle, chiffres de la rentrée 2026
+? Quelle est la moyenne d'élèves par classe en lycée professionnel à la rentrée 2026 ?
++ Environ 19
+- Environ 12
+- Environ 25
+- Environ 30
+> 18,7 élèves en lycée professionnel, contre 25,3 au collège et 30,5 en lycée général et technologique. Le lycée professionnel accueille 667 200 élèves, soit près d'un lycéen sur trois.
+
+@lpro 2 | Affectation
+? Après une 3e, quelles voies professionnelles un élève peut-il demander ?
++ Une seconde professionnelle
++ Une première année de CAP
++ Un contrat d'apprentissage
+- Une terminale professionnelle
+- Un certificat de spécialisation
+> Le CAP se prépare en 2 ans et accueille en priorité les élèves de SEGPA et de 3e prépa-métiers. Le certificat de spécialisation, ex-mention complémentaire, se prépare après un diplôme.
+
+@lpro 1 | Collège et voie professionnelle
+? À quoi sert la classe de troisième prépa-métiers ?
++ Découvrir des métiers et mûrir un projet, en gardant les acquis du socle
+- Obtenir un CAP en un an, avant d'entrer en première professionnelle
+- Accueillir les élèves exclus de leur collège, dans un cadre plus souple
+- Remplacer la SEGPA dans les collèges qui n'en disposent pas
+> Elle est souvent implantée en lycée professionnel et prépare au DNB, série professionnelle. Elle s'adresse à des élèves volontaires.
+
+@lpro 3 | Mini-cas
+? Tu deviens proviseur adjoint d'un lycée professionnel où l'absentéisme augmente pendant les PFMP. Quelle première démarche est la plus solide ?
++ Croiser les données par section avec le DDFPT, les professeurs référents et le bureau des entreprises
+- Supprimer les PFMP des sections concernées et les remplacer par des projets en atelier
+- Convoquer un conseil de discipline pour chaque élève absent plus de deux jours
+- Attendre le bilan de fin d'année, puis le présenter au conseil d'administration
+> Diagnostic partagé, puis actions : préparation des élèves, visites et appels de suivi, vivier d'entreprises, retour d'expérience. Indicateurs : taux de présence, ruptures, élèves sans lieu de stage.
+
+@ep 1 | Éducation prioritaire
+? Que signifie REP+ ?
++ Réseau d'éducation prioritaire renforcé
+- Réseau d'établissements à projet
+- Réseau éducatif de proximité
+- Regroupement d'écoles primaires
+> Un réseau réunit un collège et ses écoles de secteur. Les REP+ concentrent les plus grandes difficultés sociales.
+
+@ep 1 | Repères et références statistiques 2026
+? Quel est l'ordre de grandeur du nombre de collèges en éducation prioritaire ?
++ 365 en REP+ et 730 en REP
+- 100 en REP+ et 200 en REP
+- 1 000 en REP+ et 2 000 en REP
+- 730 en REP+ et 365 en REP
+> Environ 21 % des élèves des premier et second degrés publics et privés sont concernés, selon les données relayées en 2026. Retiens : environ 1 100 réseaux, un tiers en REP+.
+
+@ep 1 | Refondation de l'éducation prioritaire, 2014
+? Quel document décrit les pratiques attendues dans les réseaux d'éducation prioritaire ?
++ Le référentiel de l'éducation prioritaire
+- Le vademecum des collectivités
+- Le référentiel métier des personnels de direction
+- La charte des cités éducatives
+> Publié en 2014. C'est un outil de pilotage utile partout, y compris hors éducation prioritaire.
+
+@ep 2 | Référentiel de l'éducation prioritaire
+? Lesquelles sont des priorités du référentiel de l'éducation prioritaire ?
++ Garantir l'acquisition du « lire, écrire, parler »
++ Conforter une école bienveillante et exigeante
++ Coopérer avec les parents et les partenaires
++ Favoriser le travail collectif de l'équipe éducative
+- Créer des classes de niveau permanentes
+- Externaliser la vie scolaire
+> Les deux autres : accueillir, accompagner, soutenir et former les personnels ; renforcer le pilotage et l'animation des réseaux. Six priorités en tout.
+
+@ep 1 | Éducation prioritaire
+? Quelle mesure concerne le service des enseignants de collège en REP+ ?
++ Une pondération de 1,1 de leurs heures d'enseignement
+- Une réduction de service de moitié
+- Une prime remplaçant les heures supplémentaires
+- Une 19e heure obligatoire
+> Une heure compte pour 1,1 heure : cela libère du temps de concertation, de travail en équipe, de suivi des élèves et de lien avec les familles. Au pilote d'en faire un temps utile.
+
+@ep 2 | Éducation prioritaire
+? La pondération des heures d'enseignement s'applique de la même façon en REP et en REP+.
+F
+> Elle est réservée aux REP+. Les deux labels ouvrent droit à une indemnité, nettement plus élevée en REP+, avec une part modulable.
+
+@ep 2 | Pilotage des réseaux
+? Qui siège habituellement dans le pilotage d'un réseau d'éducation prioritaire ?
++ Le principal du collège
++ L'IEN de la circonscription
++ Un IA-IPR référent
+- Le président du conseil régional
+- L'agent comptable
+> Le comité de pilotage s'appuie sur un coordonnateur de réseau. Les directeurs d'école y sont associés. Enjeu : la continuité école-collège au service des apprentissages.
+
+@ep 1 | Politique de la ville
+? Quelle est la différence entre REP et QPV ?
++ REP est un label scolaire, QPV un zonage de la politique de la ville
+- REP désigne des lycées en difficulté, QPV des collèges très fragiles
+- REP relève d'une décision du maire, QPV d'une décision du recteur
+- Ce sont deux noms successifs du même dispositif depuis 2015
+> Les quartiers prioritaires de la politique de la ville sont définis selon le revenu des habitants (loi Lamy du 21 février 2014). Un collège hors REP peut accueillir beaucoup d'élèves de QPV.
+
+@ep 2 | Cités éducatives
+? Qui pilote une cité éducative au niveau local ?
++ Le trio préfet, autorité académique et maire
+- Le principal du collège et son conseil d'administration
+- Le conseil départemental et la CAF
+- La région académique et la région
+> Lancées en 2019, elles visent les 0-25 ans des grands quartiers prioritaires, avant, pendant et après l'école. Un collège « chef de file » coordonne souvent les acteurs scolaires.
+
+@ep 1 | Politique de la ville
+? Que signifie PRE dans la politique de la ville ?
++ Programme de réussite éducative
+- Projet régional d'éducation
+- Parcours de remédiation à l'école
+- Plan de rénovation des établissements
+> Il propose un accompagnement individualisé à des enfants repérés comme fragiles, de 2 à 16 ans, avec leur famille. Il est porté le plus souvent par la commune, un CCAS ou une caisse des écoles.
+
+@ep 2 | Contrats locaux d'accompagnement
+? À quoi sert un contrat local d'accompagnement (CLA) ?
++ Donner des moyens progressifs à un établissement fragile, hors label REP
+- Recruter des AESH pour les établissements les plus éloignés des grandes villes
+- Financer la restauration des élèves boursiers dans les quartiers prioritaires
+- Remplacer le projet d'établissement pendant une phase d'évaluation externe
+> Contractualisation sur trois ans avec l'académie, à partir d'un projet. Il permet de lisser les effets de seuil de la carte de l'éducation prioritaire.
+
+@ep 2 | Ministère, rentrée 2026-2027
+? Que sont les « Collèges en progrès », identifiés depuis janvier 2026 ?
++ Des collèges où se concentre la grande difficulté scolaire, accompagnés après un diagnostic à 360 degrés
+- Des collèges privés sous contrat, volontaires pour accueillir des élèves de quartiers prioritaires
+- Des collèges classés en REP+ à la rentrée 2026, après la révision complète de la carte nationale
+- Des collèges qui expérimentent la tenue commune et la suppression des notes en sixième
+> 756 collèges, avec une feuille de route locale. C'est un dispositif distinct de l'éducation prioritaire, même si beaucoup de ces collèges sont aussi classés REP ou REP+.
+
+@ep 2 | Ministère, rentrée 2026-2027
+? Où en est la carte de l'éducation prioritaire fin 2026 ?
++ Elle n'a pas été révisée depuis 2015, et des discussions sont annoncées pour 2027
+- Elle a été entièrement refondue à la rentrée 2026, avec 200 entrées et sorties
+- Elle a été supprimée au profit des cités éducatives et des contrats locaux
+- Elle est révisée chaque année par les recteurs, selon l'IPS des collèges
+> La révision était prévue tous les quatre ans. En attendant, 21 collèges à très faible IPS reçoivent des moyens supplémentaires.
+
+@ep 1 | Indicateurs
+? Que mesure l'IPS d'un établissement ?
++ Le caractère plus ou moins favorable de l'environnement social des élèves
+- Le niveau scolaire moyen des élèves aux évaluations nationales
+- Le nombre d'incidents graves rapporté au nombre d'élèves
+- La part des élèves boursiers parmi les demi-pensionnaires
+> L'indice de position sociale est calculé à partir des professions des parents. Il est public depuis 2022. Un IPS moyen se lit avec l'écart-type, qui renseigne sur la mixité.
+
+@ep 2 | Dédoublements
+? Quelles classes sont dédoublées en éducation prioritaire ?
++ CP et CE1
++ Grande section
+- Sixième
+- CM2
+> Le dédoublement a commencé en 2017 par les CP de REP+. Au collège, l'effort porte sur l'accompagnement, la concertation et Devoirs faits.
+
+@ep 1 | Repères historiques
+? Remets ces étapes de l'éducation prioritaire dans l'ordre.
+1. Création des ZEP
+2. Réseaux « ambition réussite »
+3. Programme ÉCLAIR
+4. Refondation et création des REP et REP+
+5. Cités éducatives
+> 1981 (Alain Savary), 2006, 2011, 2014-2015, 2019. Le principe d'origine : donner plus à ceux qui ont le moins.
+
+@ep 3 | Mini-cas
+? Nouveau principal en REP+, tu constates que le temps libéré par la pondération est peu utilisé. Quelle action est la plus pertinente ?
++ Inscrire un créneau commun à l'emploi du temps, avec un programme construit avec le conseil pédagogique
+- Exiger une présence hebdomadaire de 35 heures, contrôlée par la vie scolaire
+- Retirer le bénéfice de la pondération aux enseignants absents des réunions
+- Laisser chacun organiser son temps, au nom de la liberté pédagogique
+> Un cadre, du sens et de la confiance : objets de travail issus du diagnostic (lecture, oral, évaluation), formation d'initiative locale, observation croisée. Indicateurs : participation, pratiques communes, progrès aux évaluations nationales.
+
+@ep 3 | Mini-cas
+? Dans une note sur l'éducation prioritaire, quel levier relie le mieux collège, écoles et familles ?
++ Un cycle 3 travaillé en réseau, avec le conseil école-collège et des rencontres avec les parents
+- Un test de positionnement avant l'entrée en sixième, organisé par le collège
+- La séparation des calendriers de réunion, pour alléger la charge des équipes
+- L'affichage du règlement intérieur du collège dans les écoles du secteur
+> Le conseil école-collège (L401-4) élabore un programme d'actions. Pense aux espaces parents, à la mallette des parents, au coordonnateur de réseau et aux associations du quartier.
+
+@ep 1 | Devoirs faits
+? À quel niveau « Devoirs faits » est-il obligatoire ?
++ En sixième
+- En troisième
+- Du CP à la troisième
+- En seconde
+> Depuis la rentrée 2023, pour tous les élèves de sixième ; il est proposé aux autres niveaux. Encadrement : professeurs, AED, associations, volontaires en service civique.
+
+@ep 2 | Territoires
+? Quel dispositif vise les élèves des territoires ruraux éloignés ?
++ Les territoires éducatifs ruraux
+- Les réseaux REP+
+- Les cités éducatives
+- Les contrats de ville
+> Les TER construisent un réseau autour d'un collège, pour l'ambition scolaire et la mobilité. On en compte 261, pour 441 000 élèves en 2026. À citer si le sujet place l'action dans un collège rural, comme en 2026.
+
+@ep 2 | Cordées de la réussite
+? Quel est l'objectif des Cordées de la réussite ?
++ Lutter contre l'autocensure par un accompagnement continu vers l'enseignement supérieur
+- Sélectionner dès la sixième les élèves destinés aux classes préparatoires
+- Financer la scolarité des boursiers dans les établissements privés
+- Organiser le remplacement des professeurs absents par des étudiants
+> Des établissements « têtes de cordée » (grandes écoles, universités, lycées à BTS ou CPGE) accompagnent des collèges et lycées « encordés », en priorité en éducation prioritaire, en QPV et en zone rurale.

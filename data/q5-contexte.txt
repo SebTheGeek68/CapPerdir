@@ -1,0 +1,436 @@
+@gouv 1 | Organisation du ministère
+? Associe chaque direction ou institution à sa mission.
+~ DGESCO => Politique pédagogique et éducative
+~ DGRH => Personnels
+~ DEPP => Statistiques et évaluation
+~ IGÉSR => Inspection générale, rapports et contrôle
+~ IH2EF => Formation des cadres
+> L'IH2EF est installé près de Poitiers. Ses rapports, comme les notes de la DEPP, nourrissent régulièrement les dossiers du concours.
+
+@gouv 1 | Services déconcentrés
+? Qui représente le recteur dans le département ?
++ Le DASEN
+- Le préfet
+- L'IEN de circonscription
+- Le directeur du CIO
+> Directeur académique des services de l'Éducation nationale, à la tête de la DSDEN. Il est aussi l'interlocuteur quotidien des collèges.
+
+@gouv 2 | Régions académiques
+? Combien y a-t-il de régions académiques et d'académies ?
++ 18 régions académiques et 30 académies
+- 13 régions académiques et 101 académies
+- 30 régions académiques et 18 académies
+- 18 régions académiques et 101 académies
+> Dans le Grand Est : trois académies (Strasbourg, Nancy-Metz, Reims). Le recteur de région académique coordonne avec le préfet et la région.
+
+@gouv 2 | Services de région académique
+? Associe chaque délégation régionale à son domaine.
+~ DRAIO => Information et orientation
+~ DRANE => Numérique éducatif
+~ DRAJES => Jeunesse, engagement et sports
+~ DRAREIC => Relations internationales
+~ DRAFPIC => Formation professionnelle
+> Des partenaires à citer dans une piste d'action selon le thème. Le jury 2026 a explicitement regretté l'absence de DRAIO et DRANE dans les copies.
+
+@gouv 1 | Partenaires économiques
+? Que signifie CLEE ?
++ Comité local école-entreprise
+- Commission locale d'évaluation des élèves
+- Conseil des lycées et écoles européennes
+- Centre de liaison enseignement-emploi
+> Il réunit établissements et acteurs économiques d'un bassin : visites, stages, forums, connaissance des métiers. Très utile pour le parcours Avenir.
+
+@gouv 1 | Bassin
+? À quoi sert le bassin d'éducation ?
++ Coordonner les établissements d'un territoire
+- Affecter les enseignants dans les postes vacants
+- Voter la carte scolaire du département
+- Gérer la restauration de plusieurs lycées
+> Le chef d'établissement y travaille les liaisons école-collège-lycée, l'orientation, la formation et la prévention. Le jury attend une réflexion à cette échelle.
+
+@gouv 2 | Instances de concertation
+? Associe chaque instance à son échelon.
+~ CSE => National
+~ CAEN => Académique
+~ CDEN => Départemental
+~ CA => L'établissement
+> CDEN et CAEN réunissent collectivités, personnels et usagers. Le CDEN est consulté sur la carte scolaire.
+
+@gouv 1 | Éducation artistique
+? Associe chaque sigle culturel à sa définition.
+~ PEAC => Parcours d'éducation artistique et culturelle
+~ DRAC => Service de l'État pour la culture en région
+~ ADAGE => Application des projets culturels
+~ DAAC => Délégation académique à la culture
+> La part collective du pass Culture finance des actions de la 6e à la terminale, réservées dans ADAGE. Vérifie l'enveloppe annuelle, qui a été réduite ces dernières années.
+
+@gouv 2 | Partenaires sociaux et de santé
+? Associe chaque partenaire à son apport.
+~ ARS => Santé et médico-social
+~ CAF => Soutien à la parentalité et aux familles
+~ Mission locale => Insertion des 16-25 ans
+~ PJJ => Mineurs suivis par la justice
+~ ASE => Protection de l'enfance au département
+> Un partenariat se formalise : besoin, convention votée au CA, référent, bilan. C'est ce qui rend crédible une action avec l'extérieur.
+
+@gouv 2 | Accueil d'un intervenant
+? Une association propose une action en classe. Quelles vérifications fais-tu ?
++ Son agrément ou, à défaut, l'examen de son contenu
++ La cohérence avec le projet d'établissement
++ La présence d'un enseignant ou d'un personnel pendant la séance
+- L'appartenance religieuse des intervenants
+- L'accord de l'agent comptable sur le fond
+> L'agrément national ou académique est un gage de sérieux. Le respect de la laïcité et de la neutralité s'impose. L'attestation d'honorabilité se développe pour les intervenants extérieurs.
+
+@gouv 2 | Relations avec les parents
+? Quelles actions renforcent réellement la coopération avec les familles ?
++ Un café des parents sur un thème précis
++ Des rencontres avec traduction si besoin
++ Un espace parents dans l'établissement
+- La seule publication des notes sur l'ENT
+- Une convocation systématique à chaque retard
+> L111-4 reconnaît les parents comme membres de la communauté éducative. La circulaire de 2026 veut renouer un lien jugé distendu par la sécurisation et la numérisation. Une charte Parents-École doit être signée par les familles.
+
+@gouv 3 | Collectivité de rattachement
+? Quels sujets relèvent du dialogue avec le conseil départemental, au collège ?
++ Travaux et équipements
++ Restauration scolaire
++ Dotation de fonctionnement
++ Sectorisation des collèges
+- Répartition des heures d'enseignement
+- Évaluation des professeurs
+> En Alsace, il s'agit de la Collectivité européenne d'Alsace. La convention entre l'EPLE et sa collectivité précise objectifs et moyens.
+
+@lgt 1 | Lycée général et technologique
+? Combien d'enseignements de spécialité un élève de la voie générale suit-il ?
++ 3 en première, puis 2 en terminale
+- 2 en première, puis 3 en terminale
+- 3 en première et en terminale
+- 4 en première, puis 2 en terminale
+> 4 heures chacun en première, 6 heures en terminale. Fin 2026, le gouvernement annonce une limite de 20 combinaisons de spécialités par lycée en première.
+
+@lgt 1 | Baccalauréat
+? Quelle est la répartition des coefficients au baccalauréat général et technologique ?
++ 60 % d'épreuves terminales, 40 % de contrôle continu
+- 50 % et 50 %
+- 40 % d'épreuves terminales, 60 % de contrôle continu
+- 100 % d'épreuves terminales
+> Un allègement du contrôle continu en première a été annoncé le 7 décembre 2026, avec un report vers la terminale. Vérifie les textes d'application avant de le présenter comme acquis.
+
+@lgt 1 | Épreuve anticipée de mathématiques
+? Quelle épreuve du baccalauréat a été passée pour la première fois en juin 2026 ?
++ Une épreuve anticipée de mathématiques en première
+- Une épreuve de physique en seconde
+- Le grand oral en première
+- Une épreuve d'éducation civique en terminale
+> Voies générale et technologique, 2 heures, sans calculatrice, coefficient 2 à la première session.
+
+@lgt 1 | Diplôme national du brevet
+? Quel est le poids des épreuves terminales au DNB depuis la session 2026 ?
++ 60 %
+- 40 %
+- 50 %
+- 100 %
+> Contrôle continu : 40 %, à partir des notes de 3e. Le taux de réussite est passé de 85,5 % en 2025 à 81,6 % en 2026.
+
+@lgt 1 | Socle commun
+? Combien de domaines compte le socle commun de 2015 ?
++ 5
+- 3
+- 7
+- 8
+> Langages pour penser et communiquer ; méthodes et outils pour apprendre ; formation de la personne et du citoyen ; systèmes naturels et techniques ; représentations du monde et activité humaine. De nouveaux programmes entrent progressivement en vigueur.
+
+@lgt 1 | Cycles
+? Associe chaque cycle à ses niveaux.
+~ Cycle 2 => CP, CE1, CE2
+~ Cycle 3 => CM1, CM2, 6e
+~ Cycle 4 => 5e, 4e, 3e
+> Le cycle 3 à cheval sur l'école et le collège fonde le rôle du conseil école-collège.
+
+@lgt 2 | Décret du 10 mars 2026
+? Quel est le statut des groupes de besoins en français et en mathématiques en 6e et 5e à la rentrée 2026 ?
++ Ils sont devenus facultatifs, au choix de l'établissement
+- Ils restent obligatoires sur tout l'horaire des deux niveaux
+- Ils sont étendus aux classes de 4e et de 3e
+- Ils sont interdits, au profit de classes hétérogènes
+> Une décision d'autonomie à piloter : diagnostic, débat au conseil pédagogique, vote de l'emploi de la dotation au CA, évaluation des effets.
+
+@lgt 2 | Voie technologique
+? Associe chaque série technologique à son domaine.
+~ STMG => Management et gestion
+~ STI2D => Industrie et développement durable
+~ ST2S => Santé et social
+~ STL => Laboratoire
+~ STHR => Hôtellerie et restauration
+> S'y ajoutent STD2A (design), S2TMD (théâtre, musique, danse) et STAV (agronomie, en lycée agricole).
+
+@lgt 2 | Nouveaux programmes
+? Remets dans l'ordre l'entrée en vigueur des nouveaux programmes de français et de mathématiques au cycle 4.
+1. Cinquième
+2. Quatrième
+3. Troisième
+> Rentrées 2026, 2027 et 2028. Au lycée, les nouveaux programmes de mathématiques s'appliquent en 2de et 1re GT en 2026, puis en terminale en 2027.
+
+@lgt 2 | Fin de seconde
+? Que se passe-t-il en fin de seconde générale et technologique pour l'orientation ?
++ L'élève choisit ses spécialités ou une série technologique
+- L'élève passe un examen national pour accéder à la première
+- L'élève est affecté en première par la plateforme Parcoursup
+- L'élève doit redoubler s'il souhaite changer de voie
+> Le conseil de classe recommande pour les spécialités, il ne décide pas : le choix appartient à la famille. Des passerelles existent entre voies.
+
+@lgt 3 | Rapport IGÉSR sur la réforme du lycée
+? Quels effets de la réforme du lycée le rapport de 2023 résumé dans ta fiche relève-t-il ?
++ L'affaiblissement du groupe classe
++ La complexité des emplois du temps
++ Le stress lié à l'évaluation et à l'orientation
+- La disparition totale des séries technologiques
+- La baisse du nombre de spécialités à une par élève
+> Points positifs : liberté de choix et personnalisation. Leviers en établissement : professeurs référents, projet d'évaluation, vie de classe, espaces de travail.
+
+@lgt 2 | Projet d'évaluation
+? À quoi sert le projet d'évaluation d'un lycée ?
++ Garantir des principes communs et l'équité du contrôle continu
+- Fixer une moyenne identique pour toutes les classes
+- Remplacer les bulletins
+- Évaluer les enseignants
+> Il est travaillé en conseil pédagogique, présenté au CA et porté à la connaissance des familles. Voir le vademecum dans ton dossier.
+
+@num 1 | Applications institutionnelles
+? Associe chaque application à sa fonction.
+~ SIECLE => Base administrative des élèves
+~ STSWEB => Services et structures d'enseignement
+~ LSU => Bilans du CP à la 3e
+~ LSL => Livret du lycéen
+~ Cyclades => Examens et concours
+> STSWEB décrit la structure et les services des enseignants, en lien avec le logiciel d'emploi du temps. C'est la base de la validation des moyens et des heures.
+
+@num 1 | Accès aux applications
+? Associe chaque service à son public.
+~ EduConnect => Élèves et responsables légaux
+~ ARENA => Personnels, portail académique
+~ GAR => Accès sécurisé aux ressources numériques
+~ ENT => Toute la communauté éducative
+> Le gestionnaire d'accès aux ressources (GAR) limite les données transmises aux éditeurs, ce qui en fait un argument RGPD.
+
+@num 1 | Compétences numériques
+? Quel outil certifie les compétences numériques des élèves ?
++ Pix
+- Magistère
+- Archipel
+- Onde
+> Certification en fin de cycle 4 et en terminale. Des parcours Pix sur l'IA sont obligatoires en 4e, en 2de et en première année de CAP.
+
+@num 2 | Outils de pilotage
+? Quel outil fournit au chef d'établissement des indicateurs pour son diagnostic ?
++ Archipel
+- Affelnet
+- Dém'Act
+- PRESTO
+> Les données du collège dans le sujet 2026 en étaient issues. On y trouve population, performances, personnels, parcours, avec des comparaisons.
+
+@num 2 | IA à l'école
+? Quelles affirmations correspondent au cadre d'usage de l'IA dans l'éducation (juin 2025) ?
++ L'usage par les élèves est encadré à partir de la 4e
++ On ne saisit pas de données personnelles dans une IA grand public
+- L'IA peut décider seule d'une orientation
+- Tout usage par les enseignants est interdit
+> L'humain reste responsable de la décision. Pour piloter : une charte, de la formation, une réflexion sur les devoirs et l'évaluation. Une heure dédiée à l'IA est annoncée en 2de GT pour la rentrée 2027.
+
+@num 2 | RGPD
+? Un professeur veut inscrire sa classe sur une application gratuite étrangère. Quelle est la bonne démarche ?
++ Vérifier la conformité avec toi et le DPD, et privilégier un outil du GAR ou d'apps.education.fr
+- L'autoriser, puisqu'elle est gratuite et que les élèves l'utilisent déjà chez eux
+- Demander à chaque élève de créer un compte avec son adresse personnelle
+- Faire voter l'application par le conseil de classe, puis informer les délégués
+> Finalité, minimisation des données, information des familles, durée de conservation, sécurité. Toute nouvelle utilisation entre dans le registre des traitements.
+
+@num 1 | Déconnexion
+? À quoi correspond la « pause » des ENT et logiciels de vie scolaire ?
++ Une suspension des notifications et mises à jour le soir et la nuit
+- Une fermeture complète pendant les semaines d'examens nationaux
+- Une maintenance mensuelle programmée par les services académiques
+- Une interdiction d'ouvrir l'ENT au collège en dehors des cours
+> De 20 h à 7 h. Le dossier de rentrée 2026 indique que 62 % des collèges et plus de la moitié des lycées l'appliquent. Elle s'inscrit dans le droit à la déconnexion et la santé des élèves.
+
+@num 2 | Applications du quotidien
+? Quelle application utilises-tu dans chaque situation ?
+~ Signaler une agression à l'académie => Faits établissement
+~ Transmettre une délibération du CA => Dém'Act
+~ Demander un tiers-temps au DNB => INCLUSCOL
+~ Consigner les adaptations d'un élève dys => LPI
+~ Réserver une offre culturelle => ADAGE
+> Savoir nommer le bon outil montre une vraie connaissance du métier.
+
+@referents 1 | Référents dans l'EPLE
+? Associe chaque référent à sa mission.
+~ Référent décrochage => Animer le GPDS et suivre les élèves
+~ Coordonnateur pHARe => Lutter contre le harcèlement
+~ Référent culture => Coordonner les projets artistiques
+~ RUPN => Accompagner les usages du numérique
+~ Référent égalité => Promouvoir l'égalité filles-garçons
+> RUPN : référent aux usages pédagogiques numériques. Ces missions peuvent être reconnues par une IMP ou une part de Pacte, selon les cas.
+
+@referents 1 | Référents dans l'EPLE
+? Quel rôle joue le référent laïcité ou l'interlocuteur « valeurs de la République » dans l'établissement ?
++ Conseiller l'équipe et faire le lien avec l'équipe académique
+- Contrôler la pratique religieuse des élèves et la signaler
+- Prononcer les sanctions en matière de laïcité
+- Autoriser ou refuser les absences pour fête religieuse
+> Il aide à prévenir et à qualifier les situations. La décision disciplinaire reste au chef d'établissement.
+
+@referents 2 | Indemnités pour mission particulière
+? Comment le chef d'établissement attribue-t-il les IMP ?
++ Sur proposition au CA, après avis du conseil pédagogique, puis décision du recteur
+- Seul et sans consultation, dans la limite de l'enveloppe reçue en début d'année
+- Par un vote du CA, qui choisit nominativement les bénéficiaires
+- À l'ancienneté, selon un barème national publié au Bulletin officiel
+> Le CA émet un avis sur les missions et les modalités. Une lettre de mission et un bilan rendent l'usage de ces moyens lisible.
+
+@referents 1 | Vie scolaire et accompagnement
+? Associe chaque personnel à sa mission principale.
+~ CPE => Politique éducative et vie scolaire
+~ PsyEN => Accompagnement psychologique et orientation
+~ AED => Surveillance et encadrement
+~ Professeur documentaliste => Éducation aux médias et à l'information
+~ Assistant social => Protection et accès aux droits
+> La circulaire de 2015 sur les missions des CPE les définit comme conseillers du chef d'établissement en matière de politique éducative.
+
+@referents 2 | Dispositifs
+? Associe chaque dispositif à son objet.
+~ Devoirs faits => Aide au travail personnel
+~ École ouverte => Accueil pendant les vacances
+~ 2S2C => Sport, santé, culture, civisme
+~ Mentorat => Accompagnement individuel par un jeune ou un professionnel
+> Mets toujours un dispositif au service d'un besoin repéré. Empiler les dispositifs sans diagnostic est un défaut classique de copie.
+
+@referents 1 | Éducation au développement durable
+? Quels leviers servent une politique d'éducation au développement durable ?
++ Les éco-délégués
++ Le label E3D
++ Le CESCE
+- L'agence comptable
+- Le conseil de discipline
+> L'élection d'éco-délégués est obligatoire dans chaque classe du collège au lycée. E3D : école ou établissement en démarche globale de développement durable.
+
+@referents 2 | Éducation aux médias
+? Quel organisme anime la Semaine de la presse et des médias dans l'école ?
++ Le CLEMI
+- Le CNED
+- Le CSEN
+- L'Onisep
+> Centre pour l'éducation aux médias et à l'information, rattaché à Réseau Canopé. Un référent EMI est prévu dans les établissements.
+
+@referents 3 | Mini-cas
+? Tu dois relancer la politique culturelle d'un collège rural. Quelle combinaison est la plus solide ?
++ Un référent culture, un volet au projet d'établissement, ADAGE, une convention avec un lieu proche et un bilan au CA
+- Une sortie annuelle au musée pour les classes volontaires, confiée au professeur d'arts plastiques et au CDI
+- Un grand spectacle offert à tous les élèves par le foyer socio-éducatif, le dernier jour avant les vacances
+- Une campagne d'affichage sur le pass Culture dans les couloirs, relayée sur l'ENT par la vie scolaire
+> Obstacles à anticiper : transport, coût, temps scolaire. Partenaires : DAAC, DRAC, collectivité. Indicateur : part d'élèves touchés par niveau.
+
+@actu 1 | Circulaire du 6 mai 2026, BO n° 19 du 7 mai 2026
+? Quelles sont les deux priorités pédagogiques de la circulaire de rentrée 2026 ?
++ L'acquisition du langage
++ Le développement du raisonnement scientifique
+- Le sport quotidien
+- Les langues régionales
+- L'uniforme à l'école
+> Signée par Édouard Geffray. Autres axes : climat scolaire, protection des élèves et des personnels, égalité filles-garçons en sciences. Elle annonce une consolidation, sans nouvelle réforme structurelle.
+
+@actu 1 | Circulaire de rentrée 2026
+? Quel ministre a signé la circulaire de rentrée 2026 ?
++ Édouard Geffray
+- Élisabeth Borne
+- Gabriel Attal
+- Nicole Belloubet
+> À corriger dans ton agrégat des lettres de rentrée. 2023 : Pap Ndiaye ; Gabriel Attal est arrivé après sa parution. 2024 : Nicole Belloubet. 2025 : Élisabeth Borne.
+
+@actu 1 | PISA 2025, publication du 8 septembre 2026
+? Que montrent les résultats de PISA 2025 pour la France ?
++ Un niveau parmi les plus faibles enregistrés, proche de la moyenne de l'OCDE
+- Une forte progression en mathématiques, au-dessus de la moyenne de l'OCDE
+- Une première place européenne en sciences, devant l'Estonie
+- Des écarts sociaux devenus parmi les plus faibles de l'OCDE
+> Environ 483 points en sciences, 458 en mathématiques et 456 en lecture. La baisse touche aussi la moyenne de l'OCDE.
+
+@actu 2 | PISA 2025 ; DEPP
+? Quel constat PISA 2025 confirme-t-il sur l'équité en France ?
++ Le poids de l'origine sociale est l'un des plus forts de l'OCDE
+- Les filles réussissent moins bien en sciences
+- Les élèves ruraux dépassent les urbains
+- Les écarts sociaux sont inférieurs à la moyenne
+> 100 points d'écart en sciences entre élèves favorisés et défavorisés, contre 85 dans l'OCDE. Filles et garçons ont des performances similaires en sciences : un argument contre les stéréotypes d'orientation.
+
+@actu 1 | Rentrée 2026-2027
+? Quelle est la tendance démographique dans l'enseignement scolaire ?
++ Une baisse d'environ 160 000 élèves à la rentrée 2026
+- Une hausse continue au collège, d'environ 1 % par an
+- Une stabilité depuis dix ans, sauf au lycée
+- Une hausse d'environ 100 000 élèves par an
+> Environ 11,6 millions d'élèves, et 1,7 million de moins attendus d'ici 2035. Effets : carte scolaire, structures, ruralité, mais aussi occasion d'améliorer l'encadrement.
+
+@actu 2 | Annonces du Premier ministre, 7 décembre 2026
+? Quelles mesures ont été annoncées pour les lycées après la mobilisation de l'automne 2026 ?
++ Des secondes plafonnées à 28 élèves, d'abord dans les lycées les moins favorisés
++ Une heure de pause déjeuner garantie
++ Une limite de 20 combinaisons de spécialités en première
+- La suppression du contrôle continu
+- La fin de Parcoursup
+> Mise en œuvre annoncée à partir de la rentrée 2027. Elles restent à traduire dans les textes. Suis cette actualité jusqu'à l'écrit.
+
+@actu 2 | Budget 2027
+? Que retient-on du budget 2027 de l'Éducation nationale pour le second degré public ?
++ Les suppressions de postes prévues en collège et lycée ont été annulées
+- La suppression de 5 000 postes au collège, compensée au lycée
+- Le gel de tous les recrutements d'enseignants jusqu'en 2028
+- La fin du Pacte enseignant, remplacé par des heures annualisées
+> Le projet d'octobre prévoyait 836 suppressions dans les collèges et lycées publics, annulées ensuite. Les écoles publiques perdent 414 postes. Le budget a été adopté le 18 décembre 2026.
+
+@actu 1 | Formation initiale des enseignants
+? À quel niveau de diplôme se passent les nouveaux concours externes de professeur ?
++ Bac + 3
+- Bac + 2
+- Bac + 5 uniquement
+- Bac + 8
+> 2027 est la deuxième session des concours externes à bac + 3, suivis d'une formation rémunérée. Pour un établissement : accueil des stagiaires, tutorat, terrain de formation.
+
+@actu 2 | Brevet et baccalauréat 2026
+? Associe chaque résultat à la session 2026.
+~ DNB => 81,6 % de réussite
+~ Baccalauréat => 91,4 % de réussite
+~ Proportion de bacheliers dans une génération => 79 %
+> Le DNB recule nettement (85,5 % en 2025), ce que l'on rapproche du poids plus fort des épreuves terminales.
+
+@actu 2 | Rentrée 2026-2027
+? Que propose Program'cours, ouvert à tous les collèges à la rentrée 2026 ?
++ Des séances prêtes à l'emploi en cas d'absence d'un professeur
+- Un logiciel d'emploi du temps
+- Des cours particuliers à domicile
+- Une plateforme de formation des chefs d'établissement
+> Plus de 400 séances d'une heure de la 6e à la 3e. Une ressource pour le plan de remplacement de courte durée.
+
+@actu 2 | Laïcité, rentrée 2026
+? Comment évolue le nombre de signalements d'atteintes à la laïcité ?
++ Il baisse : moins de 4 000 en 2025-2026, contre près de 6 600 en 2023-2024
+- Il double chaque année depuis 2023, et dépasse 20 000 signalements en 2026
+- Il n'est plus mesuré à l'échelle nationale depuis la rentrée 2025
+- Il est stable depuis cinq ans, autour de 10 000 signalements par an
+> Donnée à manier avec prudence : un signalement dépend aussi des pratiques de déclaration. Plus de 900 000 personnels ont été formés.
+
+@actu 1 | Commémorations
+? Quels hommages sont rendus chaque année en octobre dans les établissements ?
++ À Samuel Paty et Dominique Bernard
+- À Jules Ferry et Jean Zay
+- À Simone Veil et Robert Badinter
+- À Condorcet et Ferdinand Buisson
+> Assassinés le 16 octobre 2020 et le 13 octobre 2023. Ces temps engagent la liberté d'enseigner, la laïcité et la protection des personnels.
+
+@actu 3 | Mini-cas
+? Le sujet porte sur la priorité au raisonnement scientifique dans un collège. Quelle piste relie le mieux l'actualité et le terrain ?
++ Un plan sciences avec résolution de problèmes commune, parité suivie, formation locale et lien avec les entreprises
+- Une heure de calcul mental le samedi matin, ouverte à tous les élèves volontaires et animée par des AED
+- L'inscription des meilleurs élèves de 3e à un concours national, avec un entraînement sur le temps du midi
+- Un affichage des résultats de PISA dans le hall et leur présentation aux familles en réunion de rentrée
+> Appuis : circulaire 2026, évaluations nationales, CHAMS, concours général du collège, laboratoire de mathématiques, CLEE. Mesure : résultats, vœux d'orientation des filles, participation.

@@ -1,0 +1,373 @@
+@inclusion 1 | Eduscol, école inclusive
+? Associe chaque plan à la situation qu'il couvre.
+~ PPRE => Maîtrise insuffisante du socle
+~ PAP => Troubles des apprentissages, sans MDPH
+~ PAI => Maladie ou trouble de la santé
+~ PPS => Handicap reconnu par la CDAPH
+> Le PAP est décidé après avis du médecin de l'Éducation nationale. Le PPS est le seul qui suppose une décision de la CDAPH.
+
+@inclusion 1 | Loi du 11 février 2005
+? Qui décide de l'attribution d'une AESH à un élève ?
++ La CDAPH
+- Le chef d'établissement
+- Le médecin scolaire
+- Le coordonnateur ULIS
+> La Commission des droits et de l'autonomie des personnes handicapées siège au sein de la MDPH. Elle notifie ; l'Éducation nationale met en œuvre.
+
+@inclusion 1 | Rentrée 2026-2027
+? Qu'est-ce que le LPI ?
++ Le livret de parcours inclusif, qui suit les aménagements d'un élève à besoins particuliers
+- Un logiciel de gestion qui suit les contrats et la paie des accompagnants d'élèves
+- Un livret personnel remis aux familles lors de l'inscription dans un établissement
+- Une aide financière versée aux familles d'élèves en situation de handicap
+> Application nationale. Près de 963 000 LPI étaient ouverts en 2026. Depuis la rentrée 2026, il sert aussi au suivi des élèves en situation de handicap.
+
+@inclusion 1 | Eduscol, INCLUSCOL
+? À quoi sert l'application INCLUSCOL ?
++ À gérer les demandes d'aménagements d'examens
+- À affecter les élèves dans les dispositifs ULIS
+- À recruter et à affecter les AESH
+- À transmettre le GEVA-Sco à la MDPH
+> Ne la confonds pas avec le LPI, qui trace les aménagements au quotidien. La cohérence entre les deux est attendue : on demande à l'examen ce qui est mis en place pendant l'année.
+
+@inclusion 2 | Rentrée 2026-2027 ; débats parlementaires, mai 2026
+? Où en sont les pôles d'appui à la scolarité (PAS) à la fin de 2026 ?
++ Près de 1 500 sont déployés, sans généralisation inscrite dans la loi
+- Ils sont généralisés à tout le territoire par une loi votée en 2025
+- Ils ont été supprimés en 2026 au profit d'un retour aux PIAL
+- Ils restent expérimentés dans les quatre départements d'origine
+> Préfigurés dans 4 départements en 2024, 479 en 2025, environ 1 500 en 2026, soit 56 % du territoire. Les députés ont rejeté leur généralisation dans la loi le 11 mai 2026. Ailleurs, les PIAL demeurent.
+
+@inclusion 2 | Pôles d'appui à la scolarité
+? Quelle est la particularité d'un PAS par rapport à un PIAL ?
++ Il apporte une première réponse à tout élève à besoins particuliers, sans attendre la MDPH
+- Il attribue les AESH à la place de la CDAPH, pour raccourcir les délais de réponse
+- Il ne concerne que les élèves orientés en ULIS ou en établissement spécialisé
+- Il relève du conseil départemental, qui en recrute et finance les personnels
+> Il associe un enseignant coordonnateur et des professionnels du médico-social. Le PIAL, lui, organise surtout l'accompagnement humain.
+
+@inclusion 1 | Circulaire n° 2015-129 du 21 août 2015
+? Quel est l'effectif maximal prévu pour une ULIS de collège ?
++ 10 élèves
+- 6 élèves
+- 12 élèves
+- 16 élèves
+> L'ULIS est un dispositif, pas une classe : les élèves sont inscrits dans leur classe de référence. L'affectation suit une orientation de la CDAPH. Au lycée professionnel aussi, l'effectif est de 10.
+
+@inclusion 1 | Circulaire n° 2015-176 du 28 octobre 2015
+? À quels élèves la SEGPA s'adresse-t-elle ?
++ Des élèves en difficultés scolaires graves et persistantes
+- Des élèves dont le handicap est reconnu par la CDAPH
+- Des élèves exclus d'un autre collège
+- Des élèves allophones nouvellement arrivés
+> Avis de la CDOEASD, accord des parents, décision d'affectation du DASEN. L'effectif est de 16 élèves au maximum par division. Le directeur adjoint chargé de la SEGPA est membre de l'équipe de direction.
+
+@inclusion 2 | SEGPA et ULIS
+? Associe chaque instance à son rôle.
+~ CDOEASD => Orientation vers les enseignements adaptés
+~ CDAPH => Droits des élèves handicapés, orientation en ULIS
+~ CASNAV => Appui à la scolarisation des élèves allophones
+~ ESS => Suivi annuel du PPS
+> L'équipe de suivi de la scolarisation est animée par l'enseignant référent (ERSEH). Elle propose, la CDAPH décide.
+
+@inclusion 1 | Élèves allophones
+? Que signifie UPE2A ?
++ Unité pédagogique pour élèves allophones arrivants
+- Unité de prévention des élèves en échec et absents
+- Unité de parcours éducatif en deux années
+- Unité pour enfants à aménagements
+> Inscription obligatoire en classe ordinaire et enseignement intensif de français langue seconde. La situation administrative des parents n'a pas à être demandée.
+
+@inclusion 2 | Élèves allophones
+? Une famille sans titre de séjour demande l'inscription de son enfant de 13 ans. Quelle est la bonne réponse ?
++ L'inscrire : aucun titre de séjour ne peut être exigé
+- Refuser jusqu'à la régularisation
+- L'inscrire uniquement au CNED
+- Demander l'accord préalable de la préfecture
+> Le droit à l'instruction s'applique à tout enfant présent sur le territoire. L'établissement n'a pas à contrôler la régularité du séjour.
+
+@inclusion 1 | GEVA-Sco
+? À quoi sert le GEVA-Sco ?
++ Transmettre à la MDPH des observations sur la scolarité de l'élève
+- Évaluer chaque année le travail des AESH auprès des élèves
+- Notifier à la famille une orientation en enseignement adapté
+- Calculer les moyens d'enseignement alloués à une ULIS
+> Il existe en version « première demande » et « réexamen ». Il décrit les besoins en situation, sans poser de diagnostic.
+
+@inclusion 2 | AESH
+? Associe chaque forme d'aide humaine à sa définition.
+~ Aide individuelle => Attention soutenue et continue
+~ Aide mutualisée => Partagée entre plusieurs élèves
+~ Accompagnement collectif => En dispositif ULIS
+> L'employeur est l'Éducation nationale. Le chef d'établissement organise l'emploi du temps, accueille l'AESH et veille à sa participation aux réunions d'équipe.
+
+@inclusion 3 | Mini-cas
+? Une professeure refuse d'appliquer un PAP, « injuste pour les autres ». Quelle est ta première action ?
++ Un entretien : rappeler le cadre, écouter la difficulté, proposer un appui
+- Une saisine immédiate du recteur pour manquement à ses obligations
+- Le changement de classe de l'élève, pour apaiser la situation
+- Une circulaire à tous les enseignants, sans échange individuel
+> Le PAP s'impose à l'équipe. Appuis possibles : professeur ressource, coordonnateur ULIS, PAS, formation. Écris un compte rendu et fixe un point d'étape. L'enjeu est l'équité, non l'égalité de traitement.
+
+@inclusion 2 | Droit à l'aménagement des examens
+? Un élève bénéficie d'un tiers-temps en classe. Il l'aura automatiquement au DNB.
+F
+> Il faut une demande d'aménagement, dans le calendrier fixé par l'académie. Procédure simplifiée si les aménagements correspondent à un PAP, un PAI ou un PPS déjà en place ; procédure complète avec avis médical sinon.
+
+@inclusion 2 | Dispositifs médico-sociaux
+? Associe chaque sigle à sa réalité.
+~ IME => Institut médico-éducatif
+~ ITEP => Troubles du comportement
+~ SESSAD => Service de soins à domicile et à l'école
+~ APADHE => Pédagogie à domicile, à l'hôpital ou à l'école
+> L'APADHE (ex-SAPAD) assure la continuité pour un élève empêché par la maladie. Le DITEP articule soins, éducation et scolarité.
+
+@orientation 1 | Code de l'éducation ; Eduscol
+? Quels volumes horaires annuels sont prévus pour l'accompagnement à l'orientation ?
+~ Quatrième => 12 heures
+~ Troisième => 36 heures
+~ Lycée, par niveau => 54 heures
+> Ces heures sont indicatives et s'organisent dans l'autonomie de l'établissement. La découverte des métiers commence dès la cinquième.
+
+@orientation 1 | Plan Avenir, note de service du 2 juillet 2025
+? Que demande le plan Avenir à chaque collège et lycée ?
++ Un programme pluriannuel d'éducation à l'orientation
+- Un salon des métiers ouvert aux familles chaque trimestre
+- Un psychologue à temps plein affecté à l'établissement
+- Une convention avec une école d'ingénieurs
+> Le PPO était le cœur du sujet 2026. Le plan prévoit aussi quatre demi-journées par an de la 5e à la terminale, la plateforme Avenir(s) et la formation des professeurs principaux.
+
+@orientation 1 | Orientation, fin de troisième
+? Remets dans l'ordre les étapes de l'orientation en fin de 3e.
+1. La famille exprime des intentions
+2. Le conseil de classe donne un avis provisoire
+3. La famille formule des choix définitifs
+4. Le conseil de classe émet une proposition
+5. Le chef d'établissement décide, après dialogue si désaccord
+6. La famille peut saisir la commission d'appel
+> Le conseil de classe propose, le chef d'établissement décide. L'affectation, elle, relève du DASEN.
+
+@orientation 2 | Orientation, voie d'appel
+? Quel est le délai pour faire appel d'une décision d'orientation ?
++ 3 jours ouvrables
+- 1 jour franc
+- 8 jours francs
+- 2 mois
+> À compter de la réception de la notification. La commission d'appel est présidée par le DASEN ou son représentant, et sa décision vaut décision d'orientation définitive.
+
+@orientation 2 | Orientation et affectation
+? Quelle est la différence entre orientation et affectation ?
++ L'orientation porte sur la voie, l'affectation sur l'établissement et la formation
+- L'orientation relève du DASEN, l'affectation du conseil de classe
+- L'orientation concerne le lycée, l'affectation le collège
+- Il n'y en a pas
+> Le choix de la spécialité ou de l'enseignement relève de la famille. Affelnet assiste l'affectation. L'inscription se fait ensuite auprès de l'établissement.
+
+@orientation 1 | Acteurs de l'orientation
+? Associe chaque acteur à son rôle dans l'orientation.
+~ PsyEN-EDO => Conseil et accompagnement des élèves
+~ IEN-IO => Pilotage départemental de l'orientation
+~ DRAIO => Pilotage à l'échelle de la région académique
+~ Onisep => Ressources sur les formations et les métiers
+~ Région => Information sur les métiers et les formations
+> Le jury 2026 a pointé une méconnaissance des CIO, IEN-IO, DRAIO et inspecteurs référents. Cite-les dans tes pistes d'action.
+
+@orientation 1 | Outils de l'orientation
+? Associe chaque outil à son usage.
+~ Affelnet => Affectation après la 3e
+~ Parcoursup => Entrée dans l'enseignement supérieur
+~ Avenir(s) => Parcours et portfolio de l'élève
+~ Inserjeunes => Insertion après la voie professionnelle
+> Avenir(s) est portée par l'Onisep et remplace Folios.
+
+@orientation 2 | Parcours Avenir, arrêté du 1er juillet 2015
+? Quels sont les quatre parcours éducatifs de l'élève ?
++ Le parcours Avenir
++ Le parcours citoyen
++ Le parcours éducatif de santé
++ Le parcours d'éducation artistique et culturelle
+- Le parcours numérique
+- Le parcours sportif de haut niveau
+> Ils se construisent de l'école au lycée. Le parcours Avenir concerne tous les élèves de la 6e à la terminale.
+
+@orientation 2 | Stages
+? Associe chaque niveau à sa séquence en milieu professionnel.
+~ Troisième => Séquence d'observation de cinq jours
+~ Seconde GT => Stage de deux semaines en juin
+~ Voie professionnelle => PFMP obligatoires pour le diplôme
+> Enjeu d'équité : les élèves sans réseau trouvent difficilement un stage. Leviers : banque de stages, CLEE, bureau des entreprises, anciens élèves.
+
+@orientation 2 | Égalité filles-garçons, circulaire de rentrée 2026
+? Quelle donnée la circulaire de rentrée 2026 cite-t-elle sur les filles en spécialité mathématiques en terminale générale ?
++ Un peu plus de 40 % des élèves
+- Environ 10 % des élèves
+- Un quart des élèves
+- Plus de la moitié des élèves
+> En STI2D, elles sont environ 10 %. Le jury 2026 regrettait que les stéréotypes de genre soient trop peu cités dans les copies.
+
+@orientation 2 | Classes CHAMS, rentrée 2026
+? Qu'est-ce qu'une classe CHAMS ?
++ Une classe à horaires aménagés en mathématiques et sciences
+- Une classe d'accueil pour élèves allophones
+- Une classe de sport-études
+- Une classe passerelle vers le lycée professionnel
+> En 4e et 3e, avec un objectif de parité. Plus de 300 classes à la rentrée 2026.
+
+@orientation 2 | Lutte contre le décrochage
+? Qui réunit régulièrement les acteurs de l'établissement pour repérer les élèves en risque de décrochage ?
++ Le GPDS
+- La CDOEASD
+- Le CDEN
+- La commission permanente
+> Groupe de prévention du décrochage scolaire : direction, CPE, PsyEN, assistante sociale, infirmier, professeurs, coordination MLDS. Un référent décrochage l'anime.
+
+@orientation 3 | Mini-cas
+? Dans un collège rural, peu d'élèves demandent une 2de GT malgré de bons résultats. Quelle piste d'action est la plus complète ?
++ Un PPO de la 5e à la 3e, avec immersions, mentorat par des lycéens, rencontres parents et suivi annuel des vœux par sexe
+- Une réunion d'information au lycée au mois de mai, animée par le proviseur, avec visite des locaux et de l'internat
+- L'envoi à toutes les familles de 3e des brochures de l'Onisep, avec un courrier signé du principal
+- Un forum des métiers organisé un samedi matin par les professeurs principaux de 3e avec des parents volontaires
+> Le jury attend du concret : pourquoi, quoi, comment, avec qui, quand et comment on évalue. Pense à la mobilité, à l'internat, à la liaison collège-lycée et au bassin.
+
+@orientation 2 | Entrée au lycée
+? Le redoublement peut être décidé sans que la famille soit entendue.
+F
+> Le dialogue avec la famille est obligatoire, et un dispositif d'accompagnement est prévu. La décision prise par le chef d'établissement peut être contestée devant la commission d'appel.
+
+@climat 1 | Programme pHARe
+? Qu'est-ce que pHARe ?
++ Le programme de prévention du harcèlement, obligatoire dans les écoles et établissements
+- Un portail national d'aide aux devoirs, ouvert aux élèves de collège et de lycée
+- Un parcours de formation des chefs d'établissement au traitement des conflits
+- Une application de suivi des absences, partagée avec les services départementaux
+> Il s'appuie sur une équipe ressource formée, des élèves ambassadeurs, un protocole de prise en charge et des temps forts. Chaque collège et lycée a un coordonnateur harcèlement.
+
+@climat 1 | Numéros utiles
+? Associe chaque numéro à son objet.
+~ 3018 => Harcèlement et cyberharcèlement
+~ 119 => Enfance en danger
+~ 3114 => Prévention du suicide
+> Le 3018 est aujourd'hui le numéro unique contre le harcèlement (il a remplacé le 3020). L'affichage de ces numéros dans l'établissement est attendu.
+
+@climat 1 | Protection de l'enfance
+? Quelle est la différence entre information préoccupante et signalement ?
++ L'IP va au conseil départemental (CRIP), le signalement au procureur
+- L'IP va au procureur, le signalement au recteur et au DASEN
+- L'IP est toujours anonyme, le signalement toujours nominatif
+- L'IP concerne les écoles et collèges, le signalement les lycées
+> Le signalement est réservé au danger grave ou imminent, notamment les violences sexuelles. Dans ce cas, n'informe pas la famille si cela met l'enfant en danger.
+
+@climat 2 | Mini-cas
+? Une élève confie à un professeur des violences sexuelles dans sa famille. Quels gestes sont justes ?
++ Recueillir sa parole sans mener d'enquête
++ Transmettre ses mots exacts par écrit
++ Signaler sans délai au procureur et informer la DSDEN
+- Convoquer les parents pour vérifier
+- Attendre une deuxième confidence
+> Appuis : assistante sociale, infirmier, conseillers techniques de la DSDEN. Ne promets pas le secret à l'élève et ne la confronte pas à l'auteur présumé.
+
+@climat 2 | EVARS
+? Combien de séances d'éducation à la vie affective, relationnelle et à la sexualité sont prévues par an ?
++ 3 séances
+- 1 séance
+- 5 séances
+- 10 séances
+> L312-16 du code de l'éducation. Le programme a été publié en février 2025. Dans le second degré, seuls 22,9 % des élèves ont eu les trois séances ou plus : un enjeu de pilotage concret.
+
+@climat 2 | EVARS
+? Des parents demandent que leur enfant n'assiste pas aux séances EVARS. Que réponds-tu ?
++ Les séances sont obligatoires : je présente les objectifs et le programme
+- Une dispense écrite et motivée, remise avant la séance, suffit
+- Le conseil d'administration peut voter une dispense individuelle
+- L'élève peut choisir une autre activité encadrée au CDI
+> Posture : écoute, pédagogie, fermeté. Tu peux organiser une réunion d'information avec les intervenants et le CESCE. Les séances relèvent des enseignements obligatoires.
+
+@climat 2 | Rentrée 2026-2027
+? Que désigne « Brisons le silence » ?
++ Un questionnaire pour repérer les violences subies par les élèves
+- Un concours d'éloquence ouvert aux élèves de collège et de lycée
+- Un prix national récompensant les affiches contre le harcèlement
+- Un module de formation des délégués à la prise de parole
+> Créé par le décret du 13 mai 2026, après l'affaire de Bétharram. Il est proposé au moins deux fois par an aux internes, et au retour de chaque voyage avec nuitée, dans le public et le privé sous contrat. Un questionnaire sur les violences sexistes et sexuelles est aussi proposé de la grande section à la terminale.
+
+@climat 1 | Sécurité
+? À quoi sert le PPMS ?
++ Organiser la réaction à un risque majeur ou à une menace, en attendant les secours
+- Prévoir l'évacuation des bâtiments en cas d'incendie, avec les points de rassemblement
+- Gérer les conflits entre élèves, en lien avec l'équipe mobile de sécurité
+- Planifier avec la collectivité les travaux de sécurité des trois prochaines années
+> Plan particulier de mise en sûreté : risques majeurs (naturels, technologiques) et attentat-intrusion. Des exercices réguliers sont obligatoires, avec un retour d'expérience.
+
+@climat 1 | Sécurité incendie
+? Quand doit avoir lieu le premier exercice d'évacuation incendie de l'année ?
++ Au cours du premier mois
+- Avant les vacances de printemps
+- Avant les vacances de Noël
+- À la date choisie par le SDIS
+> L'établissement est un ERP : registre de sécurité à jour, commission de sécurité, vérifications périodiques. Le chef d'établissement est responsable de la sécurité des personnes.
+
+@climat 2 | Application Faits établissement
+? Quand le chef d'établissement utilise-t-il « Faits établissement » ?
++ Pour signaler à l'académie un fait préoccupant, grave ou d'une extrême gravité
+- Pour consigner les punitions et retenues prononcées par la vie scolaire
+- Pour demander à la collectivité des travaux urgents dans les bâtiments
+- Pour transmettre au rectorat la liste des personnels grévistes
+> Le signalement dans l'application ne remplace pas l'appel téléphonique à la DSDEN en urgence, ni un signalement au procureur.
+
+@climat 1 | Instances de prévention
+? Que signifie CESCE ?
++ Comité d'éducation à la santé, à la citoyenneté et à l'environnement
+- Conseil des élèves pour la solidarité et la culture
+- Commission d'évaluation du suivi des collèges
+- Comité d'établissement de sécurité civile et d'évacuation
+> Présidé par le chef d'établissement, il définit le programme annuel de prévention, avec les partenaires. Il existe aussi un comité départemental et un comité académique.
+
+@climat 2 | Santé mentale
+? Quelles actions relèvent d'une politique de santé mentale dans un établissement ?
++ Former des personnels au repérage
++ Établir un protocole d'orientation vers les soins
++ Développer les compétences psychosociales
+- Demander un certificat psychiatrique à l'inscription
+- Faire poser un diagnostic par le professeur principal
+> L'école repère et oriente, elle ne soigne pas. Depuis 2026, un pôle santé, bien-être et protection de l'enfance existe dans chaque département, sous l'autorité du DASEN.
+
+@climat 2 | Compétences psychosociales
+? Quelles sont les trois familles de compétences psychosociales ?
++ Cognitives, émotionnelles et sociales
+- Scolaires, sportives et artistiques
+- Individuelles, collectives et numériques
+- Physiques, morales et civiques
+> Référentiel de Santé publique France. Elles améliorent le climat scolaire, préviennent les conduites à risque et servent l'orientation (connaissance de soi).
+
+@climat 2 | Mini-cas
+? Un parent t'apprend que sa fille est harcelée depuis deux mois. Remets les premières étapes dans l'ordre.
+1. Accueillir la parole de l'élève et de ses parents
+2. Assurer immédiatement sa protection
+3. Recueillir les témoignages et entendre les élèves mis en cause
+4. Décider des suites éducatives et disciplinaires
+5. Suivre la situation dans la durée, avec la famille
+> S'appuyer sur l'équipe ressource pHARe et tracer chaque étape. Le référent départemental peut être saisi, et la procédure disciplinaire est obligatoire si le harcèlement est avéré.
+
+@climat 2 | Équipes d'appui
+? Associe chaque équipe à sa mission.
+~ EMS => Sécurité et gestion de crise
+~ Équipe Valeurs de la République => Laïcité et faits religieux
+~ CAAEE ou équipe climat scolaire => Prévention des violences
+~ CLSPD => Prévention locale de la délinquance avec le maire
+> Équipe mobile de sécurité, au rectorat. Le conseil local de sécurité et de prévention de la délinquance réunit maire, préfet, justice, police et Éducation nationale.
+
+@climat 1 | Téléphone portable
+? Au collège, l'interdiction du téléphone portable découle…
++ de la loi du 3 août 2018
+- d'une circulaire de 2025
+- du seul règlement intérieur
+- de la loi du 26 juillet 2019
+> L511-5. « Portable en pause » ajoute une mise à l'écart physique de l'appareil. Des exceptions existent : usage pédagogique, élève handicapé ou malade. Le lycée est concerné depuis la loi du 24 août 2026.
+
+@climat 3 | Mini-cas
+? Le climat se dégrade : exclusions de cours en hausse, équipe divisée. Quelle démarche montre le mieux une posture de pilote ?
++ Une enquête locale de climat, un groupe de travail représentatif et deux priorités suivies par des indicateurs
+- Un rappel ferme du règlement intérieur, affiché en salle des professeurs et envoyé à toutes les familles
+- Un durcissement immédiat des sanctions, annoncé en assemblée générale pour rassurer les personnels
+- Une demande au DASEN de changement d'établissement pour les élèves les plus difficiles
+> Diagnostic, concertation, décision, suivi. Appuis : CPE, CESCE, conseil pédagogique, CVC, équipe climat scolaire. Prévois un calendrier et un point d'étape au CA.
