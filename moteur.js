@@ -72,6 +72,36 @@ function lireSigles(texte) {
   });
 }
 
+/* Lois : date, nom, contenu. Un élément est donné, les deux autres sont à retrouver, chacun dans sa rubrique. */
+const dateLongue = iso => { const [a, m, j] = iso.split('-').map(Number); return (j === 1 ? '1er' : j) + ' ' + 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split(' ')[m - 1] + ' ' + a; };
+function lireLois(texte) {
+  return texte.split('\n').filter(l => l && l[0] !== '#').map(l => {
+    const [iso, nom, contenu, num, niv, theme, note] = l.split(' | ');
+    return { iso, date: dateLongue(iso), nom, contenu, num: num === '-' ? '' : num, niv: +niv, theme, note };
+  }).sort((a, b) => a.iso < b.iso ? -1 : 1);
+}
+const RUBRIQUES = { date: 'Date', nom: 'Nom', contenu: 'Contenu principal' };
+function questionsLois(lois) {
+  const temps = x => enDate(x.iso).getTime(), out = [];
+  for (const x of lois) {
+    // Leurres : deux textes de la même époque, puis un texte du même thème.
+    const reste = lois.filter(y => y !== x).sort((a, b) => Math.abs(temps(a) - temps(x)) - Math.abs(temps(b) - temps(x)));
+    const leurres = reste.slice(0, 2), parent = reste.slice(2).find(y => y.theme === x.theme) || reste[2];
+    const choix = lois.filter(y => y === x || y === parent || leurres.includes(y));
+    const exp = `${x.nom}, ${x.date}${x.num ? ` (n° ${x.num})` : ''} : ${x.contenu[0].toLowerCase() + x.contenu.slice(1)}. ${x.note}`;
+    const src = x.num ? `${x.nom.startsWith('Ordonnance') ? 'Ordonnance' : 'Loi'} n° ${x.num} du ${x.date}` : `${x.nom}, ${x.date}`;
+    const poser = (sens, niv, q) => {
+      const r = Object.keys(RUBRIQUES).filter(k => k !== sens);
+      out.push({ id: 'L' + sens[0] + x.iso, cat: 'lois', serie: 'reperes', niv, type: 'assoc', q, exp, src, url: x.num ? 'https://www.legifrance.gouv.fr/search/all?tab_selection=all&searchField=ALL&query=' + x.num : '',
+        paires: r.map(k => [RUBRIQUES[k], x[k]]), groupes: Object.fromEntries(r.map(k => [RUBRIQUES[k], choix.map(y => y[k])])) });
+    };
+    poser('contenu', x.niv, `Quel texte correspond à ce contenu : « ${x.contenu} » ?`);
+    poser('nom', x.niv, `${x.nom} : de quand date ce texte, et que prévoit-il ?`);
+    poser('date', Math.min(3, x.niv + 1), `${x.date} : quel texte est adopté, et que prévoit-il ?`);
+  }
+  return out;
+}
+
 /* Repérage des sigles dans un texte déjà échappé. Le plus long d'abord : IEN-IO avant IEN, REP+ avant REP. */
 function motifSigles(sigles) {
   const tous = sigles.map(x => x.s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).sort((a, b) => b.length - a.length);
@@ -134,7 +164,7 @@ function contexte(q, fiches) {
 const CLE_ETAT = 'capperdir.v1';
 let appareil;
 try { appareil = localStorage.getItem('capperdir.appareil') || Math.random().toString(36).slice(2, 8); localStorage.setItem('capperdir.appareil', appareil); } catch { appareil = 'local'; }
-const etatVide = () => ({ v: 1, q: {}, jours: {}, prog: {}, ia: [], conf: {}, corr: {} });
+const etatVide = () => ({ v: 1, q: {}, jours: {}, prog: {}, ia: [], conf: {}, corr: {}, sit: [] });
 function charger() { try { return Object.assign(etatVide(), JSON.parse(localStorage.getItem(CLE_ETAT) || '{}')); } catch { return etatVide(); } }
 function sauver(e) { try { localStorage.setItem(CLE_ETAT, JSON.stringify(e)); return true; } catch { return false; } }
 
@@ -149,6 +179,9 @@ function fusionner(a, b) {
   for (const [k, n] of Object.entries(b.prog || {})) r.prog[k] = Math.max(r.prog[k] || 0, n);
   r.corr = Object.assign({}, r.corr);
   for (const [id, c] of Object.entries(b.corr || {})) if (!r.corr[id] || c.t > r.corr[id].t) r.corr[id] = c;
+  const sit = new Map((r.sit || []).map(s => [s.id, s]));
+  for (const s of b.sit || []) if (s && s.id && (!sit.has(s.id) || s.t > sit.get(s.id).t)) sit.set(s.id, s);
+  r.sit = [...sit.values()].sort((x, y) => y.cree - x.cree);
   const vus = new Set(r.ia.map(q => q.id));
   for (const q of b.ia || []) if (q && q.id && !vus.has(q.id)) r.ia.push(q);
   return r;
@@ -162,7 +195,7 @@ const signature = q => empreinte(JSON.stringify(contenu(q)));
 function corriger(q, corr) {
   const c = corr && corr[q.id];
   if (!c || !c.nouveau || c.sig !== signature(q)) return q;
-  return Object.assign({ id: q.id, cat: q.cat, niv: q.niv, theme: q.theme, ia: q.ia, date: q.date }, c.nouveau, { corrigee: c.t });
+  return Object.assign({ id: q.id, cat: q.cat, niv: q.niv, theme: q.theme, serie: q.serie, ia: q.ia, date: q.date }, c.nouveau, { corrigee: c.t });
 }
 /* Contrôle de la question proposée par Claude : même type que l'originale, et jouable. Renvoie null sinon. */
 function verifierCorrection(n, q) {
@@ -173,12 +206,50 @@ function verifierCorrection(n, q) {
   else if (q.type === 'ordre') { if (!liste(n.ordre, 3, 8)) return null; Object.assign(r, { type: 'ordre', ordre: n.ordre }); }
   else if (q.type === 'assoc') {
     if (!Array.isArray(n.paires) || n.paires.length < 2 || n.paires.length > 8 || !n.paires.every(p => liste(p, 2, 2)) || new Set(n.paires.map(p => p[0])).size !== n.paires.length) return null;
+    if (q.groupes) { // les rubriques restent les mêmes ; la bonne réponse corrigée remplace l'ancienne parmi les choix
+      if (n.paires.length !== q.paires.length || !q.paires.every(p => n.paires.some(x => x[0] === p[0]))) return null;
+      r.groupes = Object.fromEntries(q.paires.map(([g, avant]) => { const apres = n.paires.find(p => p[0] === g)[1]; return [g, [...new Set(q.groupes[g].map(o => o === avant ? apres : o))]]; }));
+    }
     Object.assign(r, { type: 'assoc', paires: n.paires });
   } else {
     if (!liste(n.bonnes, 1, 6) || !liste(n.fausses, 1, 6) || n.bonnes.length + n.fausses.length > 7 || n.bonnes.some(b => n.fausses.includes(b))) return null;
     Object.assign(r, { type: n.bonnes.length > 1 ? 'multi' : 'qcm', bonnes: n.bonnes, options: n.bonnes.concat(n.fausses) });
   }
   return r;
+}
+
+/* ---------- Situations d'analyse ---------- */
+const PHASES = {
+  constats: ['Constats', 'Ce que les documents établissent vraiment'],
+  enjeux: ['Enjeux', 'Ce qui se joue pour les élèves, l’établissement et l’institution'],
+  leviers: ['Leviers', 'Les ressources sur lesquelles t’appuyer'],
+  freins: ['Freins', 'Ce qui peut faire échouer l’action'],
+  actions: ['Propositions d’actions', 'Ce que tu ferais, en pilote de l’établissement']
+};
+const plein = v => typeof v === 'string' && !!v.trim();
+function verifierDossier(d) {
+  if (!d || !plein(d.titre) || !plein(d.commande) || !Array.isArray(d.documents)) return null;
+  const docs = d.documents.filter(x => x && plein(x.titre) && plein(x.contenu)).map(x => ({ titre: x.titre.trim(), nature: plein(x.nature) ? x.nature.trim() : '', contenu: x.contenu.trim() }));
+  const pbs = (d.problematiques || []).filter(plein);
+  return docs.length < 3 || !pbs.length ? null : { titre: d.titre.trim(), etab: plein(d.etablissement) ? d.etablissement.trim() : '', commande: d.commande.trim(), problematiques: pbs, docs };
+}
+function verifierAnalyse(d) {
+  if (!d) return null;
+  const questions = [];
+  for (const phase of Object.keys(PHASES)) {
+    const ok = (Array.isArray(d[phase]) ? d[phase] : []).filter(q => q && plein(q.question) && Array.isArray(q.options) && q.options.length >= 3 && q.options.length <= 7
+      && q.options.every(o => o && plein(o.texte) && typeof o.juste === 'boolean' && plein(o.pourquoi)) && q.options.some(o => o.juste) && q.options.some(o => !o.juste) && new Set(q.options.map(o => o.texte)).size === q.options.length);
+    if (!ok.length) return null;
+    for (const q of ok) questions.push({ phase, question: q.question.trim(), options: melange(q.options.map(o => ({ texte: o.texte, juste: o.juste, pourquoi: o.pourquoi }))), explication: plein(q.explication) ? q.explication : '', choix: null });
+  }
+  const plan = (Array.isArray(d.plan) ? d.plan : []).filter(a => a && plein(a.action));
+  return { questions, synthese: plein(d.synthese) ? d.synthese : '', plan };
+}
+/* Points d'une question : chaque bonne réponse trouvée compte, chaque réponse en trop retire autant. */
+function pointsSituation(q) {
+  if (!q.choix) return 0;
+  const bonnes = q.options.filter(o => o.juste).length, vues = q.choix.filter(i => q.options[i].juste).length;
+  return Math.max(0, (vues - (q.choix.length - vues)) / bonnes);
 }
 
 /* ---------- Réponse et répétition espacée ---------- */
@@ -227,8 +298,8 @@ function aRevoir(etat, banque) {
     .sort((a, b) => etat.q[a.id].p - etat.q[b.id].p || etat.q[a.id].t - etat.q[b.id].t);
 }
 
-function choisir(etat, banque, { cats, n, mode = 'auto', niveau = 0 }) {
-  const champ = banque.filter(q => (!cats || cats.includes(q.cat)) && (!niveau || q.niv === niveau));
+function choisir(etat, banque, { cats, n, mode = 'auto', niveau = 0, serie }) {
+  const champ = banque.filter(q => (!cats || cats.includes(q.cat)) && (!niveau || q.niv === niveau) && (serie === undefined || (q.serie || '') === serie));
   if (mode === 'revoir') return melange(aRevoir(etat, champ).slice(0, n));
   if (mode === 'erreurs') return melange(champ.filter(q => etat.q[q.id] && etat.q[q.id].j === 0 || (etat.q[q.id] && etat.q[q.id].ok < etat.q[q.id].n && etat.q[q.id].p < 3))).slice(0, n);
   if (mode === 'test') { // positionnement : on balaie tous les domaines
@@ -262,12 +333,13 @@ const T = (cat, n) => ({ id: 't-' + cat, type: 'theme', cat, n, titre: CATS[cat]
 const F = cat => ({ id: 'f-' + cat, type: 'fiche', cat, n: 1, titre: 'Lire la fiche : ' + CATS[cat][0] });
 const REV = n => ({ id: 'rev', type: 'revoir', n, titre: 'Révisions du jour' });
 const SIG = n => ({ id: 'sig', type: 'theme', cat: 'sigles', n, titre: 'Sigles et acronymes' });
+const LOIS = n => ({ id: 'reperes', type: 'theme', cat: 'lois', serie: 'reperes', n, titre: 'Lois : date, nom, contenu' });
 const MIX = n => ({ id: 'mix', type: 'mix', n, titre: 'Mélange, tous domaines' });
 const ERR = n => ({ id: 'err', type: 'erreurs', n, titre: 'Reprendre mes erreurs' });
 const PROGRAMME = {
   '2026-12-22': ['Faire le point', [{ id: 'test', type: 'test', n: 40, titre: 'Test de positionnement' }, F('discipline'), T('discipline', 20), SIG(35), MIX(20)]],
   '2026-12-23': ['Procédures disciplinaires', [REV(40), F('discipline'), T('discipline', 25), SIG(45), MIX(50)]],
-  '2026-12-24': ['Textes de loi', [REV(40), F('lois'), T('lois', 35), SIG(40), MIX(40)]],
+  '2026-12-24': ['Textes de loi', [REV(40), F('lois'), Object.assign(T('lois', 25), { serie: '' }), LOIS(24), SIG(35), MIX(30)]],
   '2026-12-25': null,
   '2026-12-26': ['Budget et finances', [REV(50), F('budget'), T('budget', 35), SIG(40), MIX(40)]],
   '2026-12-27': ['Lycée professionnel et GRETA', [REV(50), F('lpro'), T('lpro', 28), SIG(40), MIX(45)]],
@@ -285,4 +357,4 @@ PROGRAMME[EXAMEN] = ['Jour de l’écrit, 9 h à 14 h', []];
 
 const minutes = b => b.type === 'fiche' ? 6 : Math.max(2, Math.round(b.n * (b.cat === 'sigles' ? .4 : b.type === 'revoir' ? .7 : 1)));
 
-if (typeof module !== 'undefined') module.exports = { signature, corriger, verifierCorrection, motifSigles, sigleMuet, lireQuestions, lireSigles, questionsSigles, lireFiches, contexte, noter, choisir, fusionner, etatVide, bilan, aRevoir, niveauOuvert, PROGRAMME, CATS, jourISO, plusJours, ecart, minutes };
+if (typeof module !== 'undefined') module.exports = { verifierDossier, verifierAnalyse, pointsSituation, PHASES, signature, corriger, verifierCorrection, motifSigles, sigleMuet, lireLois, questionsLois, lireQuestions, lireSigles, questionsSigles, lireFiches, contexte, noter, choisir, fusionner, etatVide, bilan, aRevoir, niveauOuvert, PROGRAMME, CATS, jourISO, plusJours, ecart, minutes };

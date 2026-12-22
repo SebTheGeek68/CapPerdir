@@ -2,7 +2,7 @@
 
 Révision des connaissances pour l'écrit du concours interne de personnel de direction, le mercredi 13 janvier 2027.
 
-- `data/q*.txt` : les questions. `data/sigles.txt` : le glossaire, interrogé en QCM. `data/sigles-plus.txt` : sigles expliqués par une bulle, sans question. `data/fiches.txt` : les fiches.
+- `data/q*.txt` : les questions. `data/sigles.txt` : le glossaire, interrogé en QCM. `data/sigles-plus.txt` : sigles expliqués par une bulle, sans question. `data/lois.txt` : date, nom et contenu des lois, interrogés dans les trois sens. `data/fiches.txt` : les fiches.
 - `moteur.js` : répétition espacée, niveaux, programme. `claude.js` : appels à l'API. `app.js` : interface.
 - Site statique : aucune compilation, aucun serveur, aucun compte.
 
@@ -23,6 +23,10 @@ Modifier l'énoncé d'une question remet son suivi à zéro.
 ## Clé API
 
 Elle est saisie dans l'app, reste dans le navigateur et part uniquement vers `api.anthropic.com`. Elle n'est ni dans ce dépôt, ni sur Vercel, ni dans les sauvegardes exportées.
+
+## Situations
+
+`situations.js` : dossiers simulés pour la note de synthèse. Claude écrit les documents, puis les questions pendant la lecture. `data/situation-exemple.json` : un dossier prêt, sans clé. Les dossiers sont gardés sur l'appareil et dans la sauvegarde.
 
 ## Doute sur une question
 

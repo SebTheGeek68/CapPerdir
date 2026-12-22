@@ -9,7 +9,7 @@ let parSigle = {}, motif = null;
 const sigler = (t, q, enOption) => !motif ? t : t.replace(motif, s => q && sigleMuet(q, parSigle[s]) ? s
   : enOption ? `<span class="sigle" data-s="${s}">${s}</span>` : `<button type="button" class="sigle" data-s="${s}">${s}</button>`);
 const app = $('#app');
-let etat = charger(), base = [], sigles = [], fiches = {}, banque = [], seance = null, controle = null;
+let etat = charger(), base = [], sigles = [], lois = [], fiches = {}, banque = [], seance = null, controle = null;
 const conf = () => Object.assign({ modele: 'claude-opus-5-6', web: true }, etat.conf);
 const enregistrer = () => { if (!sauver(etat)) dire('Mémoire de l’appareil pleine ou bloquée : tes résultats ne sont plus enregistrés.'); };
 const reunir = () => { banque = base.concat(etat.ia.filter(q => q && CATS[q.cat] && Array.isArray(q.options))).map(q => corriger(q, etat.corr)); };
@@ -51,7 +51,7 @@ function source(q) {
 }
 
 /* ---------- Navigation ---------- */
-const VUES = { jour: vueJour, entrainement: vueEntrainement, fiches: vueFiches, progres: vueProgres, reglages: vueReglages };
+const VUES = { jour: vueJour, entrainement: vueEntrainement, situations: id => vueSituations(id), fiches: vueFiches, progres: vueProgres, reglages: vueReglages };
 function router() {
   if (seance) return vueQuestion();
   const h = location.hash.slice(1) || 'jour', [v, arg] = h.split('.');
@@ -99,7 +99,7 @@ function lancerBloc(j, b) {
   const cle = cleBloc(j, b);
   if (b.type === 'fiche') { etat.prog[cle] = 1; enregistrer(); location.hash = 'fiches.' + b.cat; return; }
   const reste = Math.max(1, b.n - ((etat.prog[cle] || 0) >= b.n ? 0 : (etat.prog[cle] || 0)));
-  const liste = choisir(etat, banque, { n: reste, cats: b.cat ? [b.cat] : null, mode: { theme: 'auto', mix: 'auto', test: 'test', revoir: 'revoir', erreurs: 'erreurs' }[b.type] });
+  const liste = choisir(etat, banque, { n: reste, cats: b.cat ? [b.cat] : null, serie: b.serie, mode: { theme: 'auto', mix: 'auto', test: 'test', revoir: 'revoir', erreurs: 'erreurs' }[b.type] });
   if (!liste.length) { etat.prog[cle] = b.n; enregistrer(); dire(b.type === 'erreurs' ? 'Aucune erreur à reprendre.' : 'Rien à revoir : ce bloc est validé.'); return vueJour(); }
   if (liste.length < reste) etat.prog[cle] = b.n - liste.length; // moins de questions disponibles que prévu
   demarrer({ titre: b.titre, liste, cle, plein: b.n });
@@ -118,7 +118,9 @@ function prochaine() {
   const q = s.q;
   s.options = q.type === 'vf' ? ['Vrai', 'Faux'] : q.type === 'ordre' ? melange(q.ordre) : q.type === 'assoc' ? melange(q.paires.map(p => p[1])) : melange(q.options);
   if (q.type === 'ordre' && s.options.join() === q.ordre.join()) s.options.push(s.options.shift());
-  if (q.type === 'assoc') { s.gauche = melange(q.paires.map(p => p[0])); s.choix = Object.fromEntries(s.gauche.map(g => [g, ''])); }
+  if (q.type === 'assoc') { s.gauche = q.groupes ? q.paires.map(p => p[0]) : melange(q.paires.map(p => p[0])); s.choix = Object.fromEntries(s.gauche.map(g => [g, ''])); }
+  // Les dates restent dans l'ordre chronologique, plus facile à parcourir.
+  s.groupes = q.groupes ? s.gauche.flatMap(g => (g === 'Date' ? q.groupes[g] : melange(q.groupes[g])).map(o => [g, o])) : null;
   vueQuestion(); scrollTo(0, 0);
 }
 const CONSIGNE = { qcm: '<b>Une seule</b> bonne réponse', multi: '<b>Plusieurs</b> bonnes réponses : coche-les toutes', vf: 'Vrai ou faux', ordre: 'Touche les étapes dans l’ordre', assoc: 'Associe chaque élément' };
@@ -128,7 +130,14 @@ function vueQuestion() {
   const s = seance, q = s.q, r = s.rendu;
   document.body.classList.add('en-seance');
   let corps;
-  if (q.type === 'assoc') corps = `<div class="assoc">${s.gauche.map((g, i) => {
+  if (s.groupes) corps = s.gauche.map(g => `<h2 class="rubrique">${esc(g)}</h2><div class="options qcm" role="group" aria-label="${esc(g)}">${s.groupes.map(([k, o], i) => {
+    if (k !== g) return '';
+    const pris = s.choix[g] === o, bon = r && q.paires.find(p => p[0] === g)[1] === o;
+    const cl = r ? (bon ? (pris ? 'juste' : 'manque') : pris ? 'faux' : 'neutre') : pris ? 'pris' : '';
+    const verdict = bon ? (pris ? 'Bien vu' : r.passe ? 'Bonne réponse' : 'C’était celle-ci') : pris ? 'Ta réponse' : '';
+    return `<button class="${cl}" data-o="${i}" aria-pressed="${pris}" ${r ? 'aria-disabled="true"' : ''}><span class="num">${i + 1}</span><span>${r ? sigler(esc(o), null, true) : esc(o)}</span>${r ? `<em>${verdict}</em>` : ''}</button>`;
+  }).join('')}</div>`).join('');
+  else if (q.type === 'assoc') corps = `<div class="assoc">${s.gauche.map((g, i) => {
     const bon = q.paires.find(p => p[0] === g)[1], juste = s.choix[g] === bon;
     return `<div class="${r ? (juste ? 'juste' : 'faux') : ''}"><label for="a${i}">${r ? sigler(esc(g)) : esc(g)}</label>${r ? `<p>${juste ? '' : `<s>${esc(s.choix[g])}</s> `}<b>${sigler(esc(bon))}</b></p>` : `<select id="a${i}" data-g="${i}"><option value="">Choisir…</option>${s.options.map(o => `<option${s.choix[g] === o ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select>`}</div>`;
   }).join('')}</div>`;
@@ -146,7 +155,7 @@ function vueQuestion() {
   <article class="question">
     <p class="repere"><span>${esc(CATS[q.cat][0])} · ${NIVEAUX[q.niv]}${(r ? r.reprise : s.repris.has(q.id)) ? ' · deuxième passage' : ''}</span><button type="button" class="lien" id="doute">Doute ?</button></p>
     <h1>${sigler(esc(q.q), r ? null : q)}</h1>
-    <p class="consigne ${q.type}">${CONSIGNE[q.type]}</p>
+    <p class="consigne ${q.type}">${s.groupes ? '<b>Deux réponses : une par rubrique</b>' : CONSIGNE[q.type]}</p>
     ${corps}
     ${r ? '' : siglesDesOptions(s, q)}
     ${r ? correction(s, q, r) : `<div class="actions"><button class="principal" id="valider" ${complet(s) ? '' : 'disabled'}>Valider${q.type === 'multi' && s.choix.length ? ` (${pluriel(s.choix.length, 'cochée', 'cochées')})` : ''}</button><button class="secondaire" id="passer">Je ne sais pas</button></div>`}
@@ -189,7 +198,7 @@ const sigleDe = e => e.target.closest && e.target.closest('.sigle');
 document.addEventListener('pointerover', e => { if (e.pointerType !== 'mouse') return; const el = sigleDe(e); if (el) montrerSigle(el); else if (ancre) cacherSigle(); });
 document.addEventListener('click', e => {
   const el = sigleDe(e), option = el && el.closest('[data-o]');
-  if (!el || option && seance && !seance.rendu) return cacherSigle(); // le clic sert à cocher
+  if (!el || option && option.getAttribute('aria-disabled') !== 'true') return cacherSigle(); // le clic sert à cocher
   e.preventDefault(); if (ancre === el && !matchMedia('(hover:hover)').matches) cacherSigle(); else montrerSigle(el);
 });
 addEventListener('scroll', cacherSigle, { passive: true });
@@ -197,7 +206,8 @@ addEventListener('hashchange', cacherSigle);
 
 function cocher(i) {
   const s = seance, o = s.options[i], q = s.q;
-  if (q.type === 'multi' || q.type === 'ordre') s.choix = s.choix.includes(o) ? s.choix.filter(x => x !== o) : s.choix.concat(o);
+  if (s.groupes) { const [g, v] = s.groupes[i]; s.choix[g] = v; }
+  else if (q.type === 'multi' || q.type === 'ordre') s.choix = s.choix.includes(o) ? s.choix.filter(x => x !== o) : s.choix.concat(o);
   else s.choix = [o];
   const y = scrollY; vueQuestion(); scrollTo(0, y);
   const b = $(`[data-o="${i}"]`); if (b) b.focus({ preventScroll: true });
@@ -207,7 +217,7 @@ function valider(passe) {
   const s = seance, q = s.q;
   if (!passe && !complet(s)) return;
   let juste;
-  if (passe) { juste = false; if (q.type !== 'assoc') s.choix = []; }
+  if (passe) { juste = false; if (q.type !== 'assoc') s.choix = []; else if (s.groupes) for (const g of s.gauche) s.choix[g] = ''; }
   else if (q.type === 'assoc') juste = q.paires.every(([g, d]) => s.choix[g] === d);
   else if (q.type === 'ordre') juste = q.ordre.every((o, i) => s.choix[i] === o);
   else juste = s.choix.length === q.bonnes.length && q.bonnes.every(b => s.choix.includes(b));
@@ -261,7 +271,7 @@ function bilanMulti(s, q) {
 /* ---------- Questions libres à Claude ---------- */
 const reponseDonnee = (s, q) => q.type === 'assoc' ? Object.entries(s.choix).map(([g, d]) => g + ' : ' + (d || 'rien')).join(' ; ') : s.choix.join(' ; ');
 const contexteQuestion = (s, q) => `Le candidat vient de répondre à cette question (${CATS[q.cat][0]}).
-Question : ${q.q}${q.options ? '\nPropositions : ' + q.options.join(' ; ') : ''}
+Question : ${q.q}${q.options ? '\nPropositions : ' + q.options.join(' ; ') : q.groupes ? '\nPropositions : ' + Object.values(q.groupes).flat().join(' ; ') : ''}
 Bonne réponse : ${bonneReponse(q)}
 Sa réponse : ${reponseDonnee(s, q) || 'aucune'} (${s.rendu.juste ? 'juste' : 'fausse'})
 Explication affichée : ${q.exp}
@@ -411,7 +421,7 @@ addEventListener('keydown', e => {
   if (e.key === 'Escape') cacherSigle();
   if (e.key === 'Enter' && sigleDe(e)) return;
   if (!seance || e.metaKey || e.ctrlKey || e.altKey || /SELECT|INPUT|TEXTAREA/.test(e.target.tagName)) return;
-  if (!seance.rendu && /^[1-7]$/.test(e.key) && seance.q.type !== 'assoc' && seance.options[+e.key - 1]) { cocher(+e.key - 1); e.preventDefault(); }
+  if (!seance.rendu && /^[1-8]$/.test(e.key) && (seance.groupes || seance.q.type !== 'assoc' && seance.options)[+e.key - 1]) { cocher(+e.key - 1); e.preventDefault(); }
   else if (e.key === 'Enter' && !(seance.rendu && e.target.tagName === 'BUTTON')) { if (seance.rendu) prochaine(); else if (complet(seance)) valider(); e.preventDefault(); }
 });
 
@@ -429,6 +439,9 @@ function vueEntrainement() {
     <label>Niveau<select id="niv">${['Automatique', 'Bases', 'Maîtrise', 'Expert'].map((t, i) => `<option value="${i}"${i === filtre.niveau ? ' selected' : ''}>${t}</option>`).join('')}</select></label>
   </div>
   <button class="principal" id="go">Lancer la séance</button>
+  <h2>Lois : date, nom, contenu</h2>
+  <p>On te donne une date, un nom ou un contenu. À toi de retrouver les deux autres.</p>
+  <p><button class="secondaire" id="reperes">S’entraîner sur 15 repères</button></p>
   <h2>Nouvelles questions avec Claude</h2>
   <p>Claude écrit des questions inédites à partir de ta fiche, de tes erreurs et, si tu le veux, d’une recherche sur les sites officiels. Elles rejoignent ta banque.</p>
   <form id="gen" class="reglettes">
@@ -445,9 +458,12 @@ function vueEntrainement() {
   $('#tous').onclick = () => { filtre.cats.clear(); vueEntrainement(); };
   $('#n').onchange = e => filtre.n = +e.target.value; $('#mode').onchange = e => filtre.mode = e.target.value; $('#niv').onchange = e => filtre.niveau = +e.target.value;
   $('#go').onclick = () => demarrer({ titre: 'Entraînement', liste: choisir(etat, banque, { cats: filtre.cats.size ? [...filtre.cats] : null, n: filtre.n, mode: filtre.mode, niveau: filtre.niveau }) });
+  $('#reperes').onclick = lancerReperes;
   $('#gen').onsubmit = e => { e.preventDefault(); generer($('#gcat').value, +$('#gn').value, $('#gp').value.trim(), $('#gw').checked); };
   const d = $('#gdel'); if (d) d.onclick = () => { if (d.dataset.sur) { const ids = new Set(etat.ia.map(q => q.id)); etat.ia = []; for (const i of ids) delete etat.q[i]; reunir(); enregistrer(); vueEntrainement(); } else { d.dataset.sur = 1; d.textContent = 'Confirmer la suppression'; } };
 }
+
+const lancerReperes = () => demarrer({ titre: 'Lois : date, nom, contenu', liste: choisir(etat, banque, { cats: ['lois'], serie: 'reperes', n: 15 }) });
 
 async function generer(cat, n, precision, web) {
   const z = $('#getat');
@@ -457,7 +473,7 @@ async function generer(cat, n, precision, web) {
   const liste = banque.filter(q => q.cat === cat), f = fiches[cat];
   const erreurs = liste.filter(q => etat.q[q.id] && etat.q[q.id].p < 2 && etat.q[q.id].ok < etat.q[q.id].n).slice(0, 12).map(q => q.q);
   try {
-    const r = await genererQuestions({ cat, n, web, precision, modele: conf().modele, niveau: niveauOuvert(etat, liste), erreurs, connues: liste.map(q => q.q).slice(-120), fiche: f ? f.sections.map(s => s.titre + '\n' + s.points.join('\n')).join('\n\n') : '' });
+    const r = await genererQuestions({ cat, n, web, precision, modele: conf().modele, niveau: niveauOuvert(etat, liste), erreurs, connues: liste.filter(q => !q.serie).map(q => q.q).slice(-120), fiche: f ? f.sections.map(s => s.titre + '\n' + s.points.join('\n')).join('\n\n') : '' });
     const vus = new Set(banque.map(q => q.id)), neuves = r.questions.filter(q => !vus.has(q.id));
     if (!neuves.length) throw new Error('Aucune question exploitable reçue. Relance la génération.');
     etat.ia.push(...neuves); reunir(); enregistrer();
@@ -472,9 +488,11 @@ function vueFiches(cat) {
   const f = fiches[cat];
   if (f) {
     app.innerHTML = `<p class="retour"><a href="#fiches">Toutes les fiches</a></p><article class="fiche"><h1 class="titre-page">${esc(f.titre)}</h1>
-    ${f.sections.map(s => `<section><h2>${esc(s.titre)}</h2><ul>${s.points.map(p => `<li>${sigler(gras(p))}</li>`).join('')}</ul></section>`).join('')}</article>
-    <div class="actions"><button class="principal" id="q">M’interroger sur cette fiche</button><button class="secondaire" id="demande">Poser une question à Claude</button><a class="secondaire" href="#jour">Revenir au programme</a></div><div id="dialogue"></div>`;
+    ${f.sections.map(s => `<section><h2>${esc(s.titre)}</h2><ul>${s.points.map(p => `<li>${sigler(gras(p))}</li>`).join('')}</ul></section>`).join('')}
+    ${cat === 'lois' ? `<section><h2>Toutes les lois à situer</h2><dl class="frise">${lois.map(x => `<div><dt>${esc(x.date)}</dt><dd><b>${esc(x.nom)}</b> ${sigler(esc(x.contenu))}</dd></div>`).join('')}</dl></section>` : ''}</article>
+    <div class="actions"><button class="principal" id="q">M’interroger sur cette fiche</button>${cat === 'lois' ? '<button class="secondaire" id="reperes">Date, nom, contenu : 15 repères</button>' : ''}<button class="secondaire" id="demande">Poser une question à Claude</button><a class="secondaire" href="#jour">Revenir au programme</a></div><div id="dialogue"></div>`;
     brancherDialogue($('#demande'), $('#dialogue'), () => contexteFiche(f));
+    if (cat === 'lois') $('#reperes').onclick = lancerReperes;
     $('#q').onclick = () => demarrer({ titre: f.titre, liste: choisir(etat, banque, { cats: [cat], n: 15 }) });
     return;
   }
@@ -521,7 +539,7 @@ function vueReglages() {
   const corrigees = Object.entries(etat.corr).filter(([id, c]) => c.nouveau && banque.some(q => q.id === id && q.corrigee));
   const cle = lireCle(), c = conf(); let durable = true; try { durable = !cle || !!localStorage.getItem('capperdir.cle'); } catch { }
   app.innerHTML = `<h1 class="titre-page">Réglages</h1>
-  <section><h2>Clé API Claude</h2><p>Facultative. Elle sert à écrire de nouvelles questions, à approfondir une correction, à vérifier un doute et à répondre à tes propres questions. Elle reste sur cet appareil et part uniquement vers l’API d’Anthropic. Elle ne figure pas dans les sauvegardes.</p>
+  <section><h2>Clé API Claude</h2><p>Facultative. Elle sert à écrire de nouvelles questions, à approfondir une correction, à préparer des situations, à vérifier un doute et à répondre à tes propres questions. Elle reste sur cet appareil et part uniquement vers l’API d’Anthropic. Elle ne figure pas dans les sauvegardes.</p>
   <form id="fcle" class="reglettes"><label class="large">Clé<input id="cle" type="password" autocomplete="off" spellcheck="false" placeholder="${cle ? 'Une clé est enregistrée (…' + esc(cle.slice(-4)) + ')' : 'sk-ant-…'}"></label>
   <label class="case"><input type="checkbox" id="dur" ${durable ? 'checked' : ''}>Se souvenir de la clé sur cet appareil</label>
   <button class="principal">Enregistrer la clé</button>${cle ? '<button type="button" class="secondaire" id="oubli">Oublier la clé</button>' : ''}</form>
@@ -531,7 +549,7 @@ function vueReglages() {
   <div class="actions"><button class="principal" id="exp">Envoyer ma sauvegarde</button><label class="secondaire fichier">Importer une sauvegarde<input type="file" id="imp" accept=".json,application/json"></label></div></section>
   <section><h2>Installer l’app</h2><p>Sur iPhone : ouvre le site dans Safari, bouton Partager, puis « Sur l’écran d’accueil ». Sur Mac : Safari, menu Fichier, puis « Ajouter au Dock ». Après une première ouverture, les questions fonctionnent sans connexion.</p></section>
   ${corrigees.length ? `<section><h2>Questions corrigées</h2><p>Corrections faites par Claude après un doute. Elles passent d’un appareil à l’autre avec la sauvegarde.</p>${corrigees.map(([id, c]) => `<details><summary>${esc(c.nouveau.q)}</summary><p>Ton doute : ${esc(c.doute)}</p>${enHtml(c.analyse)}<div class="contexte">${enTexte(c.nouveau)}</div><button class="secondaire" data-retablir="${esc(id)}">Rétablir l’ancienne version</button></details>`).join('')}</section>` : ''}
-  <section><h2>Repartir de zéro</h2><p>Efface les résultats et les questions de Claude sur cet appareil. La clé et les corrections sont conservées.</p><button class="secondaire" id="zero">Effacer mes résultats</button></section>`;
+  <section><h2>Repartir de zéro</h2><p>Efface les résultats, les situations et les questions de Claude sur cet appareil. La clé et les corrections sont conservées.</p><button class="secondaire" id="zero">Effacer mes résultats</button></section>`;
   $('#fcle').onsubmit = e => { e.preventDefault(); const v = $('#cle').value.trim() || cle; if (!v) return dire('Colle d’abord ta clé.'); if (!/^sk-ant-/.test(v)) return dire('Une clé Claude commence par sk-ant-.'); garderCle(v, $('#dur').checked); dire('Clé enregistrée sur cet appareil.'); vueReglages(); };
   const o = $('#oubli'); if (o) o.onclick = () => { garderCle(''); dire('Clé oubliée.'); vueReglages(); };
   $('#mod').onchange = e => { etat.conf.modele = e.target.value; enregistrer(); }; $('#web').onchange = e => { etat.conf.web = e.target.checked; enregistrer(); };
@@ -559,10 +577,12 @@ async function importer(e) {
   const lire = async n => { const r = await fetch('data/' + n + '.txt'); if (!r.ok) throw new Error(n); return insecables(await r.text()); };
   try {
     const noms = ['q1-discipline-lois', 'q2-budget-pro-ep', 'q3-eleves', 'q4-pilotage', 'q5-contexte', 'q6-strasbourg-actu', 'q7-internat-progres'];
-    const [s, plus, f, ...qs] = await Promise.all(['sigles', 'sigles-plus', 'fiches', ...noms].map(lire));
+    const [s, plus, l, f, ...qs] = await Promise.all(['sigles', 'sigles-plus', 'lois', 'fiches', ...noms].map(lire));
     sigles = lireSigles(s); const extra = lireSigles(plus);
-    parSigle = Object.fromEntries(sigles.concat(extra).map(x => [x.s, x])); motif = motifSigles(Object.values(parSigle)); fiches = lireFiches(f); base = qs.flatMap(lireQuestions).concat(questionsSigles(sigles));
-    sigles = Object.values(parSigle).sort((a, b) => a.s.localeCompare(b.s, 'fr')); reunir(); router();
+    parSigle = Object.fromEntries(sigles.concat(extra).map(x => [x.s, x])); motif = motifSigles(Object.values(parSigle)); fiches = lireFiches(f); lois = lireLois(l); base = qs.flatMap(lireQuestions).concat(questionsLois(lois), questionsSigles(sigles));
+    sigles = Object.values(parSigle).sort((a, b) => a.s.localeCompare(b.s, 'fr')); reunir();
+    exempleSit = await fetch('data/situation-exemple.json').then(r => r.ok ? r.text() : null).then(t => t && JSON.parse(insecables(t))).catch(() => null);
+    router();
   } catch (e) { app.innerHTML = '<p class="note">Les questions n’ont pas pu être chargées. Vérifie ta connexion, puis recharge la page.</p>'; console.error(e); }
   if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').catch(() => { });
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => { });

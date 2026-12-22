@@ -1,0 +1,492 @@
+{
+ "id": "Sexemple1",
+ "titre": "Collège Les Tilleuls : des élèves qui s'absentent",
+ "etab": "Le collège Les Tilleuls accueille 471 élèves dans une ville moyenne fictive, Valmorin. Il est tête d'un REP de quatre écoles et partage son secteur avec un quartier classé en QPV.",
+ "commande": "Vous êtes principal adjoint ou principale adjointe du collège Les Tilleuls, en poste depuis la rentrée 2026.\n\nLe DASEN a retenu la persévérance scolaire comme axe du dialogue de gestion. En vue du conseil pédagogique du 19 janvier 2027, votre principale vous demande une note de synthèse à partir du dossier joint.\n\nVous dégagerez les enjeux de l'absentéisme dans cet établissement, puis vous proposerez des axes de pilotage. Vous développerez deux pistes d'action concrètes, avec leurs acteurs, leur calendrier et leur évaluation.",
+ "problematiques": [
+  "Comment faire de la lutte contre l'absentéisme un levier de réussite partagé, et non la seule affaire de la vie scolaire ?",
+  "Comment repérer et mobiliser plus tôt, avec les familles et les partenaires, les élèves qui s'éloignent du collège ?"
+ ],
+ "docs": [
+  {
+   "titre": "Indicateurs de l'établissement",
+   "nature": "extraction simulée d'Archipel, décembre 2026",
+   "contenu": "Les données de rentrée portent sur les quatre dernières années. Les résultats au DNB sont ceux de la session de juin de l'année indiquée.\n\n| Rentrée | 2023 | 2024 | 2025 | 2026 | Département 2026 | Académie 2026 | France 2026 |\n| Effectif total | 512 | 498 | 486 | 471 | - | - | - |\n| IPS moyen | 84,6 | 84,1 | 82,9 | 82,3 | 98,7 | 100,9 | 103,6 |\n| Élèves en retard à l'entrée en 6e | 9 % | 9 % | 10 % | 11 % | 6 % | 6 % | 6 % |\n| Enseignants présents depuis moins de deux ans | 27 % | 31 % | 35 % | 38 % | 24 % | 23 % | 22 % |\n\n| Session du DNB | 2023 | 2024 | 2025 | 2026 |\n| Taux de réussite, collège | 84 % | 82 % | 81 % | 71 % |\n| Taux de réussite, département | 88 % | 86 % | 85 % | 79 % |\n| Taux attendu, collège (valeur ajoutée) | 82 % | 82 % | 82 % | 74 % |\n\n| Orientation après la 3e | 2023 | 2024 | 2025 | 2026 | Département 2026 |\n| Passage en 2de GT | 58 % | 57 % | 55 % | 52 % | 65 % |\n| Passage en 2de professionnelle | 34 % | 35 % | 36 % | 37 % | 28 % |\n| Passage en CAP | 6 % | 6 % | 6 % | 7 % | 5 % |\n| Sans solution connue en octobre | 2 % | 2 % | 3 % | 4 % | 2 % |\n\n**Note de lecture.** À partir de la session 2026, les épreuves terminales comptent pour 60 % de la note du DNB, contre 50 % auparavant. Le service statistique académique invite à ne pas comparer directement les taux de 2026 avec ceux des sessions précédentes.\n\nLe taux de participation des élèves de 3e au DNB est de 96 % en 2026. Cinq élèves étaient absents à au moins une épreuve. Tous figuraient sur la liste de suivi du GPDS."
+  },
+  {
+   "titre": "Bilan de la vie scolaire, septembre à novembre 2026",
+   "nature": "note interne de la CPE à l'équipe de direction",
+   "contenu": "Vous m'avez demandé un point sur les absences avant les vacances. Le taux d'absentéisme, calculé selon la définition nationale (élèves ayant au moins quatre demi-journées non justifiées dans le mois), était en moyenne de 4,6 % en 2023-2024, de 6,1 % en 2024-2025 et de 7,4 % en 2025-2026. Voici la photographie de novembre.\n\n| Niveau | Effectif | Élèves absentéistes | Part | Dont signalés à la DSDEN |\n| 6e | 118 | 4 | 3 % | 2 |\n| 5e | 120 | 6 | 5 % | 2 |\n| 4e | 116 | 15 | 13 % | 5 |\n| 3e | 117 | 13 | 11 % | 5 |\n| Total | 471 | 38 | 8 % | 14 |\n\nSur les 15 élèves de 4e concernés, 9 sont dans la même classe, la 4e B. Cette classe a eu trois professeurs de mathématiques depuis septembre et un poste de français partagé entre deux contractuels.\n\nPrès de la moitié des demi-journées manquées (46 %) tombent le lundi matin ou le vendredi après-midi. L'emploi du temps des 4e place la permanence du vendredi de 14 h à 15 h, avant un dernier cours à 15 h.\n\nL'appel est fait à toutes les heures dans le logiciel, mais pas toujours en début de séance : le SMS aux familles part en moyenne à 11 h 20. Il s'écoule en moyenne 19 jours entre le seuil des quatre demi-journées et le premier entretien avec la famille. Avec 4,5 postes d'AED, nous parons au plus pressé.\n\nJe signale enfin, hors statistiques, 17 élèves de 4e et de 3e qui cumulent plus de dix demi-journées d'absences justifiées par les familles, le plus souvent pour des maux de ventre ou de la fatigue. Quatorze sont des filles. L'infirmière, présente trois jours par semaine, en a déjà reçu neuf. Nous n'avons pas eu le temps d'en parler ensemble."
+  },
+  {
+   "titre": "Rapport d'évaluation externe, extraits",
+   "nature": "équipe d'évaluateurs, avril 2026",
+   "contenu": "**Apprentissages.** Les équipes connaissent leurs élèves et leur portent une attention réelle. L'accompagnement reste cependant pensé après la difficulté. Les résultats des tests de 6e sont commentés en septembre, puis rarement repris. Les évaluateurs ont croisé deux fichiers que l'établissement ne rapproche pas : parmi les élèves suivis en 4e et en 3e pour absentéisme, près de six sur dix étaient déjà en grande difficulté de lecture à l'entrée en 6e.\n\nLe dispositif Devoirs faits accueille 62 élèves, surtout en 6e et en 5e, sur la base du volontariat. Les élèves rencontrés le jugent utile. Peu d'élèves absentéistes y sont inscrits : la vie scolaire en a compté 5.\n\n**Climat et vie de l'élève.** L'enquête locale montre que 81 % des élèves se sentent bien au collège, un chiffre proche de la moyenne. Ce résultat repose sur 312 réponses. Le questionnaire a été rempli en classe, sur une seule journée, un vendredi. Le CVC est actif, mais ses membres disent ne pas savoir ce que deviennent leurs propositions.\n\n**Pilotage.** Le GPDS s'est réuni deux fois en 2025-2026. Ses comptes rendus listent des situations individuelles, sans décision datée ni responsable désigné. Le conseil pédagogique n'a jamais inscrit l'absentéisme à son ordre du jour : plusieurs enseignants considèrent que « c'est le travail de la CPE ».\n\n**Réseau et partenaires.** La liaison avec les écoles porte sur la transmission des dossiers. La mairie et le centre social proposent des actions que les professeurs découvrent souvent par affichage.\n\n**Recommandation.** Relier le suivi de l'assiduité aux apprentissages, et passer d'une logique de cas à une logique de prévention."
+  },
+  {
+   "titre": "« On nous appelle quand c'est trop tard »",
+   "nature": "compte rendu d'une rencontre au centre social, novembre 2026",
+   "contenu": "La rencontre a été organisée par le centre social Jean-Moulin, avec la médiatrice de la cité éducative. Onze parents étaient présents, dont neuf mères. Trois ont demandé une traduction. Le collège, invité par courriel la veille, n'était pas représenté.\n\nLes parents disent d'abord leur attachement au collège. « Les professeurs sont bien, ils changent juste tout le temps », résume une mère de 4e. Plusieurs racontent avoir découvert les absences par le courrier de la DSDEN, sans échange préalable. « Le SMS arrive quand je suis au travail, je le vois le soir. Mon fils me dit que c'est une erreur. »\n\nUne mère explique que sa fille de 3e a mal au ventre tous les lundis. Elle a fourni des mots d'excuse. « Elle ne veut plus aller en sport. Elle dit que des filles la filment. J'ai cru que ça passerait. » La médiatrice lui a proposé de rencontrer l'infirmière.\n\nDeux familles évoquent un frère ou une sœur à garder, une autre des trajets longs depuis un hébergement provisoire. Aucune ne connaît les fonds sociaux.\n\nLes parents jugent les réunions du collège « impressionnantes ». Au dernier trimestre, 41 % des familles sont venues chercher le bulletin. Ils proposent des rencontres au centre social, en fin de journée, et un interlocuteur unique.\n\nLa médiatrice rappelle que l'appel à projets de la cité éducative ferme le 31 janvier 2027. L'an dernier, le collège n'a pas déposé de dossier. Une association sportive du quartier a, elle, obtenu un financement pour des ateliers le mercredi."
+  },
+  {
+   "titre": "Moyens et ressources mobilisables",
+   "nature": "note du secrétaire général d'EPLE et de la direction, décembre 2026",
+   "contenu": "**DHG 2026-2027.** La dotation est entièrement répartie. La marge d'autonomie finance surtout des dédoublements en sciences et en langues, reconduits chaque année sans bilan. La dotation de la rentrée 2027 est annoncée en baisse de 14 heures, en lien avec les effectifs. Le CA examinera l'emploi de la DHG en février.\n\n**Pacte.** Sur 22 parts attribuées, 14 sont engagées pour le RCD et Devoirs faits. Huit restent disponibles. Les enseignants interrogés disent manquer moins d'argent que de temps commun : aucun créneau de concertation n'est inscrit à l'emploi du temps.\n\n**Budget.** Les fonds sociaux s'élèvent à 11 400 €. À ce jour, 3 900 € ont été utilisés, pour 21 élèves, presque toujours pour la demi-pension. Le service VE dispose par ailleurs de 1 200 € pour les projets du CESCE.\n\n| Ressource humaine | Présence | Remarque |\n| CPE | 1 poste | Seule depuis la fin d'un renfort en juin |\n| AED | 4,5 postes | Deux recrutements depuis la rentrée |\n| Infirmière | 3 jours par semaine | Partagée avec deux écoles |\n| Assistante sociale | 1 jour et demi par semaine | Arrivée en novembre après huit mois de vacance |\n| PsyEN | 1 jour par semaine | Reçoit surtout les 3e |\n| Coordonnatrice du REP | mi-temps | Suit la liaison école-collège |\n\n**Appuis extérieurs.** Le référent décrochage du bassin propose une aide à la structuration du GPDS. L'EAFC ouvre des FIL jusqu'en mars. La CARDIE accompagne déjà un collège voisin sur l'accueil des élèves après une absence longue."
+  },
+  {
+   "titre": "Rappel du cadre et position des équipes",
+   "nature": "mémo préparatoire au conseil pédagogique",
+   "contenu": "**Le cadre.** L'assiduité est une obligation de l'élève. La famille fait connaître sans délai le motif de l'absence. À partir de quatre demi-journées sans motif légitime dans le mois, le chef d'établissement saisit le DASEN, qui adresse un avertissement aux responsables. À dix demi-journées dans le mois, l'établissement réunit la communauté éducative concernée et désigne un personnel référent. Une absence n'est pas en elle-même une faute qui appelle une exclusion. Un élève en danger ou en risque de l'être relève d'une information préoccupante, transmise à la CRIP.\n\n**Ce que disent les équipes.** Les positions recueillies en salle des professeurs sont contrastées.\n\n- Un groupe demande de la fermeté : « On signale tout, tout de suite, et on convoque les familles. »\n- Plusieurs professeurs de 4e disent ne pas savoir comment accueillir un élève qui revient après dix jours. « Il a trois contrôles à rattraper le jour même, alors il repart. »\n- Le professeur d'EPS, coordonnateur de l'UNSS, propose de faire de l'association sportive un point d'accroche. Il précise que les filles de 3e ont presque disparu de ses groupes.\n- La professeure documentaliste anime un club lecture que fréquentent quatre élèves suivis par le GPDS.\n- Deux professeurs principaux refusent « une mission de plus sans temps pour la faire ».\n\nLes élus du CVC ont transmis trois demandes : connaître les suites données à leurs propositions, revoir l'emploi du temps du vendredi, et disposer d'un adulte à qui parler sans passer par le bureau de la vie scolaire.\n\n**Calendrier.** Conseil pédagogique le 19 janvier. CESCE à programmer. CA en février pour la DHG, puis en juin pour le bilan. Le contrat d'objectifs de l'établissement est à renouveler à la rentrée 2027."
+  }
+ ],
+ "duree": 25,
+ "questions": [
+  {
+   "phase": "constats",
+   "question": "Que peux-tu affirmer sur les résultats au DNB du collège ?",
+   "options": [
+    {
+     "texte": "La baisse s'explique par la hausse de l'absentéisme",
+     "juste": false,
+     "pourquoi": "Les deux évoluent en même temps, mais aucun document ne prouve ce lien de cause à effet. Tu peux le poser en hypothèse."
+    },
+    {
+     "texte": "Le niveau des élèves a chuté de 10 points en un an",
+     "juste": false,
+     "pourquoi": "Le barème a changé en 2026 et le département perd lui aussi 6 points. La note de lecture du doc. 1 interdit cette comparaison directe."
+    },
+    {
+     "texte": "L'écart avec le département s'est creusé en 2026, de 4 à 8 points",
+     "juste": true,
+     "pourquoi": "Doc. 1 : 81 % contre 85 % en 2025, 71 % contre 79 % en 2026. Comparer l'écart la même année neutralise le changement de barème."
+    },
+    {
+     "texte": "En 2026, le collège passe sous son taux attendu",
+     "juste": true,
+     "pourquoi": "Doc. 1 : 71 % constatés pour 74 % attendus, alors qu'il était à 81 % pour 82 % en 2025 et à 84 % pour 82 % en 2023."
+    },
+    {
+     "texte": "La faiblesse de l'IPS suffit à expliquer les résultats",
+     "juste": false,
+     "pourquoi": "Le taux attendu tient déjà compte du profil des élèves : c'est tout l'intérêt de la valeur ajoutée."
+    }
+   ],
+   "explication": "Un indicateur se lit avec une référence. Dans la copie, écris l'écart et la source, puis dis ce que le chiffre ne permet pas de conclure.",
+   "choix": null
+  },
+  {
+   "phase": "constats",
+   "question": "Que montrent les données d'assiduité, une fois croisées ?",
+   "options": [
+    {
+     "texte": "Beaucoup d'élèves concernés étaient déjà fragiles en lecture à l'entrée au collège",
+     "juste": true,
+     "pourquoi": "Doc. 3 : près de six sur dix. L'absence prolonge souvent une difficulté scolaire ancienne."
+    },
+    {
+     "texte": "Tous les élèves absentéistes sont signalés à la DSDEN",
+     "juste": false,
+     "pourquoi": "Doc. 2 : 14 sur 38 seulement, alors que tous ont atteint le seuil de quatre demi-journées."
+    },
+    {
+     "texte": "Une partie du mal-être échappe au taux officiel, car les absences sont justifiées",
+     "juste": true,
+     "pourquoi": "Doc. 2 : 17 élèves, dont 14 filles, dépassent dix demi-journées justifiées. Le doc. 4 (vidéos en EPS) et le doc. 6 (filles absentes de l'UNSS) vont dans le même sens."
+    },
+    {
+     "texte": "L'absentéisme est stable depuis trois ans",
+     "juste": false,
+     "pourquoi": "Doc. 2 : 4,6 %, puis 6,1 %, puis 7,4 % en moyenne annuelle."
+    },
+    {
+     "texte": "Le climat scolaire est bon, puisque 81 % des élèves se sentent bien",
+     "juste": false,
+     "pourquoi": "Doc. 3 : 312 réponses pour près de 480 élèves, un vendredi, jour où l'on s'absente le plus. Les élèves concernés sont sans doute sous-représentés."
+    },
+    {
+     "texte": "L'absentéisme se concentre en 4e et en 3e, avec un foyer dans une classe à l'équipe instable",
+     "juste": true,
+     "pourquoi": "Doc. 2 : 28 des 38 élèves sont en 4e ou en 3e, dont 9 en 4e B, qui a connu trois professeurs de mathématiques."
+    }
+   ],
+   "explication": "Le meilleur constat croise deux documents. Ici, le signal faible est celui des absences justifiées : le jury valorise ce que le tableau ne montre pas.",
+   "choix": null
+  },
+  {
+   "phase": "enjeux",
+   "question": "Quels sont les enjeux éducatifs et sociaux de cette situation ?",
+   "options": [
+    {
+     "texte": "Atteindre 65 % de passage en 2de GT, comme le département",
+     "juste": false,
+     "pourquoi": "C'est une cible chiffrée, et elle est discutable : l'enjeu est une orientation choisie, non un quota de voie générale."
+    },
+    {
+     "texte": "Constater que 38 élèves sont absentéistes",
+     "juste": false,
+     "pourquoi": "C'est un constat. L'enjeu dit pourquoi ce constat compte."
+    },
+    {
+     "texte": "Garantir à tous les élèves l'accès aux apprentissages et prévenir le décrochage",
+     "juste": true,
+     "pourquoi": "C'est l'enjeu éducatif central : manquer l'école aggrave une difficulté déjà installée (doc. 3)."
+    },
+    {
+     "texte": "Réduire le poids des inégalités sociales sur les parcours",
+     "juste": true,
+     "pourquoi": "IPS de 82,3, passage en 2de GT inférieur de 13 points au département (doc. 1), et familles qui ignorent leurs droits (doc. 4)."
+    },
+    {
+     "texte": "Protéger des élèves dont l'absence peut révéler un mal-être ou un harcèlement",
+     "juste": true,
+     "pourquoi": "Doc. 2 et 4 : les plaintes du lundi et les vidéos en EPS appellent une vigilance, et pas seulement un rappel à l'obligation scolaire."
+    },
+    {
+     "texte": "Obtenir un deuxième poste de CPE",
+     "juste": false,
+     "pourquoi": "C'est une demande de moyens, pas un enjeu. Elle peut figurer dans le dialogue de gestion."
+    }
+   ],
+   "explication": "Pour trouver l'enjeu, demande-toi ce qu'on gagne ou ce qu'on perd selon que l'on agit ou non.",
+   "choix": null
+  },
+  {
+   "phase": "enjeux",
+   "question": "Quels enjeux de pilotage et d'institution dégages-tu ?",
+   "options": [
+    {
+     "texte": "Faire de l'assiduité une responsabilité collective, reliée à la pédagogie",
+     "juste": true,
+     "pourquoi": "Doc. 3 : le conseil pédagogique n'en a jamais parlé, et le sujet est laissé à la CPE."
+    },
+    {
+     "texte": "Démontrer au DASEN que les résultats dépendent de la sociologie",
+     "juste": false,
+     "pourquoi": "C'est une posture défensive. La valeur ajoutée du doc. 1 la contredit."
+    },
+    {
+     "texte": "Renforcer la fermeté pour restaurer l'autorité du collège",
+     "juste": false,
+     "pourquoi": "C'est la position d'un groupe d'enseignants (doc. 6). La reprendre comme enjeu, c'est adopter un point de vue sans l'analyser."
+    },
+    {
+     "texte": "Construire une alliance avec les familles et le territoire",
+     "juste": true,
+     "pourquoi": "Doc. 4 : elles apprennent les absences par la DSDEN, alors que le centre social et la cité éducative sont prêts à agir."
+    },
+    {
+     "texte": "Appliquer la procédure de signalement",
+     "juste": false,
+     "pourquoi": "C'est une obligation réglementaire et un moyen. L'enjeu est la cohérence de la réponse éducative."
+    }
+   ],
+   "explication": "Le rapport du jury attend les trois dimensions : éducative, sociale et institutionnelle. Beaucoup de copies oublient la troisième.",
+   "choix": null
+  },
+  {
+   "phase": "leviers",
+   "question": "Sur quels leviers internes peux-tu t'appuyer rapidement ?",
+   "options": [
+    {
+     "texte": "Les huit parts de Pacte encore disponibles",
+     "juste": true,
+     "pourquoi": "Doc. 5 : elles permettent de reconnaître des missions de tutorat ou d'accueil au retour, sans nouvelle dotation."
+    },
+    {
+     "texte": "La marge horaire de la rentrée 2027, qui augmente",
+     "juste": false,
+     "pourquoi": "Doc. 5 : la dotation est annoncée en baisse de 14 heures. Il faudra redéployer, pas ajouter."
+    },
+    {
+     "texte": "Les 7 500 € de fonds sociaux non utilisés",
+     "juste": true,
+     "pourquoi": "Doc. 5 : 11 400 € moins 3 900 €. Ils peuvent lever des obstacles de transport ou d'équipement, si les familles en sont informées."
+    },
+    {
+     "texte": "Des adultes déjà en lien avec ces élèves : documentaliste, professeur d'EPS, infirmière",
+     "juste": true,
+     "pourquoi": "Doc. 2 et 6 : ils ont des points d'accroche que personne ne coordonne."
+    },
+    {
+     "texte": "Devoirs faits, qui accueille déjà la majorité des élèves concernés",
+     "juste": false,
+     "pourquoi": "Doc. 3 : 5 élèves absentéistes seulement y sont inscrits."
+    },
+    {
+     "texte": "Le GPDS, dont le fonctionnement est déjà efficace",
+     "juste": false,
+     "pourquoi": "Doc. 3 : deux réunions dans l'année, sans décision datée ni responsable. C'est un levier possible, mais à refonder."
+    }
+   ],
+   "explication": "Un levier existe déjà ou se mobilise vite. Chiffre-le : le jury attend une posture de gestionnaire autant que de pédagogue.",
+   "choix": null
+  },
+  {
+   "phase": "leviers",
+   "question": "Quels appuis extérieurs sont pertinents ici ?",
+   "options": [
+    {
+     "texte": "La région, compétente pour les collèges",
+     "juste": false,
+     "pourquoi": "Le département est la collectivité des collèges. La région s'occupe des lycées et de l'information sur les métiers."
+    },
+    {
+     "texte": "La CARDIE et le collège voisin, sur l'accueil après une absence longue",
+     "juste": true,
+     "pourquoi": "Doc. 5 : l'expérience répond au besoin exprimé par les professeurs de 4e (doc. 6)."
+    },
+    {
+     "texte": "La cité éducative et le centre social, avec un appel à projets ouvert jusqu'au 31 janvier",
+     "juste": true,
+     "pourquoi": "Doc. 4 : une échéance proche, un lieu familier pour les parents et une médiatrice déjà engagée."
+    },
+    {
+     "texte": "Le référent décrochage du bassin et l'EAFC, pour structurer le GPDS et former l'équipe",
+     "juste": true,
+     "pourquoi": "Doc. 5 : l'aide est proposée et les FIL sont ouvertes jusqu'en mars."
+    },
+    {
+     "texte": "La MDPH, pour l'ensemble des élèves absentéistes",
+     "juste": false,
+     "pourquoi": "Rien dans le dossier n'indique un handicap. La MDPH n'est pas un partenaire de l'absentéisme en général."
+    }
+   ],
+   "explication": "Nomme le partenaire et dis ce qu'il apporte. Une liste de sigles ne fait pas un partenariat.",
+   "choix": null
+  },
+  {
+   "phase": "freins",
+   "question": "Quels freins humains et organisationnels dois-tu anticiper ?",
+   "options": [
+    {
+     "texte": "L'idée que l'assiduité relève de la seule vie scolaire",
+     "juste": true,
+     "pourquoi": "Doc. 3 : sans changement de représentation, toute action restera portée par une CPE seule."
+    },
+    {
+     "texte": "L'opposition des enseignants à toute action",
+     "juste": false,
+     "pourquoi": "Doc. 6 : les positions sont contrastées, et plusieurs professeurs proposent des pistes."
+    },
+    {
+     "texte": "L'absence totale d'assistante sociale",
+     "juste": false,
+     "pourquoi": "Doc. 5 : elle est arrivée en novembre, un jour et demi par semaine. Le frein est la durée de la vacance passée et le temps limité."
+    },
+    {
+     "texte": "Le renouvellement des équipes, qui fragilise le suivi",
+     "juste": true,
+     "pourquoi": "Doc. 1 : 38 % d'enseignants présents depuis moins de deux ans, contre 24 % dans le département."
+    },
+    {
+     "texte": "L'absence de temps commun inscrit à l'emploi du temps",
+     "juste": true,
+     "pourquoi": "Doc. 5 et 6 : c'est la première demande des enseignants, avant la rémunération."
+    }
+   ],
+   "explication": "Présente un frein avec son antidote. Tu montres ainsi que tu sais conduire le changement.",
+   "choix": null
+  },
+  {
+   "phase": "freins",
+   "question": "Qu'est-ce qui freine le travail avec les familles et les élèves ?",
+   "options": [
+    {
+     "texte": "La distance avec l'institution : langue, horaires, lieux",
+     "juste": true,
+     "pourquoi": "Doc. 4 : réunions jugées impressionnantes, demandes de traduction. 41 % des familles sont venues chercher le bulletin."
+    },
+    {
+     "texte": "Un premier contact trop tardif et trop administratif",
+     "juste": true,
+     "pourquoi": "Doc. 2 : 19 jours avant le premier entretien, SMS vers 11 h 20. Doc. 4 : des parents alertés par le courrier de la DSDEN."
+    },
+    {
+     "texte": "Un retour en classe décourageant après une absence",
+     "juste": true,
+     "pourquoi": "Doc. 6 : trois contrôles à rattraper le jour même. L'organisation du collège entretient elle-même l'absence."
+    },
+    {
+     "texte": "L'interdiction de contacter les familles avant le seuil de quatre demi-journées",
+     "juste": false,
+     "pourquoi": "Cette règle n'existe pas : le contact doit avoir lieu dès la première absence non justifiée."
+    },
+    {
+     "texte": "Le désintérêt des parents pour la scolarité",
+     "juste": false,
+     "pourquoi": "Doc. 4 : ils disent leur attachement au collège et font des propositions. Les 41 % mesurent une présence, pas un intérêt."
+    }
+   ],
+   "explication": "Évite d'attribuer la difficulté aux seules familles. Le jury est attentif au regard que tu portes sur elles.",
+   "choix": null
+  },
+  {
+   "phase": "actions",
+   "question": "Quelles propositions retiens-tu comme pistes prioritaires ?",
+   "options": [
+    {
+     "texte": "Refonder le GPDS : réunion tous les quinze jours, indicateurs croisant absences justifiées ou non et résultats, décisions datées avec un référent par élève",
+     "juste": true,
+     "pourquoi": "Elle répond aux doc. 2 et 3, s'appuie sur le référent de bassin et ne coûte que du temps organisé."
+    },
+    {
+     "texte": "Exclure trois jours les élèves qui dépassent dix demi-journées d'absence",
+     "juste": false,
+     "pourquoi": "Répondre à l'absence par l'exclusion aggrave la rupture. Le doc. 6 rappelle que l'absence n'appelle pas en elle-même une exclusion."
+    },
+    {
+     "texte": "Rendre Devoirs faits obligatoire pour tous les élèves de 6e",
+     "juste": false,
+     "pourquoi": "L'action peut se défendre ailleurs, mais elle manque la cible : 28 des 38 élèves concernés sont en 4e et en 3e."
+    },
+    {
+     "texte": "Créer un protocole d'accueil au retour d'absence, avec un adulte tuteur et un plan de rattrapage étalé",
+     "juste": true,
+     "pourquoi": "Elle répond au besoin des professeurs de 4e (doc. 6) et peut mobiliser les huit parts de Pacte."
+    },
+    {
+     "texte": "Lancer un grand plan de mobilisation de tous les acteurs pour le bien-être",
+     "juste": false,
+     "pourquoi": "Trop général : ni public, ni pilote, ni calendrier, ni indicateur. C'est une erreur relevée par le jury."
+    },
+    {
+     "texte": "Attendre le contrat d'objectifs de la rentrée 2027 pour agir",
+     "juste": false,
+     "pourquoi": "L'urgence est réelle, et l'appel à projets ferme le 31 janvier."
+    }
+   ],
+   "explication": "Deux actions bien décrites valent mieux que six titres. Chacune doit répondre à un constat précis du dossier.",
+   "choix": null
+  },
+  {
+   "phase": "actions",
+   "question": "Comment organises-tu le pilotage et la gouvernance ?",
+   "options": [
+    {
+     "texte": "L'équipe de direction pilote et inscrit le sujet au conseil pédagogique du 19 janvier",
+     "juste": true,
+     "pourquoi": "C'est au chef d'établissement et à son adjoint d'impulser. Le conseil pédagogique relie l'assiduité aux apprentissages."
+    },
+    {
+     "texte": "Le conseil de discipline suit les élèves absentéistes",
+     "juste": false,
+     "pourquoi": "Ce n'est pas son objet : il se prononce sur des sanctions."
+    },
+    {
+     "texte": "Le CESCE porte le volet prévention et bien-être, avec l'infirmière, le CVC et les partenaires",
+     "juste": true,
+     "pourquoi": "C'est son rôle. Les élèves y trouvent aussi la suite de leurs propositions (doc. 3 et 6)."
+    },
+    {
+     "texte": "Les professeurs principaux sont désignés d'office comme tuteurs, sans contrepartie",
+     "juste": false,
+     "pourquoi": "Deux l'ont déjà refusé (doc. 6). Le Pacte repose sur le volontariat, et le jury reproche de tout faire porter aux professeurs principaux."
+    },
+    {
+     "texte": "Le CA se prononce sur l'emploi de la DHG en février, puis examine le bilan en juin",
+     "juste": true,
+     "pourquoi": "Le calendrier du doc. 6 le permet, et l'action devient un choix d'établissement."
+    },
+    {
+     "texte": "La CPE pilote seule, car elle connaît le mieux les élèves",
+     "juste": false,
+     "pourquoi": "Cela renforce le frein principal. Elle est indispensable, mais déjà seule avec 38 suivis (doc. 2 et 5)."
+    }
+   ],
+   "explication": "Pour chaque action, nomme l'instance qui prépare, celle qui vote et celle qui évalue.",
+   "choix": null
+  },
+  {
+   "phase": "actions",
+   "question": "Que fais-tu dans les quinze premiers jours de janvier ?",
+   "options": [
+    {
+     "texte": "Diffuser à tous les enseignants la liste des élèves et leurs motifs médicaux",
+     "juste": false,
+     "pourquoi": "Cela porte atteinte à la confidentialité. On partage ce qui est utile à l'accueil, pas les motifs de santé."
+    },
+    {
+     "texte": "Régulariser les signalements dus au DASEN, après un contact personnel avec chaque famille",
+     "juste": true,
+     "pourquoi": "Doc. 2 : 24 élèves au-delà du seuil ne sont pas signalés. L'appel préalable répond au reproche des parents (doc. 4)."
+    },
+    {
+     "texte": "Faire examiner sans attendre les 17 situations d'absences justifiées par l'infirmière, l'assistante sociale et la CPE",
+     "juste": true,
+     "pourquoi": "Un possible harcèlement ne peut pas attendre le conseil pédagogique. Selon les faits : protocole pHARe, information préoccupante ou signalement."
+    },
+    {
+     "texte": "Saisir le procureur pour les 38 élèves absentéistes",
+     "juste": false,
+     "pourquoi": "C'est disproportionné. Le procureur est saisi en cas de danger grave ; le défaut d'assiduité suit d'abord la voie du DASEN."
+    },
+    {
+     "texte": "Rencontrer la médiatrice et le centre social pour déposer un projet avant le 31 janvier",
+     "juste": true,
+     "pourquoi": "L'échéance est ferme, et le collège n'avait rien déposé l'an dernier (doc. 4)."
+    },
+    {
+     "texte": "Revoir tous les emplois du temps dès la rentrée de janvier",
+     "juste": false,
+     "pourquoi": "Trop lourd en cours d'année. On peut corriger le vendredi des 4e, et préparer le reste pour la rentrée 2027."
+    }
+   ],
+   "explication": "Distingue l'urgence (protéger, se mettre en règle), le moyen terme (organiser) et le long terme (inscrire dans le contrat d'objectifs).",
+   "choix": null
+  },
+  {
+   "phase": "actions",
+   "question": "Quels indicateurs retiens-tu pour évaluer l'action en juin ?",
+   "options": [
+    {
+     "texte": "Le nombre de signalements transmis à la DSDEN, qui doit baisser",
+     "juste": false,
+     "pourquoi": "Une baisse peut traduire un oubli. Il faut au contraire signaler mieux dans un premier temps."
+    },
+    {
+     "texte": "La satisfaction générale des équipes",
+     "juste": false,
+     "pourquoi": "C'est trop vague, sans question précise ni valeur de départ."
+    },
+    {
+     "texte": "La part d'élèves de 4e et de 3e absentéistes, et le nombre d'élèves dépassant dix demi-journées toutes causes confondues",
+     "juste": true,
+     "pourquoi": "Le second évite l'angle mort des absences justifiées (doc. 2)."
+    },
+    {
+     "texte": "Le taux de réussite au DNB de juin 2027, seul",
+     "juste": false,
+     "pourquoi": "Il dépend de nombreux facteurs et arrive tard. Il peut compléter, pas suffire."
+    },
+    {
+     "texte": "Le délai entre la première alerte et l'entretien avec la famille, à ramener de 19 à 5 jours",
+     "juste": true,
+     "pourquoi": "Il mesure directement ce que l'on change, avec un point de départ connu (doc. 2)."
+    }
+   ],
+   "explication": "Un bon indicateur a une valeur de départ, une cible, une échéance, et ne peut pas s'améliorer pour de mauvaises raisons.",
+   "choix": null
+  }
+ ],
+ "synthese": "Comment faire de l'assiduité un levier de réussite partagé, dans un collège où elle reste l'affaire de la vie scolaire ?\n\nL'absentéisme progresse, de 4,6 % à 7,4 % en trois ans, et se concentre en 4e et en 3e (doc. 2). Il prolonge souvent une fragilité ancienne : près de six élèves suivis sur dix lisaient déjà mal à l'entrée en 6e (doc. 3). Le tableau officiel masque aussi une autre réalité : 17 élèves, surtout des filles, accumulent des absences justifiées, sur fond de mal-être et peut-être de harcèlement (doc. 2, 4 et 6). Dans le même temps, l'écart au DNB avec le département double en 2026, sans que le lien de cause à effet soit établi (doc. 1).\n\nL'enjeu est d'abord éducatif : l'accès aux apprentissages. Il est social, car les familles les plus éloignées de l'école sont prévenues les dernières. Il est institutionnel : la réponse manque de pilotage, avec un GPDS peu réuni et un conseil pédagogique jamais saisi (doc. 3).\n\nLes ressources existent : parts de Pacte, fonds sociaux, adultes engagés, cité éducative. Elles sont dispersées. La tension principale oppose l'urgence du suivi individuel à la construction d'une prévention collective, avec des équipes instables et sans temps commun.",
+ "plan": [
+  {
+   "action": "Une cellule d'assiduité qui anticipe",
+   "constat": "38 élèves au-delà du seuil, 19 jours avant le premier entretien, et 17 situations invisibles dans le taux officiel (doc. 2).",
+   "pilote": "Principal adjoint ou principale adjointe, avec la CPE.",
+   "acteurs": "Infirmière, assistante sociale, PsyEN, un professeur par niveau, coordonnatrice du REP, référent décrochage du bassin, centre social.",
+   "calendrier": "Janvier : examen des situations urgentes. Février : réunion tous les quinze jours. Juin : bilan au CA. Rentrée 2027 : inscription au contrat d'objectifs.",
+   "moyens": "Créneau commun inscrit à l'emploi du temps, FIL demandée à l'EAFC avant mars, fonds sociaux.",
+   "indicateur": "Premier entretien sous 5 jours. Part d'élèves absentéistes en 4e et en 3e ramenée de 12 % à 8 % en juin 2027. Limite : le temps de présence des personnels sociaux et de santé."
+  },
+  {
+   "action": "Un retour en classe préparé et accompagné",
+   "constat": "Les élèves reviennent face à trois contrôles à rattraper et repartent (doc. 6). La 4e B concentre 9 situations (doc. 2).",
+   "pilote": "Conseil pédagogique, sous l'impulsion de la direction.",
+   "acteurs": "Professeurs volontaires, documentaliste, professeur d'EPS et UNSS, AED, familles, appui de la CARDIE et du collège voisin.",
+   "calendrier": "19 janvier : cadre validé en conseil pédagogique. Février à avril : essai en 4e. Mai : ajustement avec le CVC. Septembre 2027 : extension.",
+   "moyens": "Huit parts de Pacte pour le tutorat, places réservées à Devoirs faits, projet déposé à la cité éducative avant le 31 janvier.",
+   "indicateur": "Huit élèves suivis sur dix présents un mois après leur retour. Nombre d'élèves suivis inscrits à Devoirs faits, de 5 à 20."
+  }
+ ]
+}

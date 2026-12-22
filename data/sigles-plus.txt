@@ -4,6 +4,7 @@
 3DS | Différenciation, décentralisation, déconcentration et simplification (loi de 2022) | lois | -
 ABIBAC | Double diplôme : Abitur allemand et baccalauréat français | strasbourg | -
 ADAGE | Application dédiée à la généralisation de l'éducation artistique et culturelle | num | -
+ARCHIPEL | Application de restitution et de choix d'indicateurs de pilotage des établissements et des écoles | num | A remplacé l'APAE ; accès par le portail ARENA
 AS | Association sportive de l'établissement | instances | Affiliée à l'UNSS
 BO | Bulletin officiel de l'Éducation nationale | lois | -
 BTS | Brevet de technicien supérieur | lgt | Diplôme de niveau 5
