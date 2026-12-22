@@ -120,3 +120,46 @@ async function converser(fil, question, contexte) {
   fil.messages = r.messages; // en cas d'erreur, on n'arrive pas ici : le fil reste intact et la question peut être renvoyée
   return r;
 }
+
+/* Doute sur une question : Claude tranche, et propose une version corrigée seulement si la question est fausse. */
+const FORMATS = {
+  vf: '"question":"…","vrai":true', ordre: '"question":"…","ordre":["première étape","deuxième étape"]',
+  assoc: '"question":"…","paires":[["élément","sa réponse"]]', qcm: '"question":"…","bonnes":["…"],"fausses":["…"]'
+};
+async function examinerDoute(q, doute, fiche, { modele, signal }) {
+  const fausses = q.type === 'qcm' || q.type === 'multi' ? '\nPropositions fausses : ' + q.options.filter(o => !q.bonnes.includes(o)).join(' ; ') : '';
+  const message = `Le candidat pense qu'une question de son application contient une erreur. Vérifie, puis tranche.
+
+<question>
+Énoncé : ${q.q}
+Réponse attendue${q.type === 'ordre' ? ' (dans cet ordre)' : ''} : ${bonneReponse(q)}${fausses}
+Explication affichée : ${q.exp}
+Source indiquée : ${q.src}
+</question>
+<fiche_du_candidat>
+${fiche}
+</fiche_du_candidat>
+<doute_du_candidat>
+${doute}
+</doute_du_candidat>
+
+Méthode :
+- Fais une recherche web sur les sites officiels et appuie-toi sur le texte en vigueur, pas sur la fiche, qui peut contenir la même erreur.
+- Le candidat peut se tromper : ne lui donne pas raison par politesse. Repère la confusion possible entre deux notions voisines et explique-la.
+- Examine toute la question, pas seulement le point signalé : énoncé, réponse attendue, propositions fausses, explication.
+
+Verdicts :
+- "juste" : la question et sa réponse sont exactes. Pas de correction.
+- "fausse" : un texte ou une source sûre montre une erreur, une information périmée, ou un énoncé qui admet une autre réponse. Donne la question corrigée.
+- "incertain" : tu ne peux pas trancher avec une source sûre. Pas de correction ; dis où vérifier.
+
+La question corrigée garde le même type et le même sujet, change le moins possible et reste exacte dans toutes ses parties.
+
+Réponds uniquement avec un objet JSON entre <json> et </json>. "analyse" fait 120 mots au plus, tutoie le candidat, commence par la conclusion et cite le texte précis. "correction" vaut null sauf si le verdict est "fausse" :
+{"verdict":"juste","analyse":"…","correction":{${FORMATS[q.type === 'multi' ? 'qcm' : q.type]},"explication":"…","source":"…","url":"https://… ou vide"}}`;
+  const r = await demander(ROLE, message, { web: true, modele, signal });
+  const m = /<json>([\s\S]*?)<\/json>/.exec(r.texte) || /(\{[\s\S]*\})/.exec(r.texte);
+  let d; try { d = JSON.parse(m[1]); } catch { d = null; }
+  if (!d || !['juste', 'fausse', 'incertain'].includes(d.verdict) || typeof d.analyse !== 'string' || !d.analyse.trim()) throw new Error('Réponse illisible. Relance l’analyse : la question n’a pas été modifiée.');
+  return { verdict: d.verdict, analyse: d.analyse, correction: d.verdict === 'fausse' ? verifierCorrection(d.correction, q) : null, sources: r.sources, cout: r.cout };
+}

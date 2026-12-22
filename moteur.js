@@ -134,7 +134,7 @@ function contexte(q, fiches) {
 const CLE_ETAT = 'capperdir.v1';
 let appareil;
 try { appareil = localStorage.getItem('capperdir.appareil') || Math.random().toString(36).slice(2, 8); localStorage.setItem('capperdir.appareil', appareil); } catch { appareil = 'local'; }
-const etatVide = () => ({ v: 1, q: {}, jours: {}, prog: {}, ia: [], conf: {} });
+const etatVide = () => ({ v: 1, q: {}, jours: {}, prog: {}, ia: [], conf: {}, corr: {} });
 function charger() { try { return Object.assign(etatVide(), JSON.parse(localStorage.getItem(CLE_ETAT) || '{}')); } catch { return etatVide(); } }
 function sauver(e) { try { localStorage.setItem(CLE_ETAT, JSON.stringify(e)); return true; } catch { return false; } }
 
@@ -147,8 +147,37 @@ function fusionner(a, b) {
     for (const [d, x] of Object.entries(app)) if (!r.jours[j][d] || x.n > r.jours[j][d].n) r.jours[j][d] = x;
   }
   for (const [k, n] of Object.entries(b.prog || {})) r.prog[k] = Math.max(r.prog[k] || 0, n);
+  r.corr = Object.assign({}, r.corr);
+  for (const [id, c] of Object.entries(b.corr || {})) if (!r.corr[id] || c.t > r.corr[id].t) r.corr[id] = c;
   const vus = new Set(r.ia.map(q => q.id));
   for (const q of b.ia || []) if (q && q.id && !vus.has(q.id)) r.ia.push(q);
+  return r;
+}
+
+/* ---------- Corrections après un doute ----------
+   La correction remplace le contenu mais garde l'identifiant, donc le suivi. Elle ne s'applique qu'à la version de la question
+   qui a été analysée : si le fichier de données change entre-temps, c'est lui qui l'emporte. */
+const contenu = q => ({ type: q.type, q: q.q, bonnes: q.bonnes, options: q.type === 'vf' ? undefined : q.options, paires: q.paires, ordre: q.ordre, exp: q.exp });
+const signature = q => empreinte(JSON.stringify(contenu(q)));
+function corriger(q, corr) {
+  const c = corr && corr[q.id];
+  if (!c || !c.nouveau || c.sig !== signature(q)) return q;
+  return Object.assign({ id: q.id, cat: q.cat, niv: q.niv, theme: q.theme, ia: q.ia, date: q.date }, c.nouveau, { corrigee: c.t });
+}
+/* Contrôle de la question proposée par Claude : même type que l'originale, et jouable. Renvoie null sinon. */
+function verifierCorrection(n, q) {
+  const txt = v => typeof v === 'string' && !!v.trim(), liste = (t, min, max) => Array.isArray(t) && t.length >= min && t.length <= max && t.every(txt) && new Set(t).size === t.length;
+  if (!n || !txt(n.question) || !txt(n.explication)) return null;
+  const r = { q: n.question.trim(), exp: n.explication.trim(), src: txt(n.source) ? n.source.trim() : q.src, url: /^https:\/\//.test(n.url || '') ? n.url : '' };
+  if (q.type === 'vf') { if (typeof n.vrai !== 'boolean') return null; Object.assign(r, { type: 'vf', bonnes: [n.vrai ? 'Vrai' : 'Faux'], options: ['Vrai', 'Faux'] }); }
+  else if (q.type === 'ordre') { if (!liste(n.ordre, 3, 8)) return null; Object.assign(r, { type: 'ordre', ordre: n.ordre }); }
+  else if (q.type === 'assoc') {
+    if (!Array.isArray(n.paires) || n.paires.length < 2 || n.paires.length > 8 || !n.paires.every(p => liste(p, 2, 2)) || new Set(n.paires.map(p => p[0])).size !== n.paires.length) return null;
+    Object.assign(r, { type: 'assoc', paires: n.paires });
+  } else {
+    if (!liste(n.bonnes, 1, 6) || !liste(n.fausses, 1, 6) || n.bonnes.length + n.fausses.length > 7 || n.bonnes.some(b => n.fausses.includes(b))) return null;
+    Object.assign(r, { type: n.bonnes.length > 1 ? 'multi' : 'qcm', bonnes: n.bonnes, options: n.bonnes.concat(n.fausses) });
+  }
   return r;
 }
 
@@ -256,4 +285,4 @@ PROGRAMME[EXAMEN] = ['Jour de l’écrit, 9 h à 14 h', []];
 
 const minutes = b => b.type === 'fiche' ? 6 : Math.max(2, Math.round(b.n * (b.cat === 'sigles' ? .4 : b.type === 'revoir' ? .7 : 1)));
 
-if (typeof module !== 'undefined') module.exports = { motifSigles, sigleMuet, lireQuestions, lireSigles, questionsSigles, lireFiches, contexte, noter, choisir, fusionner, etatVide, bilan, aRevoir, niveauOuvert, PROGRAMME, CATS, jourISO, plusJours, ecart, minutes };
+if (typeof module !== 'undefined') module.exports = { signature, corriger, verifierCorrection, motifSigles, sigleMuet, lireQuestions, lireSigles, questionsSigles, lireFiches, contexte, noter, choisir, fusionner, etatVide, bilan, aRevoir, niveauOuvert, PROGRAMME, CATS, jourISO, plusJours, ecart, minutes };

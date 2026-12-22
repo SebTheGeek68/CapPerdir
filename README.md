@@ -23,3 +23,7 @@ Modifier l'énoncé d'une question remet son suivi à zéro.
 ## Clé API
 
 Elle est saisie dans l'app, reste dans le navigateur et part uniquement vers `api.anthropic.com`. Elle n'est ni dans ce dépôt, ni sur Vercel, ni dans les sauvegardes exportées.
+
+## Doute sur une question
+
+Le bouton « Doute ? » fait vérifier la question par Claude, avec recherche sur les sites officiels. Si elle est fausse, la correction est gardée sur l'appareil (et dans la sauvegarde), pas dans ce dépôt. Elle cesse de s'appliquer si la question change dans `data/`.

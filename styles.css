@@ -97,6 +97,11 @@ textarea{font:inherit;color:inherit;width:100%;padding:10px 12px;border:1.5px so
 @media(hover:hover){.sigles-options{display:none}}
 #bulle{position:fixed;z-index:8;left:0;top:0;width:max-content;max-width:min(340px,calc(100vw - 24px));padding:10px 14px;border-radius:10px;background:var(--encre);color:var(--papier);font-size:16px;line-height:1.4;pointer-events:none;visibility:hidden;opacity:0;transition:opacity .12s}
 #bulle.vu{visibility:visible;opacity:1}#bulle b{display:block}#bulle span{display:block;margin-top:4px;font-size:15px;opacity:.85}
+.repere{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:none}.repere .lien{flex:none;margin:0;padding:8px 0;font-weight:400;font-size:15px}
+#fdoute{width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;padding:22px;border:1px solid var(--ligne);border-radius:14px;background:var(--papier);color:var(--encre)}#fdoute::backdrop{background:#0b0a24a6}
+#fdoute h2{margin-top:0}#fdoute label{display:block;margin-bottom:6px}#fdoute textarea{margin-bottom:10px}#fdoute .actions{margin-bottom:0}#fdoute ol{padding-left:24px}
+#fdoute .moi{padding:10px 14px;border-left:3px solid var(--violet);background:var(--fond2);white-space:pre-wrap;overflow-wrap:anywhere}
+#fdoute .v-juste{color:var(--vert)}#fdoute .v-fausse{color:var(--manque)}#fdoute .v-incertain{color:var(--rouge)}
 summary{cursor:pointer;color:var(--violet);padding:8px 0;margin-bottom:6px}
 
 .rates{list-style:none;padding:0}.rates li{padding:12px 0;border-bottom:1px solid var(--ligne)}.rates b,.rates span{display:block;max-width:68ch}.rates span{color:var(--doux);margin-top:3px}
