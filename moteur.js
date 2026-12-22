@@ -72,6 +72,21 @@ function lireSigles(texte) {
   });
 }
 
+/* Repérage des sigles dans un texte déjà échappé. Le plus long d'abord : IEN-IO avant IEN, REP+ avant REP. */
+function motifSigles(sigles) {
+  const tous = sigles.map(x => x.s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).sort((a, b) => b.length - a.length);
+  return new RegExp('(?<![\\p{L}\\p{N}&#])(?:' + tous.join('|') + ')(?![\\p{L}\\p{N}+])', 'gu');
+}
+/* Avant la réponse, un sigle reste muet si sa signification donnerait la réponse. */
+function sigleMuet(q, x) {
+  if (q.cat === 'sigles' || q.type === 'assoc' && q.paires.some(p => p[0].includes(x.s) || p[1].includes(x.s))) return true;
+  if (/que signifie|que désigne|sigle/i.test(q.q)) return true;
+  const deb = /^(?:qu'est-ce qu|que recouvre|que permet|à quoi sert)/i.exec(q.q); // la question porte sur le sigle lui-même
+  if (deb && q.q.slice(deb[0].length, deb[0].length + 14 + x.s.length).includes(x.s)) return true;
+  const def = mots(x.d), part = t => { const m = mots(t); let n = 0; for (const y of def) if (m.has(y)) n++; return def.size ? n / def.size : 0; };
+  return (q.bonnes || []).some(b => part(b) >= .6 && !b.includes(x.s)) || (part(q.q) >= .6 && !q.q.includes(x.s));
+}
+
 function questionsSigles(sigles) {
   const proches = (x, champ) => {
     // Des leurres crédibles : même initiale d'abord, puis même domaine.
@@ -241,4 +256,4 @@ PROGRAMME[EXAMEN] = ['Jour de l’écrit, 9 h à 14 h', []];
 
 const minutes = b => b.type === 'fiche' ? 6 : Math.max(2, Math.round(b.n * (b.cat === 'sigles' ? .4 : b.type === 'revoir' ? .7 : 1)));
 
-if (typeof module !== 'undefined') module.exports = { lireQuestions, lireSigles, questionsSigles, lireFiches, contexte, noter, choisir, fusionner, etatVide, bilan, aRevoir, niveauOuvert, PROGRAMME, CATS, jourISO, plusJours, ecart, minutes };
+if (typeof module !== 'undefined') module.exports = { motifSigles, sigleMuet, lireQuestions, lireSigles, questionsSigles, lireFiches, contexte, noter, choisir, fusionner, etatVide, bilan, aRevoir, niveauOuvert, PROGRAMME, CATS, jourISO, plusJours, ecart, minutes };

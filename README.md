@@ -2,7 +2,7 @@
 
 Révision des connaissances pour l'écrit du concours interne de personnel de direction, le mercredi 13 janvier 2027.
 
-- `data/q*.txt` : les questions. `data/sigles.txt` : le glossaire. `data/fiches.txt` : les fiches.
+- `data/q*.txt` : les questions. `data/sigles.txt` : le glossaire, interrogé en QCM. `data/sigles-plus.txt` : sigles expliqués par une bulle, sans question. `data/fiches.txt` : les fiches.
 - `moteur.js` : répétition espacée, niveaux, programme. `claude.js` : appels à l'API. `app.js` : interface.
 - Site statique : aucune compilation, aucun serveur, aucun compte.
 

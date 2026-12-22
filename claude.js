@@ -12,10 +12,11 @@ function garderCle(cle, durable) {
   try { localStorage.removeItem('capperdir.cle'); sessionStorage.removeItem('capperdir.cle'); if (cle) (durable ? localStorage : sessionStorage).setItem('capperdir.cle', cle); } catch { }
 }
 
+/* message : un texte, ou la liste des messages d'une conversation en cours. */
 async function demander(consigne, message, { web = false, modele = 'claude-opus-5-6', max = 16000, signal } = {}) {
   const cle = lireCle();
   if (!cle) throw new Error('Ajoute ta clé API dans les réglages.');
-  const messages = [{ role: 'user', content: message }];
+  const messages = Array.isArray(message) ? message.slice() : [{ role: 'user', content: message }], sources = new Map();
   let entree = 0, sortie = 0, recherches = 0, texte = '';
   for (let tour = 0; tour < 5; tour++) {
     const corps = { model: modele, max_tokens: max, system: consigne, messages };
@@ -41,13 +42,15 @@ async function demander(consigne, message, { web = false, modele = 'claude-opus-
     entree += (u.input_tokens || 0) + (u.cache_read_input_tokens || 0) + (u.cache_creation_input_tokens || 0); sortie += u.output_tokens || 0;
     recherches += (u.server_tool_use && u.server_tool_use.web_search_requests) || 0;
     texte += (d.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
+    for (const b of d.content || []) for (const c of b.citations || []) if (/^https:\/\//.test(c.url || '')) sources.set(c.url, c.title || c.url);
     if (d.stop_reason === 'pause_turn') { messages.push({ role: 'assistant', content: d.content }); continue; }
-    if (d.stop_reason === 'max_tokens') throw new Error('Réponse trop longue, coupée avant la fin. Demande moins de questions.');
+    if (d.stop_reason === 'max_tokens') throw new Error('Réponse trop longue, coupée avant la fin. Fais une demande plus courte.');
     if (d.stop_reason === 'refusal') throw new Error('Claude n’a pas répondu à cette demande.');
+    messages.push({ role: 'assistant', content: d.content });
     break;
   }
   const [, pe, ps] = MODELES[modele];
-  return { texte, cout: entree / 1e6 * pe + sortie / 1e6 * ps + recherches * .01 };
+  return { texte, messages, sources: [...sources], cout: entree / 1e6 * pe + sortie / 1e6 * ps + recherches * .01 };
 }
 
 const ROLE = `Tu prépares un candidat à l'écrit du concours interne de personnel de direction (CRPD), le 13 janvier 2027 : une note de synthèse de 5 heures suivie de pistes d'action concrètes. Il est faisant fonction de principal adjoint en collège depuis deux mois et maîtrise la méthode. Il révise ses connaissances du système éducatif, à la rentrée 2026-2027.
@@ -91,14 +94,29 @@ Réponds uniquement avec un tableau JSON entre <json> et </json> :
   return { questions: verifierQuestions(r.texte, cat), cout: r.cout };
 }
 
+const bonneReponse = q => q.type === 'assoc' ? q.paires.map(p => p.join(' : ')).join(' ; ') : q.type === 'ordre' ? q.ordre.map((x, i) => (i + 1) + '. ' + x).join(' ') : q.bonnes.join(' ; ');
+
 function expliquer(q, reponse, juste, modele) {
-  const bonne = q.type === 'assoc' ? q.paires.map(p => p.join(' : ')).join(' ; ') : q.type === 'ordre' ? q.ordre.map((x, i) => (i + 1) + '. ' + x).join(' ') : q.bonnes.join(' ; ');
   return demander(ROLE, `Question : ${q.q}
-Bonne réponse : ${bonne}
+Bonne réponse : ${bonneReponse(q)}
 Réponse du candidat : ${reponse || 'aucune'} (${juste ? 'juste' : 'fausse'})
 Explication déjà affichée : ${q.exp}
 
 Complète cette explication en 150 mots au plus, sans la répéter, en trois courts paragraphes sans titre ni liste :
 ${juste ? 'le point de vigilance ou le piège voisin' : 'la confusion probable derrière sa réponse, et comment ne plus la faire'} ; un exemple concret en établissement ; une phrase réutilisable dans une copie.
 Si la question ou l'explication te paraît inexacte ou périmée, dis-le en premier.`, { modele, max: 6000 });
+}
+
+/* Conversation libre. L'historique est renvoyé tel quel, blocs de réflexion compris : l'API refuse un historique modifié.
+   Le modèle et la recherche web restent donc ceux du premier message. */
+const CONSIGNE_LIBRE = ROLE + `
+Le candidat te pose ses propres questions pendant ses révisions. Réponds directement à sa question, en 200 mots au plus sauf s'il demande davantage. Paragraphes courts, listes à tirets si elles aident, **gras** pour les mots clés, pas de titre ni de tableau.
+Si le contexte fourni (question, correction ou fiche) te paraît inexact ou périmé, dis-le. Si tu n'es pas sûr d'un point, dis-le et indique où le vérifier.`;
+
+async function converser(fil, question, contexte) {
+  const texte = contexte ? `<contexte>\n${contexte}\n</contexte>\n\n${question}` : question;
+  const r = await demander(CONSIGNE_LIBRE, fil.messages.concat({ role: 'user', content: texte }), { web: fil.web, modele: fil.modele });
+  if (!r.texte.trim()) throw new Error('Claude n’a rien répondu. Repose ta question.');
+  fil.messages = r.messages; // en cas d'erreur, on n'arrive pas ici : le fil reste intact et la question peut être renvoyée
+  return r;
 }

@@ -4,6 +4,10 @@
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const gras = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+/* Rend les sigles interrogeables. t est déjà échappé ; en option, une balise neutre car un bouton n'en contient pas un autre. */
+let parSigle = {}, motif = null;
+const sigler = (t, q, enOption) => !motif ? t : t.replace(motif, s => q && sigleMuet(q, parSigle[s]) ? s
+  : enOption ? `<span class="sigle" data-s="${s}">${s}</span>` : `<button type="button" class="sigle" data-s="${s}">${s}</button>`);
 const app = $('#app');
 let etat = charger(), base = [], sigles = [], fiches = {}, banque = [], seance = null, controle = null;
 const conf = () => Object.assign({ modele: 'claude-opus-5-6', web: true }, etat.conf);
@@ -110,14 +114,14 @@ function demarrer({ titre, liste, cle, plein }) {
 function prochaine() {
   const s = seance;
   if (!s.file.length) return finSeance();
-  s.q = s.file.shift(); s.rendu = null; s.choix = []; s.t0 = Date.now(); s.hesite = false;
+  s.q = s.file.shift(); s.rendu = null; s.complement = ''; s.choix = []; s.t0 = Date.now(); s.hesite = false;
   const q = s.q;
   s.options = q.type === 'vf' ? ['Vrai', 'Faux'] : q.type === 'ordre' ? melange(q.ordre) : q.type === 'assoc' ? melange(q.paires.map(p => p[1])) : melange(q.options);
   if (q.type === 'ordre' && s.options.join() === q.ordre.join()) s.options.push(s.options.shift());
   if (q.type === 'assoc') { s.gauche = melange(q.paires.map(p => p[0])); s.choix = Object.fromEntries(s.gauche.map(g => [g, ''])); }
   vueQuestion(); scrollTo(0, 0);
 }
-const CONSIGNE = { qcm: 'Une seule bonne réponse', multi: 'Plusieurs bonnes réponses', vf: 'Vrai ou faux', ordre: 'Touche les étapes dans l’ordre', assoc: 'Associe chaque élément' };
+const CONSIGNE = { qcm: '<b>Une seule</b> bonne réponse', multi: '<b>Plusieurs</b> bonnes réponses : coche-les toutes', vf: 'Vrai ou faux', ordre: 'Touche les étapes dans l’ordre', assoc: 'Associe chaque élément' };
 const complet = s => s.q.type === 'assoc' ? Object.values(s.choix).every(Boolean) : s.q.type === 'ordre' ? s.choix.length === s.q.ordre.length : s.choix.length > 0;
 
 function vueQuestion() {
@@ -126,30 +130,33 @@ function vueQuestion() {
   let corps;
   if (q.type === 'assoc') corps = `<div class="assoc">${s.gauche.map((g, i) => {
     const bon = q.paires.find(p => p[0] === g)[1], juste = s.choix[g] === bon;
-    return `<div class="${r ? (juste ? 'juste' : 'faux') : ''}"><label for="a${i}">${esc(g)}</label>${r ? `<p>${juste ? '' : `<s>${esc(s.choix[g])}</s> `}<b>${esc(bon)}</b></p>` : `<select id="a${i}" data-g="${i}"><option value="">Choisir…</option>${s.options.map(o => `<option${s.choix[g] === o ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select>`}</div>`;
+    return `<div class="${r ? (juste ? 'juste' : 'faux') : ''}"><label for="a${i}">${r ? sigler(esc(g)) : esc(g)}</label>${r ? `<p>${juste ? '' : `<s>${esc(s.choix[g])}</s> `}<b>${sigler(esc(bon))}</b></p>` : `<select id="a${i}" data-g="${i}"><option value="">Choisir…</option>${s.options.map(o => `<option${s.choix[g] === o ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select>`}</div>`;
   }).join('')}</div>`;
-  else if (q.type === 'ordre' && r) corps = `<ol class="ordre-final">${q.ordre.map((o, i) => { const k = s.choix.indexOf(o); return `<li class="${k === i ? 'juste' : 'faux'}"><span>${esc(o)}</span>${k === i ? '' : `<em>tu l’avais mis en ${k + 1}</em>`}</li>`; }).join('')}</ol>`;
-  else corps = `<div class="options" role="group" aria-label="Réponses">${s.options.map((o, i) => {
+  else if (q.type === 'ordre' && r) corps = `<ol class="ordre-final">${q.ordre.map((o, i) => { const k = s.choix.indexOf(o); return `<li class="${k === i ? 'juste' : 'faux'}"><span>${sigler(esc(o))}</span>${k === i ? '' : `<em>tu l’avais mis en ${k + 1}</em>`}</li>`; }).join('')}</ol>`;
+  else corps = `<div class="options ${q.type}" role="group" aria-label="Réponses">${s.options.map((o, i) => {
     const pris = s.choix.includes(o), bon = r && q.bonnes.includes(o);
-    const cl = r ? (bon ? 'juste' : pris ? 'faux' : 'neutre') : pris ? 'pris' : '';
+    const cl = r ? (bon ? (pris ? 'juste' : 'manque') : pris ? 'faux' : 'neutre') : pris ? 'pris' : '';
+    const verdict = bon ? (pris ? 'Bien vu' : r.passe ? 'Bonne réponse' : q.type === 'multi' ? 'Manquée' : 'C’était celle-ci') : pris ? (q.type === 'multi' ? 'En trop' : 'Ta réponse') : '';
     const marque = q.type === 'ordre' ? (pris ? s.choix.indexOf(o) + 1 : '') : i + 1;
-    return `<button class="${cl}" data-o="${i}" aria-pressed="${pris}" ${r ? 'disabled' : ''}><span class="num">${marque}</span><span>${esc(o)}</span>${r ? `<em>${bon ? (pris ? 'Bien vu' : 'Bonne réponse') : pris ? 'Ta réponse' : ''}</em>` : ''}</button>`;
+    return `<button class="${cl}" data-o="${i}" aria-pressed="${pris}" ${r ? 'aria-disabled="true"' : ''}><span class="num">${marque}</span><span>${sigler(esc(o), r ? null : q, true)}</span>${r ? `<em>${verdict}</em>` : ''}</button>`;
   }).join('')}</div>`;
   app.innerHTML = `
   <div class="barre"><button class="lien" id="quitter">Terminer</button><span>${esc(s.titre)}</span><span>${Math.min(s.faites + (r ? 0 : 1), s.total)} / ${s.total}</span></div>
   <div class="avance"><i style="width:${s.faites / s.total * 100}%"></i></div>
   <article class="question">
     <p class="repere">${esc(CATS[q.cat][0])} · ${NIVEAUX[q.niv]}${(r ? r.reprise : s.repris.has(q.id)) ? ' · deuxième passage' : ''}</p>
-    <h1>${esc(q.q)}</h1>
-    <p class="consigne">${CONSIGNE[q.type]}</p>
+    <h1>${sigler(esc(q.q), r ? null : q)}</h1>
+    <p class="consigne ${q.type}">${CONSIGNE[q.type]}</p>
     ${corps}
-    ${r ? correction(s, q, r) : `<div class="actions"><button class="principal" id="valider" ${complet(s) ? '' : 'disabled'}>Valider</button><button class="secondaire" id="passer">Je ne sais pas</button></div>`}
+    ${r ? '' : siglesDesOptions(s, q)}
+    ${r ? correction(s, q, r) : `<div class="actions"><button class="principal" id="valider" ${complet(s) ? '' : 'disabled'}>Valider${q.type === 'multi' && s.choix.length ? ` (${pluriel(s.choix.length, 'cochée', 'cochées')})` : ''}</button><button class="secondaire" id="passer">Je ne sais pas</button></div>`}
   </article>`;
   $('#quitter').onclick = () => finSeance(true);
   if (r) {
     $('#suite').onclick = prochaine; $('#suite').focus({ preventScroll: true });
     const h = $('#hesite'); if (h) h.onclick = hesiter;
     $('#plus').onclick = approfondir;
+    brancherDialogue($('#demande'), $('#dialogue'), () => contexteQuestion(s, q));
     return;
   }
   app.querySelectorAll('[data-o]').forEach(b => b.onclick = () => cocher(+b.dataset.o));
@@ -157,6 +164,35 @@ function vueQuestion() {
   $('#valider').onclick = () => valider();
   $('#passer').onclick = () => valider(true);
 }
+
+/* Au doigt, toucher une proposition la coche : ses sigles sont donc repris sous la liste. Masqué quand il y a une souris. */
+function siglesDesOptions(s, q) {
+  if (!motif || q.type === 'assoc') return '';
+  const vus = [...new Set(s.options.flatMap(o => esc(o).match(motif) || []))].filter(x => !sigleMuet(q, parSigle[x]));
+  return vus.length ? `<p class="sigles-options">Sigles des réponses : ${vus.map(x => sigler(x)).join(' ')}</p>` : '';
+}
+
+/* ---------- Bulle des sigles : survol à la souris, toucher sur iPhone, clic ou Entrée au clavier ---------- */
+const bulle = $('#bulle'); let ancre = null;
+function montrerSigle(el) {
+  const x = parSigle[el.dataset.s]; if (!x) return;
+  const cache = seance && !seance.rendu; // la précision peut contenir la réponse : elle attend la correction
+  bulle.innerHTML = `<b>${esc(x.s)}</b> ${esc(x.d)}${x.note && !cache ? `<span>${esc(x.note)}</span>` : ''}`;
+  bulle.classList.add('vu'); ancre = el;
+  const r = el.getBoundingClientRect(), b = bulle.getBoundingClientRect(), haut = r.top - b.height - 8;
+  bulle.style.left = Math.max(12, Math.min(r.left + r.width / 2 - b.width / 2, document.documentElement.clientWidth - b.width - 12)) + 'px';
+  bulle.style.top = (haut > 8 ? haut : r.bottom + 8) + 'px';
+}
+const cacherSigle = () => { bulle.classList.remove('vu'); ancre = null; };
+const sigleDe = e => e.target.closest && e.target.closest('.sigle');
+document.addEventListener('pointerover', e => { if (e.pointerType !== 'mouse') return; const el = sigleDe(e); if (el) montrerSigle(el); else if (ancre) cacherSigle(); });
+document.addEventListener('click', e => {
+  const el = sigleDe(e), option = el && el.closest('[data-o]');
+  if (!el || option && seance && !seance.rendu) return cacherSigle(); // le clic sert à cocher
+  e.preventDefault(); if (ancre === el && !matchMedia('(hover:hover)').matches) cacherSigle(); else montrerSigle(el);
+});
+addEventListener('scroll', cacherSigle, { passive: true });
+addEventListener('hashchange', cacherSigle);
 
 function cocher(i) {
   const s = seance, o = s.options[i], q = s.q;
@@ -197,29 +233,92 @@ function hesiter() {
 
 function correction(s, q, r) {
   const c = contexte(q, fiches);
-  const bloc = c ? `<div class="contexte"><h3>Le contexte : ${esc(c.section.titre)}</h3><ul>${c.section.points.map(p => `<li>${gras(p)}</li>`).join('')}</ul><p><a href="#fiches.${c.cat}">Ouvrir la fiche « ${esc(c.titre)} »</a></p></div>` : '';
-  const rappel = q.type === 'qcm' || q.type === 'multi' || q.type === 'vf' ? `<p class="bonne"><b>${q.bonnes.length > 1 ? 'Les bonnes réponses' : 'La bonne réponse'} :</b> ${q.bonnes.map(esc).join(' ; ')}</p>` : '';
+  const bloc = c ? `<div class="contexte"><h3>Le contexte : ${esc(c.section.titre)}</h3><ul>${c.section.points.map(p => `<li>${sigler(gras(p))}</li>`).join('')}</ul><p><a href="#fiches.${c.cat}">Ouvrir la fiche « ${esc(c.titre)} »</a></p></div>` : '';
+  const rappel = q.type === 'qcm' || q.type === 'multi' || q.type === 'vf' ? `<p class="bonne"><b>${q.bonnes.length > 1 ? 'Les bonnes réponses' : 'La bonne réponse'} :</b> ${q.bonnes.map(b => sigler(esc(b))).join(' ; ')}</p>` : '';
   return `<section class="correction ${r.juste ? 'juste' : 'faux'}" aria-live="polite">
     <h2>${r.juste ? 'Juste' : r.passe ? 'À apprendre' : 'Ce n’est pas ça'}</h2>
+    ${q.type === 'multi' && !r.juste && !r.passe ? `<p class="bilan-multi">${bilanMulti(s, q)}</p>` : ''}
     ${r.juste ? '' : rappel}
-    <p>${esc(q.exp)}</p>
+    <p>${sigler(esc(q.exp))}</p>
     ${bloc ? (r.juste ? `<details><summary>Voir le contexte</summary>${bloc}</details>` : bloc) : ''}
     ${source(q)}
     <div id="ia"></div>
     <div class="actions"><button class="principal" id="suite">Question suivante</button>
     ${r.juste ? '<button class="secondaire" id="hesite">J’ai hésité</button>' : ''}
-    <button class="secondaire" id="plus">Approfondir avec Claude</button></div>
+    <button class="secondaire" id="plus">Approfondir avec Claude</button>
+    <button class="secondaire" id="demande">Poser une question à Claude</button></div>
+    <div id="dialogue"></div>
     ${r.juste || r.reprise ? '' : '<p class="aide">Cette question reviendra dans la séance, puis demain.</p>'}
   </section>`;
 }
 
+function bilanMulti(s, q) {
+  const vues = q.bonnes.filter(b => s.choix.includes(b)).length, manque = q.bonnes.length - vues, trop = s.choix.length - vues;
+  return [`<span class="juste">${vues} sur ${q.bonnes.length} ${vues > 1 ? 'trouvées' : 'trouvée'}</span>`, manque && `<span class="manque">${pluriel(manque, 'manquée', 'manquées')}</span>`, trop && `<span class="faux">${trop} en trop</span>`].filter(Boolean).join(' ');
+}
+
+/* ---------- Questions libres à Claude ---------- */
+const reponseDonnee = (s, q) => q.type === 'assoc' ? Object.entries(s.choix).map(([g, d]) => g + ' : ' + (d || 'rien')).join(' ; ') : s.choix.join(' ; ');
+const contexteQuestion = (s, q) => `Le candidat vient de répondre à cette question (${CATS[q.cat][0]}).
+Question : ${q.q}${q.options ? '\nPropositions : ' + q.options.join(' ; ') : ''}
+Bonne réponse : ${bonneReponse(q)}
+Sa réponse : ${reponseDonnee(s, q) || 'aucune'} (${s.rendu.juste ? 'juste' : 'fausse'})
+Explication affichée : ${q.exp}
+Source : ${q.src}${s.complement ? '\nComplément déjà rédigé par Claude : ' + s.complement : ''}`;
+const contexteFiche = f => `Le candidat lit sa fiche « ${f.titre} ».\n` + f.sections.map(x => '## ' + x.titre + '\n' + x.points.map(p => '- ' + p).join('\n')).join('\n');
+
+function enHtml(t) { // paragraphes, listes à tirets et gras : rien d'autre n'est interprété
+  let h = '', liste = false;
+  for (const l of t.trim().split(/\n+/)) {
+    const p = /^\s*(?:[-*•]|\d+[.)])\s+(.*)/.exec(l);
+    if (!!p !== liste) { h += p ? '<ul>' : '</ul>'; liste = !!p; }
+    h += p ? `<li>${gras(p[1])}</li>` : l.trim() ? `<p>${gras(l.replace(/^#+\s*/, ''))}</p>` : '';
+  }
+  return h + (liste ? '</ul>' : '');
+}
+
+function brancherDialogue(bouton, zone, contexte) {
+  bouton.onclick = () => {
+    if (!lireCle()) { zone.innerHTML = SANS_CLE; return; }
+    bouton.hidden = true;
+    const fil = { messages: [], web: false, modele: conf().modele };
+    zone.innerHTML = `<section class="dialogue"><h3>Ta question à Claude</h3><div class="fil" aria-live="polite"></div>
+      <form><textarea rows="2" aria-label="Ta question" placeholder="Par exemple : et si l’élève est majeur ?"></textarea>
+      <label class="case"><input type="checkbox" ${conf().web ? 'checked' : ''}>Vérifier sur les sites officiels (plus lent, un peu plus cher)</label>
+      <button class="principal">Envoyer</button></form></section>`;
+    const fl = $('.fil', zone), form = $('form', zone), champ = $('textarea', zone), web = $('input', zone), envoi = $('button', form);
+    champ.focus();
+    champ.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && matchMedia('(hover:hover)').matches) { e.preventDefault(); form.requestSubmit(); } };
+    form.onsubmit = async e => {
+      e.preventDefault();
+      const question = champ.value.trim(); if (!question || envoi.disabled) return;
+      const debut = !fil.messages.length; if (debut) fil.web = web.checked;
+      envoi.disabled = true; web.disabled = true; champ.value = '';
+      const tour = document.createElement('div');
+      tour.innerHTML = `<p class="moi">${esc(question)}</p><div class="rep"><p class="charge">${fil.web ? 'Claude cherche et rédige…' : 'Claude répond…'}</p></div>`;
+      fl.append(tour); tour.scrollIntoView({ block: 'nearest' });
+      try {
+        const r = await converser(fil, question, debut ? contexte() : '');
+        $('.rep', tour).innerHTML = enHtml(r.texte) + (r.sources.length ? `<p class="source">Sources : ${r.sources.slice(0, 5).map(([u, t]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(', ')}</p>` : '') + `<p class="aide">Coût : ${euros(r.cout)}</p>`;
+        $('.case', zone).hidden = true; champ.placeholder = 'Une autre question ?';
+      } catch (err) {
+        $('.rep', tour).innerHTML = `<p class="note">${esc(err.message)}</p>`;
+        if (!champ.value) champ.value = question;
+        if (debut) web.disabled = false;
+      }
+      envoi.disabled = false;
+    };
+  };
+}
+const SANS_CLE = '<p class="note">Cette fonction demande une clé API. <a href="#reglages">L’ajouter dans les réglages</a>. Le reste de l’app fonctionne sans elle.</p>';
+
 async function approfondir() {
   const s = seance, q = s.q, z = $('#ia');
-  if (!lireCle()) { z.innerHTML = '<p class="note">Cette fonction demande une clé API. <a href="#reglages">L’ajouter dans les réglages</a>. Le reste de l’app fonctionne sans elle.</p>'; return; }
+  if (!lireCle()) { z.innerHTML = SANS_CLE; return; }
   $('#plus').disabled = true; z.innerHTML = '<p class="charge">Claude rédige un complément…</p>';
   try {
-    const rep = q.type === 'assoc' ? Object.entries(s.choix).map(([g, d]) => g + ' : ' + (d || 'rien')).join(' ; ') : s.choix.join(' ; ');
-    const r = await expliquer(q, rep, s.rendu.juste, conf().modele);
+    const r = await expliquer(q, reponseDonnee(s, q), s.rendu.juste, conf().modele);
+    if (seance === s && s.q === q) s.complement = r.texte;
     if (seance && seance.q === q) z.innerHTML = `<div class="contexte ia"><h3>Le complément de Claude</h3>${r.texte.trim().split(/\n{2,}/).map(p => `<p>${gras(p)}</p>`).join('')}<p class="aide">Coût : ${euros(r.cout)}</p></div>`;
   } catch (e) { if (seance && seance.q === q) { z.innerHTML = `<p class="note">${esc(e.message)}</p>`; $('#plus').disabled = false; } }
 }
@@ -239,6 +338,8 @@ function finSeance(interrompue) {
 }
 
 addEventListener('keydown', e => {
+  if (e.key === 'Escape') cacherSigle();
+  if (e.key === 'Enter' && sigleDe(e)) return;
   if (!seance || e.metaKey || e.ctrlKey || e.altKey || /SELECT|INPUT|TEXTAREA/.test(e.target.tagName)) return;
   if (!seance.rendu && /^[1-7]$/.test(e.key) && seance.q.type !== 'assoc' && seance.options[+e.key - 1]) { cocher(+e.key - 1); e.preventDefault(); }
   else if (e.key === 'Enter' && !(seance.rendu && e.target.tagName === 'BUTTON')) { if (seance.rendu) prochaine(); else if (complet(seance)) valider(); e.preventDefault(); }
@@ -301,8 +402,9 @@ function vueFiches(cat) {
   const f = fiches[cat];
   if (f) {
     app.innerHTML = `<p class="retour"><a href="#fiches">Toutes les fiches</a></p><article class="fiche"><h1 class="titre-page">${esc(f.titre)}</h1>
-    ${f.sections.map(s => `<section><h2>${esc(s.titre)}</h2><ul>${s.points.map(p => `<li>${gras(p)}</li>`).join('')}</ul></section>`).join('')}</article>
-    <div class="actions"><button class="principal" id="q">M’interroger sur cette fiche</button><a class="secondaire" href="#jour">Revenir au programme</a></div>`;
+    ${f.sections.map(s => `<section><h2>${esc(s.titre)}</h2><ul>${s.points.map(p => `<li>${sigler(gras(p))}</li>`).join('')}</ul></section>`).join('')}</article>
+    <div class="actions"><button class="principal" id="q">M’interroger sur cette fiche</button><button class="secondaire" id="demande">Poser une question à Claude</button><a class="secondaire" href="#jour">Revenir au programme</a></div><div id="dialogue"></div>`;
+    brancherDialogue($('#demande'), $('#dialogue'), () => contexteFiche(f));
     $('#q').onclick = () => demarrer({ titre: f.titre, liste: choisir(etat, banque, { cats: [cat], n: 15 }) });
     return;
   }
@@ -313,7 +415,9 @@ function vueFiches(cat) {
   }
   const ordre = [...FRAGILES, ...Object.keys(CATS).filter(c => !FRAGILES.includes(c))];
   app.innerHTML = `<h1 class="titre-page">Fiches</h1><p>Une page par domaine. Lis-la avant la série de questions, puis reviens-y après tes erreurs.</p>
+  <p><button class="secondaire" id="demande">Poser une question à Claude</button></p><div id="dialogue"></div>
   <ul class="liste-fiches">${ordre.filter(c => fiches[c] || c === 'sigles').map(c => { const b = bilan(etat, banque.filter(q => q.cat === c)); return `<li><a href="#fiches.${c}"><b>${esc(c === 'sigles' ? 'Glossaire des sigles' : fiches[c].titre)}</b><span>${b.vues ? Math.round(b.part * 100) + ' % acquis' : 'à découvrir'}</span></a></li>`; }).join('')}</ul>`;
+  brancherDialogue($('#demande'), $('#dialogue'), () => '');
 }
 
 /* ---------- Progrès ---------- */
@@ -346,7 +450,7 @@ function vueProgres() {
 function vueReglages() {
   const cle = lireCle(), c = conf(); let durable = true; try { durable = !cle || !!localStorage.getItem('capperdir.cle'); } catch { }
   app.innerHTML = `<h1 class="titre-page">Réglages</h1>
-  <section><h2>Clé API Claude</h2><p>Facultative. Elle sert à écrire de nouvelles questions et à approfondir une correction. Elle reste sur cet appareil et part uniquement vers l’API d’Anthropic. Elle ne figure pas dans les sauvegardes.</p>
+  <section><h2>Clé API Claude</h2><p>Facultative. Elle sert à écrire de nouvelles questions, à approfondir une correction et à répondre à tes propres questions. Elle reste sur cet appareil et part uniquement vers l’API d’Anthropic. Elle ne figure pas dans les sauvegardes.</p>
   <form id="fcle" class="reglettes"><label class="large">Clé<input id="cle" type="password" autocomplete="off" spellcheck="false" placeholder="${cle ? 'Une clé est enregistrée (…' + esc(cle.slice(-4)) + ')' : 'sk-ant-…'}"></label>
   <label class="case"><input type="checkbox" id="dur" ${durable ? 'checked' : ''}>Se souvenir de la clé sur cet appareil</label>
   <button class="principal">Enregistrer la clé</button>${cle ? '<button type="button" class="secondaire" id="oubli">Oublier la clé</button>' : ''}</form>
@@ -382,8 +486,10 @@ async function importer(e) {
   const lire = async n => { const r = await fetch('data/' + n + '.txt'); if (!r.ok) throw new Error(n); return insecables(await r.text()); };
   try {
     const noms = ['q1-discipline-lois', 'q2-budget-pro-ep', 'q3-eleves', 'q4-pilotage', 'q5-contexte', 'q6-strasbourg-actu', 'q7-internat-progres'];
-    const [s, f, ...qs] = await Promise.all(['sigles', 'fiches', ...noms].map(lire));
-    sigles = lireSigles(s); fiches = lireFiches(f); base = qs.flatMap(lireQuestions).concat(questionsSigles(sigles)); reunir(); router();
+    const [s, plus, f, ...qs] = await Promise.all(['sigles', 'sigles-plus', 'fiches', ...noms].map(lire));
+    sigles = lireSigles(s); const extra = lireSigles(plus);
+    parSigle = Object.fromEntries(sigles.concat(extra).map(x => [x.s, x])); motif = motifSigles(Object.values(parSigle)); fiches = lireFiches(f); base = qs.flatMap(lireQuestions).concat(questionsSigles(sigles));
+    sigles = Object.values(parSigle).sort((a, b) => a.s.localeCompare(b.s, 'fr')); reunir(); router();
   } catch (e) { app.innerHTML = '<p class="note">Les questions n’ont pas pu être chargées. Vérifie ta connexion, puis recharge la page.</p>'; console.error(e); }
   if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').catch(() => { });
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => { });

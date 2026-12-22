@@ -1,0 +1,73 @@
+# Sigles expliqués par une bulle et dans le glossaire, sans question associée. Même format que sigles.txt.
+# Un sigle présent dans les deux fichiers prend ici le sens qu'il a dans les questions.
+2S2C | Sport, santé, culture, civisme | peda | -
+3DS | Différenciation, décentralisation, déconcentration et simplification (loi de 2022) | lois | -
+ABIBAC | Double diplôme : Abitur allemand et baccalauréat français | strasbourg | -
+ADAGE | Application dédiée à la généralisation de l'éducation artistique et culturelle | num | -
+AS | Association sportive de l'établissement | instances | Affiliée à l'UNSS
+BO | Bulletin officiel de l'Éducation nationale | lois | -
+BTS | Brevet de technicien supérieur | lgt | Diplôme de niveau 5
+BUT | Bachelor universitaire de technologie | lgt | Diplôme de niveau 6
+CA | Conseil d'administration | instances | -
+CAAEE | Centre académique d'aide aux écoles et aux établissements | climat | -
+CAF | Caisse d'allocations familiales | gouv | -
+CAP | Certificat d'aptitude professionnelle | lpro | Côté ressources humaines, CAP désigne aussi la commission administrative paritaire
+CCAS | Centre communal d'action sociale | gouv | -
+CDI | Centre de documentation et d'information | peda | -
+CE1 | Cours élémentaire, première année | peda | -
+CE2 | Cours élémentaire, deuxième année | peda | -
+CFC | Conseiller en formation continue | lpro | -
+CGT | Confédération générale du travail | rh | Syndicat
+CHSCT | Comité d'hygiène, de sécurité et des conditions de travail | rh | Remplacé depuis 2023 par la formation spécialisée du CSA
+CM1 | Cours moyen, première année | peda | -
+CM2 | Cours moyen, deuxième année | peda | -
+CNIL | Commission nationale de l'informatique et des libertés | num | -
+CNR | Conseil national de la refondation | peda | -
+CP | Cours préparatoire | peda | -
+CPGE | Classe préparatoire aux grandes écoles | lgt | -
+CRPD | Concours de recrutement des personnels de direction | rh | -
+DITEP | Dispositif intégré thérapeutique, éducatif et pédagogique | inclusion | -
+DRAC | Direction régionale des affaires culturelles | gouv | -
+ÉCLAIR | Écoles, collèges et lycées pour l'ambition, l'innovation et la réussite | ep | -
+EPS | Éducation physique et sportive | peda | -
+ERP | Établissement recevant du public | climat | -
+ESPÉ | École supérieure du professorat et de l'éducation | rh | Devenue INSPÉ
+EVS | Établissements et vie scolaire | rh | -
+FCIP | Formation continue et insertion professionnelle | lpro | -
+FSU | Fédération syndicale unitaire | rh | Syndicat
+GBCP | Gestion budgétaire et comptable publique | budget | -
+GFC | Gestion financière et comptable | budget | Ancien logiciel, remplacé par Op@le
+GIP | Groupement d'intérêt public | lpro | -
+GT | Général et technologique | lgt | -
+HP | Heures postes | budget | -
+HT | Hors taxes | budget | -
+IA | Intelligence artificielle | num | -
+IEN-ET/EG | Inspecteur de l'Éducation nationale, enseignement technique ou enseignement général | lpro | -
+LRU | Loi relative aux libertés et responsabilités des universités | lois | -
+LSL | Livret scolaire du lycée | num | -
+OCDE | Organisation de coopération et de développement économiques | actu | -
+ORE | Orientation et réussite des étudiants (loi de 2018) | lois | -
+PAE | Parcours Ambition emploi | lpro | -
+pHARe | Programme de prévention et de lutte contre le harcèlement à l'école | climat | -
+PISA | Programme international pour le suivi des acquis des élèves | actu | -
+PsyEN-EDO | Psychologue de l'Éducation nationale, éducation, développement et conseil en orientation | orientation | -
+PsyRH | Psychologue des ressources humaines | rh | -
+QPC | Question prioritaire de constitutionnalité | lois | -
+REP+ | Réseau d'éducation prioritaire renforcé | ep | -
+RGP | Responsabilité des gestionnaires publics | budget | -
+RH | Ressources humaines | rh | -
+RPP | Responsabilité personnelle et pécuniaire | budget | Remplacée par la RGP depuis 2023
+S2TMD | Sciences et techniques du théâtre, de la musique et de la danse | lgt | -
+SAPAD | Service d'assistance pédagogique à domicile | inclusion | Devenu APADHE
+SDIS | Service départemental d'incendie et de secours | climat | -
+SNES | Syndicat national des enseignements de second degré | rh | -
+ST2S | Sciences et technologies de la santé et du social | lgt | -
+STAV | Sciences et technologies de l'agronomie et du vivant | lgt | -
+STD2A | Sciences et technologies du design et des arts appliqués | lgt | -
+STHR | Sciences et technologies de l'hôtellerie et de la restauration | lgt | -
+STI2D | Sciences et technologies de l'industrie et du développement durable | lgt | -
+STL | Sciences et technologies de laboratoire | lgt | -
+STMG | Sciences et technologies du management et de la gestion | lgt | -
+STSWEB | Application web de STS, structures et services | num | -
+UE | Union européenne | lois | -
+ZEP | Zone d'éducation prioritaire | ep | -
