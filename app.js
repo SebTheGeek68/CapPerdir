@@ -10,7 +10,7 @@ const sigler = (t, q, enOption) => !motif ? t : t.replace(motif, s => q && sigle
   : enOption ? `<span class="sigle" data-s="${s}">${s}</span>` : `<button type="button" class="sigle" data-s="${s}">${s}</button>`);
 const app = $('#app');
 let etat = charger(), base = [], sigles = [], lois = [], fiches = {}, banque = [], seance = null, controle = null;
-const conf = () => Object.assign({ modele: 'claude-opus-5-6', web: true }, etat.conf);
+const conf = () => Object.assign({ modele: 'claude-opus-5-6', web: true, suite: true }, etat.conf);
 const enregistrer = () => { if (!sauver(etat)) dire('Mémoire de l’appareil pleine ou bloquée : tes résultats ne sont plus enregistrés.'); };
 const reunir = () => { banque = base.concat(etat.ia.filter(q => q && CATS[q.cat] && Array.isArray(q.options))).map(q => corriger(q, etat.corr)); };
 const pluriel = (n, un, des) => n + ' ' + (n > 1 ? des : un);
@@ -166,7 +166,7 @@ function vueQuestion() {
     $('#suite').onclick = prochaine; $('#suite').focus({ preventScroll: true });
     const h = $('#hesite'); if (h) h.onclick = hesiter;
     $('#plus').onclick = approfondir;
-    brancherDialogue($('#demande'), $('#dialogue'), () => contexteQuestion(s, q));
+    brancherDialogue($('#demande'), $('#dialogue'), () => contexteQuestion(s, q), (tour, question, r) => creerSuite(s, q, tour, question, r));
     return;
   }
   app.querySelectorAll('[data-o]').forEach(b => b.onclick = () => cocher(+b.dataset.o));
@@ -288,7 +288,28 @@ function enHtml(t) { // paragraphes, listes à tirets et gras : rien d'autre n'e
   return h + (liste ? '</ul>' : '');
 }
 
-function brancherDialogue(bouton, zone, contexte) {
+/* Après chaque réponse à une question libre, de nouvelles questions rejoignent la banque, même si le candidat est déjà passé à la suite. */
+async function creerSuite(s, q, tour, question, rep) {
+  if (!conf().suite) return;
+  const z = document.createElement('div'); z.className = 'suite'; z.setAttribute('role', 'status');
+  z.innerHTML = '<p class="charge">Claude prépare des questions sur ce point…</p>'; tour.append(z);
+  const cat = q.cat === 'sigles' && CATS[q.theme] ? q.theme : q.cat;
+  try {
+    const r = await questionsAssociees({ q, cat, question, reponse: rep.texte, sources: rep.sources, modele: conf().modele, connues: banque.filter(x => x.cat === cat && !x.serie).map(x => x.q).slice(-120) });
+    const vus = new Set(banque.map(x => x.id)), neuves = r.questions.filter(x => !vus.has(x.id) && vus.add(x.id)), n = neuves.length;
+    if (!n) { z.innerHTML = `<p class="aide">Rien de nouveau à transformer en question. Coût : ${euros(r.cout)}</p>`; return; }
+    etat.ia.push(...neuves); reunir(); enregistrer();
+    if (!z.isConnected) return dire(pluriel(n, 'question ajoutée', 'questions ajoutées') + ' à ta banque, à partir de ton échange avec Claude.');
+    z.innerHTML = `<p class="note">${pluriel(n, 'nouvelle question', 'nouvelles questions')} sur ce point dans ta banque (${esc(CATS[cat][0])}), coût ${euros(r.cout)}. <button type="button" class="lien">${n > 1 ? 'Les faire' : 'La faire'} juste après</button></p>`;
+    $('button', z).onclick = e => {
+      if (seance !== s) return;
+      s.file.unshift(...neuves); s.total += n;
+      e.target.replaceWith(n > 1 ? 'Elles arrivent juste après.' : 'Elle arrive juste après.');
+    };
+  } catch (err) { if (z.isConnected) z.innerHTML = `<p class="aide">Pas de nouvelle question cette fois. ${esc(err.message)}</p>`; }
+}
+
+function brancherDialogue(bouton, zone, contexte, suite) {
   bouton.onclick = () => {
     if (!lireCle()) { zone.innerHTML = SANS_CLE; return; }
     bouton.hidden = true;
@@ -311,6 +332,7 @@ function brancherDialogue(bouton, zone, contexte) {
       try {
         const r = await converser(fil, question, debut ? contexte() : '');
         $('.rep', tour).innerHTML = enHtml(r.texte) + (r.sources.length ? `<p class="source">Sources : ${r.sources.slice(0, 5).map(([u, t]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(', ')}</p>` : '') + `<p class="aide">Coût : ${euros(r.cout)}</p>`;
+        if (suite) suite(tour, question, r);
         $('.case', zone).hidden = true; champ.placeholder = 'Une autre question ?';
       } catch (err) {
         $('.rep', tour).innerHTML = `<p class="note">${esc(err.message)}</p>`;
@@ -544,7 +566,8 @@ function vueReglages() {
   <label class="case"><input type="checkbox" id="dur" ${durable ? 'checked' : ''}>Se souvenir de la clé sur cet appareil</label>
   <button class="principal">Enregistrer la clé</button>${cle ? '<button type="button" class="secondaire" id="oubli">Oublier la clé</button>' : ''}</form>
   <div class="reglettes"><label>Modèle<select id="mod">${Object.entries(MODELES).map(([v, [t]]) => `<option value="${v}"${v === c.modele ? ' selected' : ''}>${t}</option>`).join('')}</select></label>
-  <label class="case"><input type="checkbox" id="web" ${c.web ? 'checked' : ''}>Recherche web cochée par défaut</label></div></section>
+  <label class="case"><input type="checkbox" id="web" ${c.web ? 'checked' : ''}>Recherche web cochée par défaut</label>
+  <label class="case"><input type="checkbox" id="csuite" ${c.suite ? 'checked' : ''}>Créer de nouvelles questions après mes échanges avec Claude</label></div></section>
   <section><h2>Passer du Mac à l’iPhone</h2><p>Les résultats sont enregistrés sur chaque appareil. Pour les réunir, envoie la sauvegarde par AirDrop, puis importe-la sur l’autre. L’import fusionne : pour chaque question, la réponse la plus récente est gardée.</p>
   <div class="actions"><button class="principal" id="exp">Envoyer ma sauvegarde</button><label class="secondaire fichier">Importer une sauvegarde<input type="file" id="imp" accept=".json,application/json"></label></div></section>
   <section><h2>Installer l’app</h2><p>Sur iPhone : ouvre le site dans Safari, bouton Partager, puis « Sur l’écran d’accueil ». Sur Mac : Safari, menu Fichier, puis « Ajouter au Dock ». Après une première ouverture, les questions fonctionnent sans connexion.</p></section>
@@ -553,6 +576,7 @@ function vueReglages() {
   $('#fcle').onsubmit = e => { e.preventDefault(); const v = $('#cle').value.trim() || cle; if (!v) return dire('Colle d’abord ta clé.'); if (!/^sk-ant-/.test(v)) return dire('Une clé Claude commence par sk-ant-.'); garderCle(v, $('#dur').checked); dire('Clé enregistrée sur cet appareil.'); vueReglages(); };
   const o = $('#oubli'); if (o) o.onclick = () => { garderCle(''); dire('Clé oubliée.'); vueReglages(); };
   $('#mod').onchange = e => { etat.conf.modele = e.target.value; enregistrer(); }; $('#web').onchange = e => { etat.conf.web = e.target.checked; enregistrer(); };
+  $('#csuite').onchange = e => { etat.conf.suite = e.target.checked; enregistrer(); };
   app.querySelectorAll('[data-retablir]').forEach(b => b.onclick = () => { retablir(b.dataset.retablir); dire('Ancienne version rétablie.'); vueReglages(); });
   $('#exp').onclick = exporter; $('#imp').onchange = importer;
   const z = $('#zero'); z.onclick = () => { if (!z.dataset.sur) { z.dataset.sur = 1; z.textContent = 'Confirmer : tout effacer'; return; } etat = Object.assign(etatVide(), { conf: etat.conf, corr: etat.corr }); reunir(); enregistrer(); dire('Résultats effacés.'); vueReglages(); };

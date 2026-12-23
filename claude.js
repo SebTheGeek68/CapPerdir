@@ -123,6 +123,43 @@ async function converser(fil, question, contexte) {
   return r;
 }
 
+/* Après une question libre : des questions de révision tirées de l'échange. Sans recherche web, la réponse déjà donnée sert de source.
+   Le tableau peut revenir vide, si l'échange ne contient rien à retenir. */
+async function questionsAssociees({ q, cat, question, reponse, sources, connues, modele }) {
+  const message = `Pendant une révision, le candidat a répondu à une question de son application, puis t'a posé la sienne. Écris les questions à choix multiple qui l'aideront à retenir ce qu'il vient d'apprendre.
+
+<question_de_depart>
+${q.q}
+Bonne réponse : ${bonneReponse(q)}
+</question_de_depart>
+<question_du_candidat>
+${question}
+</question_du_candidat>
+<ta_reponse>
+${reponse}
+</ta_reponse>
+<sources_consultees>
+${sources.map(([u, t]) => t + ' : ' + u).join('\n') || 'aucune'}
+</sources_consultees>
+<questions_deja_posees>
+${connues.join('\n')}
+</questions_deja_posees>
+
+Règles :
+- 3 questions au plus, sur ce que le candidat a demandé, pas sur la question de départ. Une au moins est une mise en situation courte, si le sujet s'y prête.
+- N'interroge que sur des points établis dans ta réponse et dont tu es certain. Écarte ce que ta réponse présente comme incertain ou à vérifier. S'il ne reste rien à retenir, réponds par un tableau vide.
+- Chaque question se comprend seule, sans allusion à l'échange. Ne répète aucune question déjà posée, même reformulée.
+- 1 à 3 bonnes réponses et 2 à 4 mauvaises, plausibles, de longueur voisine et clairement fausses pour un spécialiste.
+- L'explication (2 à 4 phrases) dit pourquoi la bonne réponse est juste et replace la règle dans son contexte.
+- source : le texte ou l'article précis. url : une adresse des sources consultées, ou vide.
+
+Réponds uniquement avec un tableau JSON entre <json> et </json> :
+[{"question":"…","bonnes":["…"],"fausses":["…"],"explication":"…","source":"…","url":"","niveau":1}]`;
+  const r = await demander(ROLE, message, { modele });
+  const permises = new Set(sources.map(([u]) => u));
+  return { questions: verifierQuestions(r.texte, cat).slice(0, 3).map(x => permises.has(x.url) ? x : Object.assign(x, { url: '' })), cout: r.cout };
+}
+
 /* Doute sur une question : Claude tranche, et propose une version corrigée seulement si la question est fausse. */
 const FORMATS = {
   vf: '"question":"…","vrai":true', ordre: '"question":"…","ordre":["première étape","deuxième étape"]',

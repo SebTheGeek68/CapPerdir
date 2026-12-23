@@ -28,6 +28,10 @@ Elle est saisie dans l'app, reste dans le navigateur et part uniquement vers `ap
 
 `situations.js` : dossiers simulés pour la note de synthèse. Claude écrit les documents, puis les questions pendant la lecture. `data/situation-exemple.json` : un dossier prêt, sans clé. Les dossiers sont gardés sur l'appareil et dans la sauvegarde.
 
+## Questions créées après un échange
+
+Quand le candidat pose une question libre à Claude depuis une correction, l'app demande ensuite jusqu'à trois questions sur ce point (`questionsAssociees`). Elles rejoignent la banque de l'appareil, pas ce dépôt. Désactivable dans les réglages.
+
 ## Doute sur une question
 
 Le bouton « Doute ? » fait vérifier la question par Claude, avec recherche sur les sites officiels. Si elle est fausse, la correction est gardée sur l'appareil (et dans la sauvegarde), pas dans ce dépôt. Elle cesse de s'appliquer si la question change dans `data/`.

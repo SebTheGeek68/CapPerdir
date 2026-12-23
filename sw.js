@@ -1,5 +1,5 @@
 /* Réseau d'abord, copie locale sinon : l'app reste à jour en ligne et fonctionne hors connexion. */
-const CACHE = 'capperdir-5';
+const CACHE = 'capperdir-6';
 const FICHIERS = ['./', 'index.html', 'styles.css', 'moteur.js', 'claude.js', 'app.js', 'situations.js', 'data/situation-exemple.json', 'manifest.webmanifest', 'fonts/playwrite.woff2', 'fonts/atkinson.woff2', 'icons/180.png', 'icons/192.png', 'icons/512.png',
   ...['sigles', 'sigles-plus', 'lois', 'fiches', 'q1-discipline-lois', 'q2-budget-pro-ep', 'q3-eleves', 'q4-pilotage', 'q5-contexte', 'q6-strasbourg-actu', 'q7-internat-progres', 'q8-registres'].map(n => 'data/' + n + '.txt')];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS)).then(() => self.skipWaiting())));
