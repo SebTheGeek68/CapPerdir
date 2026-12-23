@@ -1,0 +1,160 @@
+@registres 1 | Code de la construction et de l'habitation R143-44
+? À quoi sert le registre de sécurité incendie d'un EPLE ?
++ À garder la trace des vérifications, exercices et visites de la commission
+- À recueillir les remarques des agents sur leurs conditions de travail et la prévention
+- À recenser les risques professionnels de chaque unité de travail et à les classer
+- À informer le public de l'accès des personnes handicapées aux locaux
+> L'établissement est un établissement recevant du public (ERP). Ce registre est la mémoire de sa sécurité incendie. Beaucoup de guides citent encore l'ancien article R123-51, devenu R143-44.
+
+@registres 1 | Guides santé et sécurité des académies de Paris et de Créteil
+? Associe chaque registre à ce que l'on y inscrit.
+~ Registre de sécurité incendie => Exercices d'évacuation et vérifications
+~ Registre santé et sécurité au travail => Remarques sur les risques et conditions de travail
+~ Registre spécial de danger grave et imminent => Alerte d'un représentant du personnel
+~ Registre public d'accessibilité => Accueil des personnes handicapées
+~ Registre des sanctions => Faits et mesures, sans nom d'élève
+> Cinq registres à distinguer sans hésiter. Pour t'en souvenir, demande-toi à qui chacun s'adresse : commission de sécurité, agents et usagers, représentants du personnel, public, équipe éducative.
+
+@registres 1 | Circulaire n° 2014-059 du 27 mai 2014
+? Que contient le registre des sanctions ?
++ Les faits et les mesures prises, sans l'identité des élèves
+- Le nom des élèves sanctionnés et la durée de chaque sanction
+- Les seules exclusions définitives prononcées par le conseil de discipline
+- Les punitions scolaires données par les enseignants et la vie scolaire
+> Il sert de mémoire et de repère pour rendre les sanctions cohérentes entre elles, sans automatisme : chaque sanction reste individualisée. À ne pas confondre avec le dossier administratif de l'élève, qui est nominatif.
+
+@registres 2 | Circulaire n° 2014-059 du 27 mai 2014
+? Pourquoi le registre des sanctions est-il un outil de pilotage pour le chef d'établissement ?
++ Il aide à garder des sanctions cohérentes pour des faits comparables
++ Il permet de partager la politique de sanctions avec la communauté éducative
+- Il fixe un barème qui s'impose au conseil de discipline
+- Il remplace l'inscription de la sanction au dossier de l'élève
+> Le registre éclaire la décision, il ne la dicte pas : un barème automatique serait contraire au principe d'individualisation. Dans une copie, il s'exploite bien avec les données de vie scolaire pour établir un diagnostic du climat scolaire.
+
+@registres 1 | Décret n° 82-453 du 28 mai 1982, article 3-2
+? Qui peut écrire dans le registre santé et sécurité au travail (RSST) ?
++ Les personnels et les usagers, dont les élèves et les parents
+- Les seuls membres de la formation spécialisée du comité social
+- Le chef d'établissement et l'adjoint gestionnaire uniquement
+- L'assistant de prévention, à partir des signalements oraux
+> Il recueille observations et suggestions sur la prévention des risques et les conditions de travail. Il doit être facile d'accès, et son emplacement connu de tous.
+
+@registres 2 | Décret n° 82-453 du 28 mai 1982, article 3-2 ; guides académiques
+? Un agent signale dans le RSST un sol glissant près des cuisines. Que fais-tu ?
++ Tu vises le signalement et tu y inscris les suites données
++ Tu fais traiter le risque, avec la collectivité si le bâtiment est en cause
+- Tu attends la prochaine réunion du conseil d'administration pour répondre
+- Tu retires la page si la remarque te paraît infondée
+> Un signalement sans réponse peut engager la responsabilité du chef d'établissement. L'assistant de prévention suit le registre, et le risque repéré alimente la mise à jour du DUERP.
+
+@registres 2 | Code général de la fonction publique R253-58 et R253-59
+? Selon le CGFP, qui consigne son avis dans le registre spécial de danger grave et imminent ?
++ Un représentant du personnel de la formation spécialisée
+- Le médecin de prévention, après examen des agents exposés
+- L'adjoint gestionnaire, à la demande de la commission de sécurité
+- Tout parent d'élève témoin d'une situation dangereuse
+> L'avis est daté et signé. Il précise les postes concernés, la nature du danger, sa cause et les personnes exposées. Le registre est tenu sous la responsabilité de l'administration, qui y inscrit les mesures prises.
+
+@registres 3 | Code général de la fonction publique R253-60 et R253-61
+? Un avis de danger grave et imminent est inscrit au registre spécial. Remets la procédure dans l'ordre.
+1. Un représentant du personnel consigne son avis daté et signé
+2. L'administration mène aussitôt une enquête avec lui
+3. En cas de désaccord, la formation spécialisée se réunit sous 24 heures
+4. L'administration arrête les mesures à prendre
+> L'enquête est immédiate et le délai de 24 heures est un maximum. Si le désaccord persiste après cette réunion, l'inspection du travail est obligatoirement saisie.
+
+@registres 2 | Décret n° 82-453 du 28 mai 1982, article 5-6 ; CGFP R253-58
+? Un agent peut exercer son droit de retrait seulement après avoir signé le registre spécial de danger grave et imminent.
+F
+> L'agent alerte d'abord son autorité administrative et peut se retirer s'il a un motif raisonnable de croire à un danger grave et imminent pour sa vie ou sa santé. Le registre garde la trace du signalement, il ne conditionne pas le retrait. Celui-ci ne doit pas créer un nouveau danger pour autrui, donc pour les élèves.
+
+@registres 2 | Santé et sécurité au travail
+? Une porte de salle ferme mal et gêne les agents, sans danger immédiat. Quel registre utiliser ?
++ Le registre santé et sécurité au travail
+- Le registre spécial de danger grave et imminent
+- Le registre public d'accessibilité
+- Le registre des sanctions
+> Le registre spécial est réservé à un danger à la fois grave et imminent. Pour les risques ordinaires et les conditions de travail, c'est le RSST. L'erreur est fréquente dans les copies.
+
+@registres 1 | Arrêté du 19 avril 2017
+? À qui s'adresse le registre public d'accessibilité ?
++ À toute personne qui en fait la demande
+- Aux seuls élèves qui ont un projet personnalisé de scolarisation
+- À la seule commission de sécurité, lors de ses visites
+- Aux enseignants, pour préparer les aménagements d'examen
+> Il se consulte à l'accueil, sur papier ou sous forme numérique. Il présente l'accessibilité du bâtiment et des prestations, ainsi que la formation du personnel à l'accueil des personnes handicapées. La collectivité propriétaire fournit une partie des pièces.
+
+@registres 1 | Code de l'éducation R131-5
+? Comment les absences des élèves sont-elles relevées dans un établissement ?
++ Chaque enseignant fait l'appel de sa classe, à chaque cours
+- Le professeur principal fait un relevé hebdomadaire pour sa classe
+- Le CPE fait l'appel de tous les élèves à l'ouverture des portes
+- Les familles déclarent les absences, sans contrôle de l'établissement
+> C'est le registre d'appel, tenu en pratique sous forme numérique. Il fonde le suivi de l'assiduité et engage la responsabilité de l'établissement : sans appel, une disparition d'élève peut passer inaperçue.
+
+@registres 2 | Code de l'éducation R131-5 et R131-6 ; circulaire du 24 décembre 2014
+? Quelle est la différence entre le registre d'appel et le dossier d'absentéisme ?
++ Le registre concerne tous les élèves, le dossier en suit un
+- Le registre est tenu au lycée, le dossier est réservé au collège
+- Le registre est tenu par la DSDEN, le dossier par l'établissement
+- Le registre note les retards, le dossier note toutes les absences
+> Le dossier mentionne les absences, leur durée et leurs motifs. Il est ouvert pour la seule année scolaire et transmis au DASEN si l'absentéisme persiste.
+
+@registres 2 | Protocole national des soins et des urgences, BO hors-série n° 1 du 6 janvier 2000
+? Que note-t-on dans le registre des soins pour chaque élève pris en charge ?
++ Son nom, la date et l'heure
++ Les soins ou les mesures d'urgence
++ La suite donnée, par exemple un retour dans la famille
+- Le diagnostic médical complet et le traitement habituel
+- L'avis du professeur principal sur la réalité du malaise
+> Ce registre existe dans chaque établissement, même sans infirmière à temps plein. Il est distinct de la fiche d'urgence, que la famille remplit au début de chaque année.
+
+@registres 2 | Règlement (UE) 2016/679, article 30
+? Que doit préciser le registre des traitements de données pour chaque fichier ?
++ La finalité du traitement
++ Les destinataires des données
++ La durée de conservation
+- Le mot de passe des administrateurs
+- L'accord écrit de chaque famille
+> Le chef d'établissement est responsable de ce registre, avec l'appui du délégué à la protection des données de l'académie. S'y ajoutent les personnes et données concernées et les mesures de sécurité. La CNIL peut en demander communication. Le consentement n'est pas la règle : beaucoup de traitements reposent sur la mission de service public.
+
+@registres 2 | Code du travail R4121-1 et R4121-2
+? Quelles affirmations sur le DUERP sont exactes ?
++ Il recense les risques professionnels par unité de travail
++ Il est mis à jour au moins une fois par an
+- Il est rédigé par la collectivité propriétaire des locaux
+- Il est réservé aux agents techniques et aux laboratoires
+> C'est un document, pas un registre où chacun écrit librement. Le chef d'établissement en est responsable et y associe les personnels. Les remarques du RSST aident à l'actualiser, et il débouche sur un programme de prévention.
+
+@registres 3 | Guide santé et sécurité de l'académie de Paris
+? Dans quels bâtiments faut-il un dossier technique amiante ?
++ Ceux dont le permis de construire date d'avant juillet 1997
+- Ceux qui comportent un internat ou une cuisine de production
+- Tous les bâtiments scolaires, quelle que soit leur date
+- Ceux qui ont été construits avant les lois de décentralisation de 1983
+> La collectivité propriétaire établit ce dossier. Le chef d'établissement en demande une copie, la tient à disposition et la transmet aux entreprises avant des travaux.
+
+@registres 3 | Décret n° 2016-481 du 18 avril 2016 ; code du sport R322-19 à R322-26
+? Quel registre concerne les buts, les paniers et les autres équipements d'EPS ?
++ Un registre des contrôles, avec leurs dates et leurs résultats
+- Le registre d'appel de chaque groupe d'EPS
+- Le registre public d'accessibilité du gymnase et de ses vestiaires
+- Le registre spécial de danger grave et imminent
+> Un plan de vérification et d'entretien fixe la fréquence des contrôles. Si les installations appartiennent à la collectivité, une convention précise qui fait quoi.
+
+@registres 2 | Code de la construction et de l'habitation R143-44
+? Qui répond de la tenue du registre de sécurité incendie ?
++ Le chef d'établissement, même s'il en confie la tenue à l'adjoint gestionnaire
+- L'adjoint gestionnaire seul, au titre de ses fonctions matérielles
+- Le service départemental d'incendie et de secours, qui le remplit après chaque visite
+- Le maire, au titre de ses pouvoirs de police
+> Déléguer la tenue ne transfère pas la responsabilité. Le registre doit pouvoir être présenté à tout moment à la commission de sécurité, qui l'examine lors de ses visites.
+
+@registres 3 | Mise en situation, prise de poste
+? Tu prends la direction d'un collège. Le registre de sécurité s'arrête à l'an dernier et personne ne sait où est le RSST. Quelles sont tes priorités ?
++ Faire le point avec l'adjoint gestionnaire et l'assistant de prévention
++ Reprendre les vérifications et réserves en suspens, avec la collectivité
++ Rendre le RSST accessible et informer les personnels de son emplacement
+- Reconstituer après coup les exercices d'évacuation manquants
+- Attendre le passage de la commission de sécurité pour agir
+> Inscrire après coup des exercices qui n'ont pas eu lieu serait un faux. On constate le manque, on date la reprise et on organise l'exercice. C'est une bonne piste d'action concrète pour un sujet sur la sécurité ou la prise de fonction.

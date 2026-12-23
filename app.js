@@ -576,7 +576,7 @@ async function importer(e) {
 (async () => {
   const lire = async n => { const r = await fetch('data/' + n + '.txt'); if (!r.ok) throw new Error(n); return insecables(await r.text()); };
   try {
-    const noms = ['q1-discipline-lois', 'q2-budget-pro-ep', 'q3-eleves', 'q4-pilotage', 'q5-contexte', 'q6-strasbourg-actu', 'q7-internat-progres'];
+    const noms = ['q1-discipline-lois', 'q2-budget-pro-ep', 'q3-eleves', 'q4-pilotage', 'q5-contexte', 'q6-strasbourg-actu', 'q7-internat-progres', 'q8-registres'];
     const [s, plus, l, f, ...qs] = await Promise.all(['sigles', 'sigles-plus', 'lois', 'fiches', ...noms].map(lire));
     sigles = lireSigles(s); const extra = lireSigles(plus);
     parSigle = Object.fromEntries(sigles.concat(extra).map(x => [x.s, x])); motif = motifSigles(Object.values(parSigle)); fiches = lireFiches(f); lois = lireLois(l); base = qs.flatMap(lireQuestions).concat(questionsLois(lois), questionsSigles(sigles));

@@ -265,3 +265,22 @@
 - Ne pas confondre avec les dispositifs pour élèves en rupture, comme les internats tremplins.
 ## Dans la copie
 - L'internat est un levier de mobilité, de carte des formations et de réussite, surtout en zone rurale. Donne-lui un projet, un pilote, des partenaires et des indicateurs : occupation, assiduité, résultats, bien-être.
+
+# registres | Les registres de l'EPLE
+## Sécurité et santé
+- **Registre de sécurité incendie** (R143-44 du code de la construction) : vérifications, exercices, travaux, visites de la commission de sécurité.
+- **Registre santé et sécurité au travail**, ou RSST (décret 82-453, article 3-2) : remarques des personnels et des usagers. Chaque remarque reçoit une réponse.
+- **Registre spécial de danger grave et imminent**, ou RSDGI (CGFP, R253-58) : avis d'un représentant du personnel, enquête immédiate, réunion sous 24 heures en cas de désaccord.
+- **Registre de contrôle des équipements sportifs** : dates et résultats des vérifications.
+## Accueil du public
+- **Registre public d'accessibilité** (arrêté du 19 avril 2017) : à l'accueil, consultable par tous.
+## Élèves
+- **Registre d'appel** (R131-5) : toutes les absences, à chaque cours. Le dossier d'absentéisme, lui, suit un élève.
+- **Registre des sanctions** (circulaire du 27 mai 2014) : faits et mesures, sans nom d'élève. Il aide à la cohérence.
+- **Registre des soins** (protocole du 6 janvier 2000) : nom, date et heure, soins, suite donnée.
+## Données personnelles
+- **Registre des traitements** (RGPD, article 30) : finalité, données, destinataires, durée, sécurité. Responsable : le chef d'établissement.
+## À ne pas confondre avec un registre
+- **DUERP** : évaluation des risques professionnels, mise à jour chaque année. **DTA** : dossier amiante, établi par le propriétaire. **PPMS** : plan de mise en sûreté.
+## Dans la copie
+- Un registre est un outil de pilotage : il garde la trace, prouve la diligence du chef d'établissement et nourrit le diagnostic.

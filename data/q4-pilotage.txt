@@ -181,7 +181,7 @@ F
 ? Associe chaque document à son objet.
 ~ DUERP => Évaluation des risques professionnels
 ~ RSST => Observations des agents sur la sécurité
-~ Registre de danger grave et imminent => Exercice du droit de retrait
+~ Registre de danger grave et imminent => Alerte sur un danger immédiat
 > Le DUERP est mis à jour régulièrement et sert à bâtir le programme de prévention. Appui : l'assistant de prévention.
 
 @rh 2 | Corps d'inspection

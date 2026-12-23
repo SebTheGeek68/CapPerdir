@@ -23,6 +23,7 @@ const CATS = {
   referents: ['Référents et dispositifs', 1.5],
   actu: ['Actualité', 2],
   strasbourg: ['Académie de Strasbourg', 1.5],
+  registres: ['Registres de l’EPLE', 1.5],
   sigles: ['Sigles et acronymes', 1.5]
 };
 const FRAGILES = ['discipline', 'lois', 'budget', 'lpro', 'ep', 'internat'];
@@ -346,7 +347,7 @@ const PROGRAMME = {
   '2026-12-28': ['REP+ et académie de Strasbourg', [REV(50), F('ep'), T('ep', 30), F('strasbourg'), T('strasbourg', 14), MIX(40)]],
   '2026-12-29': ['Inclusion et orientation', [REV(55), F('inclusion'), T('inclusion', 18), F('orientation'), T('orientation', 16), SIG(35), MIX(25)]],
   '2026-12-30': ['Internats, instances et retour sur le budget', [REV(55), F('internat'), T('internat', 21), F('instances'), T('instances', 16), T('budget', 15), SIG(25), MIX(10)]],
-  '2026-12-31': ['Climat scolaire et déontologie', [REV(55), F('climat'), T('climat', 18), F('deonto'), T('deonto', 12), SIG(30), MIX(30)]],
+  '2026-12-31': ['Climat scolaire, déontologie et registres', [REV(55), F('climat'), T('climat', 18), F('deonto'), T('deonto', 12), F('registres'), T('registres', 20), SIG(25), MIX(10)]],
   '2027-01-01': null,
   '2027-01-02': ['Pilotage et ressources humaines', [REV(60), F('peda'), T('peda', 12), F('rh'), T('rh', 14), F('gouv'), T('gouv', 14), SIG(25), MIX(10)]],
   '2027-01-03': ['Actualité, lycée, outils', [REV(60), F('actu'), T('actu', 26), T('lgt', 12), T('num', 8), T('referents', 8), T('internat', 6), ERR(15)]]
