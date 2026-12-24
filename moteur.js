@@ -145,6 +145,17 @@ function lireFiches(texte) {
   return fiches;
 }
 
+/* Organigramme des structures : les échelons, puis le relais de chaque domaine à chaque échelon. */
+function lireStructures(texte) {
+  const niveaux = [], domaines = [];
+  for (const l of texte.split('\n')) {
+    const [genre, nom, ...c] = l.split(' | ').map(x => x === '-' ? '' : x);
+    if (genre === 'niveau') niveaux.push({ nom, qui: c[0], services: c[1], exemple: c[2], lien: c[3] });
+    else if (genre === 'domaine') domaines.push({ nom, relais: c });
+  }
+  return { niveaux, domaines };
+}
+
 /* Le passage de la fiche le plus proche d'une question : sert de contexte dans la correction. */
 const VIDES = new Set('quel quelle quels quelles dans pour avec une des les est son ses sur par que qui aux ton tes leur leurs plus entre comment associe chaque remets ordre suivant cette sont'.split(' '));
 const mots = t => new Set((t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]{3,}/g) || []).filter(m => !VIDES.has(m)));
@@ -154,6 +165,7 @@ function contexte(q, fiches) {
   const cible = mots([q.q, q.exp, ...(q.bonnes || []), ...(q.ordre || []), ...(q.paires || []).flat()].join(' '));
   let mieux = null, max = 1;
   for (const s of f.sections) {
+    if (s.titre.startsWith('Sources')) continue;
     let n = 0; const m = mots(s.titre + ' ' + s.points.join(' '));
     for (const x of m) if (cible.has(x)) n++;
     n = n / Math.sqrt(m.size || 1);
@@ -166,7 +178,7 @@ function contexte(q, fiches) {
 const CLE_ETAT = 'capperdir.v1';
 let appareil;
 try { appareil = localStorage.getItem('capperdir.appareil') || Math.random().toString(36).slice(2, 8); localStorage.setItem('capperdir.appareil', appareil); } catch { appareil = 'local'; }
-const etatVide = () => ({ v: 1, q: {}, jours: {}, prog: {}, ia: [], conf: {}, corr: {}, sit: [] });
+const etatVide = () => ({ v: 1, q: {}, jours: {}, prog: {}, ia: [], conf: {}, corr: {}, ecart: {}, sit: [] });
 function charger() { try { return Object.assign(etatVide(), JSON.parse(localStorage.getItem(CLE_ETAT) || '{}')); } catch { return etatVide(); } }
 function sauver(e) { try { localStorage.setItem(CLE_ETAT, JSON.stringify(e)); return true; } catch { return false; } }
 
@@ -181,6 +193,8 @@ function fusionner(a, b) {
   for (const [k, n] of Object.entries(b.prog || {})) r.prog[k] = Math.max(r.prog[k] || 0, n);
   r.corr = Object.assign({}, r.corr);
   for (const [id, c] of Object.entries(b.corr || {})) if (!r.corr[id] || c.t > r.corr[id].t) r.corr[id] = c;
+  r.ecart = Object.assign({}, r.ecart);
+  for (const [id, c] of Object.entries(b.ecart || {})) if (c && (!r.ecart[id] || c.t > r.ecart[id].t)) r.ecart[id] = c;
   const sit = new Map((r.sit || []).map(s => [s.id, s]));
   for (const s of b.sit || []) if (s && s.id && (!sit.has(s.id) || s.t > sit.get(s.id).t)) sit.set(s.id, s);
   r.sit = [...sit.values()].sort((x, y) => y.cree - x.cree);
@@ -219,6 +233,11 @@ function verifierCorrection(n, q) {
   }
   return r;
 }
+
+/* ---------- Questions retirées par le candidat ----------
+   etat.ecart[id] = { t, motif }. Sans motif : question remise. La trace datée permet à la fusion entre appareils de garder le dernier choix. */
+const MOTIFS = { dur: 'Trop difficile', hors: 'Non pertinente' };
+const ecartee = (etat, id) => !!(etat.ecart[id] && etat.ecart[id].motif);
 
 /* ---------- Situations d'analyse ---------- */
 const PHASES = {

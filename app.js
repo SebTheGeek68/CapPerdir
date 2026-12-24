@@ -4,15 +4,18 @@
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const gras = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+/* Fiches seulement : [texte](adresse). Le texte du lien ne doit pas contenir de sigle. */
+const liens = t => t.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 /* Rend les sigles interrogeables. t est déjà échappé ; en option, une balise neutre car un bouton n'en contient pas un autre. */
 let parSigle = {}, motif = null;
 const sigler = (t, q, enOption) => !motif ? t : t.replace(motif, s => q && sigleMuet(q, parSigle[s]) ? s
   : enOption ? `<span class="sigle" data-s="${s}">${s}</span>` : `<button type="button" class="sigle" data-s="${s}">${s}</button>`);
 const app = $('#app');
-let etat = charger(), base = [], sigles = [], lois = [], fiches = {}, banque = [], seance = null, controle = null;
+let etat = charger(), base = [], sigles = [], lois = [], structures = { niveaux: [], domaines: [] }, fiches = {}, toutes = [], banque = [], seance = null, controle = null;
 const conf = () => Object.assign({ modele: 'claude-opus-5-6', web: true, suite: true }, etat.conf);
 const enregistrer = () => { if (!sauver(etat)) dire('Mémoire de l’appareil pleine ou bloquée : tes résultats ne sont plus enregistrés.'); };
-const reunir = () => { banque = base.concat(etat.ia.filter(q => q && CATS[q.cat] && Array.isArray(q.options))).map(q => corriger(q, etat.corr)); };
+/* toutes : la banque entière. banque : ce qui peut être posé, sans les questions retirées. */
+const reunir = () => { toutes = base.concat(etat.ia.filter(q => q && CATS[q.cat] && Array.isArray(q.options))).map(q => corriger(q, etat.corr)); banque = toutes.filter(q => !ecartee(etat, q.id)); };
 const pluriel = (n, un, des) => n + ' ' + (n > 1 ? des : un);
 const euros = c => c < .01 ? 'moins de 1 centime' : (c * 100).toFixed(0) + (c >= .02 ? ' centimes' : ' centime');
 
@@ -108,13 +111,13 @@ function lancerBloc(j, b) {
 /* ---------- Séance ---------- */
 function demarrer({ titre, liste, cle, plein }) {
   if (!liste.length) return dire('Aucune question ne correspond. Élargis la sélection.');
-  seance = { titre, file: liste.slice(), total: liste.length, faites: 0, justes: 0, rates: [], repris: new Set(), cle, plein, debut: Date.now() };
+  seance = { titre, file: liste.slice(), total: liste.length, faites: 0, justes: 0, rates: [], repris: new Set(), deja: new Set(), cle, plein, debut: Date.now() };
   prochaine();
 }
 function prochaine() {
   const s = seance;
   if (!s.file.length) return finSeance();
-  s.q = s.file.shift(); s.rendu = null; s.complement = ''; s.choix = []; s.t0 = Date.now(); s.hesite = false;
+  s.q = s.file.shift(); s.deja.add(s.q.id); s.rendu = null; s.complement = ''; s.choix = []; s.t0 = Date.now(); s.hesite = false;
   const q = s.q;
   s.options = q.type === 'vf' ? ['Vrai', 'Faux'] : q.type === 'ordre' ? melange(q.ordre) : q.type === 'assoc' ? melange(q.paires.map(p => p[1])) : melange(q.options);
   if (q.type === 'ordre' && s.options.join() === q.ordre.join()) s.options.push(s.options.shift());
@@ -153,7 +156,7 @@ function vueQuestion() {
   <div class="barre"><button class="lien" id="quitter">Terminer</button><span>${esc(s.titre)}</span><span>${Math.min(s.faites + (r ? 0 : 1), s.total)} / ${s.total}</span></div>
   <div class="avance"><i style="width:${s.faites / s.total * 100}%"></i></div>
   <article class="question">
-    <p class="repere"><span>${esc(CATS[q.cat][0])} · ${NIVEAUX[q.niv]}${(r ? r.reprise : s.repris.has(q.id)) ? ' · deuxième passage' : ''}</span><button type="button" class="lien" id="doute">Doute ?</button></p>
+    <p class="repere"><span>${esc(CATS[q.cat][0])} · ${NIVEAUX[q.niv]}${(r ? r.reprise : s.repris.has(q.id)) ? ' · deuxième passage' : ''}</span><span class="outils"><button type="button" class="lien" id="retirer">Retirer</button><button type="button" class="lien" id="doute">Doute ?</button></span></p>
     <h1>${sigler(esc(q.q), r ? null : q)}</h1>
     <p class="consigne ${q.type}">${s.groupes ? '<b>Deux réponses : une par rubrique</b>' : CONSIGNE[q.type]}</p>
     ${corps}
@@ -162,6 +165,9 @@ function vueQuestion() {
   </article>`;
   $('#quitter').onclick = () => finSeance(true);
   $('#doute').onclick = () => ouvrirDoute(s, q);
+  const retirer = () => ouvrirRetrait(q, () => { retirerReponse(s, q); remplacer(s, q); prochaine(); });
+  $('#retirer').onclick = retirer;
+  const rr = $('#retirer2'); if (rr) rr.onclick = retirer;
   if (r) {
     $('#suite').onclick = prochaine; $('#suite').focus({ preventScroll: true });
     const h = $('#hesite'); if (h) h.onclick = hesiter;
@@ -259,6 +265,7 @@ function correction(s, q, r) {
     <button class="secondaire" id="plus">Approfondir avec Claude</button>
     <button class="secondaire" id="demande">Poser une question à Claude</button></div>
     <div id="dialogue"></div>
+    ${proposerRetrait(q, r)}
     ${r.juste || r.reprise ? '' : '<p class="aide">Cette question reviendra dans la séance, puis demain.</p>'}
   </section>`;
 }
@@ -276,7 +283,8 @@ Bonne réponse : ${bonneReponse(q)}
 Sa réponse : ${reponseDonnee(s, q) || 'aucune'} (${s.rendu.juste ? 'juste' : 'fausse'})
 Explication affichée : ${q.exp}
 Source : ${q.src}${s.complement ? '\nComplément déjà rédigé par Claude : ' + s.complement : ''}`;
-const contexteFiche = f => `Le candidat lit sa fiche « ${f.titre} ».\n` + f.sections.map(x => '## ' + x.titre + '\n' + x.points.map(p => '- ' + p).join('\n')).join('\n');
+const contexteFiche = f => `Le candidat lit sa fiche « ${f.titre} ».\n` + f.sections.map(x => '## ' + x.titre + '\n' + x.points.map(p => '- ' + p).join('\n')).join('\n')
+  + (f.cat === 'structures' ? '\n## Organigramme\n' + structures.niveaux.map(n => `- ${n.nom} : ${n.qui}. ${n.services} ${n.exemple}`).join('\n') + '\n## Relais par domaine\n' + structures.domaines.map(d => `- ${d.nom} : ` + d.relais.map((r, i) => r && structures.niveaux[i].nom + ' = ' + r).filter(Boolean).join(' ; ')).join('\n') : '');
 
 function enHtml(t) { // paragraphes, listes à tirets et gras : rien d'autre n'est interprété
   let h = '', liste = false;
@@ -293,10 +301,10 @@ async function creerSuite(s, q, tour, question, rep) {
   if (!conf().suite) return;
   const z = document.createElement('div'); z.className = 'suite'; z.setAttribute('role', 'status');
   z.innerHTML = '<p class="charge">Claude prépare des questions sur ce point…</p>'; tour.append(z);
-  const cat = q.cat === 'sigles' && CATS[q.theme] ? q.theme : q.cat;
+  const cat = q.theme === 'structures' ? 'gouv' : q.cat === 'sigles' && CATS[q.theme] ? q.theme : q.cat;
   try {
-    const r = await questionsAssociees({ q, cat, question, reponse: rep.texte, sources: rep.sources, modele: conf().modele, connues: banque.filter(x => x.cat === cat && !x.serie).map(x => x.q).slice(-120) });
-    const vus = new Set(banque.map(x => x.id)), neuves = r.questions.filter(x => !vus.has(x.id) && vus.add(x.id)), n = neuves.length;
+    const r = await questionsAssociees({ q, cat, question, reponse: rep.texte, sources: rep.sources, modele: conf().modele, connues: toutes.filter(x => x.cat === cat && !x.serie).map(x => x.q).slice(-120) });
+    const vus = new Set(toutes.map(x => x.id)), neuves = r.questions.filter(x => !vus.has(x.id) && vus.add(x.id)), n = neuves.length;
     if (!n) { z.innerHTML = `<p class="aide">Rien de nouveau à transformer en question. Coût : ${euros(r.cout)}</p>`; return; }
     etat.ia.push(...neuves); reunir(); enregistrer();
     if (!z.isConnected) return dire(pluriel(n, 'question ajoutée', 'questions ajoutées') + ' à ta banque, à partir de ton échange avec Claude.');
@@ -376,6 +384,34 @@ function retirerReponse(s, q) {
   s.file = s.file.filter(x => x.id !== q.id);
   enregistrer();
 }
+
+/* ---------- Retirer une question ---------- */
+function proposerRetrait(q, r) {
+  const x = etat.q[q.id], manques = x ? x.n - x.ok : 0;
+  return r.juste || manques < 3 ? '' : `<p class="note">Tu as manqué cette question ${manques} fois. Si elle te semble trop difficile ou non pertinente, tu peux <button type="button" class="lien" id="retirer2">la retirer</button>.</p>`;
+}
+function ouvrirRetrait(q, ensuite) {
+  const d = $('#fdoute');
+  d.innerHTML = `<h2>Retirer cette question ?</h2><p>${esc(q.q)}</p><p class="aide">Elle ne te sera plus posée. Tu pourras la remettre depuis les Réglages.</p>
+    <div class="actions">${Object.entries(MOTIFS).map(([m, t]) => `<button type="button" class="principal" data-motif="${m}">${t}</button>`).join('')}<button type="button" class="secondaire" data-fermer>Annuler</button></div>`;
+  d.onclose = null;
+  $('[data-fermer]', d).onclick = () => d.close();
+  d.querySelectorAll('[data-motif]').forEach(b => b.onclick = () => {
+    etat.ecart[q.id] = { t: Date.now(), motif: b.dataset.motif };
+    reunir(); d.close(); ensuite(); enregistrer();
+    dire('Question retirée. Tu peux la remettre depuis les Réglages.');
+  });
+  d.showModal();
+}
+/* Dans un bloc du programme, une autre question du même domaine prend la place, pour que le bloc puisse être terminé. */
+function remplacer(s, q) {
+  s.rates = s.rates.filter(x => x.id !== q.id);
+  if (!s.cle) return;
+  const pris = new Set([...s.deja, ...s.file.map(x => x.id)]), [autre] = choisir(etat, banque.filter(x => !pris.has(x.id)), { cats: [q.cat], n: 1 });
+  if (autre) { s.file.push(autre); s.total++; }
+  else etat.prog[s.cle] = Math.min(s.plein, (etat.prog[s.cle] || 0) + 1);
+}
+function remettre(ids) { for (const id of ids) etat.ecart[id] = { t: Date.now() }; reunir(); enregistrer(); }
 
 function ouvrirDoute(s, q) {
   const d = $('#fdoute'), avant = !s.rendu, arret = new AbortController(); let passer = false;
@@ -495,8 +531,8 @@ async function generer(cat, n, precision, web) {
   const liste = banque.filter(q => q.cat === cat), f = fiches[cat];
   const erreurs = liste.filter(q => etat.q[q.id] && etat.q[q.id].p < 2 && etat.q[q.id].ok < etat.q[q.id].n).slice(0, 12).map(q => q.q);
   try {
-    const r = await genererQuestions({ cat, n, web, precision, modele: conf().modele, niveau: niveauOuvert(etat, liste), erreurs, connues: liste.filter(q => !q.serie).map(q => q.q).slice(-120), fiche: f ? f.sections.map(s => s.titre + '\n' + s.points.join('\n')).join('\n\n') : '' });
-    const vus = new Set(banque.map(q => q.id)), neuves = r.questions.filter(q => !vus.has(q.id));
+    const r = await genererQuestions({ cat, n, web, precision, modele: conf().modele, niveau: niveauOuvert(etat, liste), erreurs, connues: toutes.filter(q => q.cat === cat && !q.serie).map(q => q.q).slice(-120), fiche: f ? f.sections.map(s => s.titre + '\n' + s.points.join('\n')).join('\n\n') : '' });
+    const vus = new Set(toutes.map(q => q.id)), neuves = r.questions.filter(q => !vus.has(q.id));
     if (!neuves.length) throw new Error('Aucune question exploitable reçue. Relance la génération.');
     etat.ia.push(...neuves); reunir(); enregistrer();
     if ($('#getat')) { $('#getat').innerHTML = `<p class="note">${pluriel(neuves.length, 'nouvelle question', 'nouvelles questions')}, coût ${euros(r.cout)}. <button class="lien" id="gjouer">Y répondre maintenant</button></p>`; $('#gjouer').onclick = () => demarrer({ titre: 'Questions de Claude', liste: melange(neuves) }); }
@@ -506,16 +542,20 @@ async function generer(cat, n, precision, web) {
 }
 
 /* ---------- Fiches ---------- */
+const organigramme = () => `<section><h2>L’organigramme, du ministre à ton collège</h2><ol class="organi">${structures.niveaux.map(n => `<li><div class="echelon"><h3>${esc(n.nom)}</h3><p class="qui">${sigler(esc(n.qui))}</p><p>${sigler(esc(n.services))}</p>${n.exemple ? `<p class="exemple"><b>Chez toi :</b> ${sigler(esc(n.exemple))}</p>` : ''}</div>${n.lien ? `<p class="lien-bas">${sigler(esc(n.lien))}</p>` : ''}</li>`).join('')}</ol></section>
+  <section><h2>Qui relaie quoi, domaine par domaine</h2><p>Chaque politique part d’une direction du ministère et descend jusqu’à l’établissement. Un tiret, ou un échelon absent sur iPhone, veut dire que je n’ai pas trouvé de relais propre dans les sources officielles.</p>
+  <table class="relais"><thead><tr>${structures.niveaux.map(n => `<th scope="col">${esc(n.nom)}</th>`).join('')}</tr></thead>${structures.domaines.map(d => `<tbody><tr><th colspan="5" scope="rowgroup">${esc(d.nom)}</th></tr><tr>${d.relais.map((r, i) => `<td class="${r ? '' : 'vide'}" data-n="${esc(structures.niveaux[i].nom)}"><span>${r ? sigler(esc(r)) : '–'}</span></td>`).join('')}</tr></tbody>`).join('')}</table></section>`;
+const duDomaine = c => c === 'structures' ? banque.filter(q => q.theme === c) : banque.filter(q => q.cat === c);
 function vueFiches(cat) {
   const f = fiches[cat];
   if (f) {
-    app.innerHTML = `<p class="retour"><a href="#fiches">Toutes les fiches</a></p><article class="fiche"><h1 class="titre-page">${esc(f.titre)}</h1>
-    ${f.sections.map(s => `<section><h2>${esc(s.titre)}</h2><ul>${s.points.map(p => `<li>${sigler(gras(p))}</li>`).join('')}</ul></section>`).join('')}
+    app.innerHTML = `<p class="retour"><a href="#fiches">Toutes les fiches</a></p><article class="fiche"><h1 class="titre-page">${esc(f.titre)}</h1>${cat === 'structures' ? organigramme() : ''}
+    ${f.sections.map(s => `<section><h2>${esc(s.titre)}</h2><ul>${s.points.map(p => `<li>${sigler(liens(gras(p)))}</li>`).join('')}</ul></section>`).join('')}
     ${cat === 'lois' ? `<section><h2>Toutes les lois à situer</h2><dl class="frise">${lois.map(x => `<div><dt>${esc(x.annee)}</dt><dd><b>${esc(x.nom)}</b> ${sigler(esc(x.contenu))}</dd></div>`).join('')}</dl></section>` : ''}</article>
     <div class="actions"><button class="principal" id="q">M’interroger sur cette fiche</button>${cat === 'lois' ? '<button class="secondaire" id="reperes">Année, nom, contenu : 15 repères</button>' : ''}<button class="secondaire" id="demande">Poser une question à Claude</button><a class="secondaire" href="#jour">Revenir au programme</a></div><div id="dialogue"></div>`;
     brancherDialogue($('#demande'), $('#dialogue'), () => contexteFiche(f));
     if (cat === 'lois') $('#reperes').onclick = lancerReperes;
-    $('#q').onclick = () => demarrer({ titre: f.titre, liste: choisir(etat, banque, { cats: [cat], n: 15 }) });
+    $('#q').onclick = () => demarrer({ titre: f.titre, liste: choisir(etat, duDomaine(cat), { n: 15 }) });
     return;
   }
   if (cat === 'sigles') {
@@ -523,10 +563,10 @@ function vueFiches(cat) {
     const rendre = () => { const m = $('#rs').value.toLowerCase().trim(); $('#ls').innerHTML = sigles.filter(x => !m || (x.s + ' ' + x.d + ' ' + x.note).toLowerCase().includes(m)).map(x => `<div><dt>${esc(x.s)}</dt><dd>${esc(x.d)}${x.note ? `<span>${esc(x.note)}</span>` : ''}</dd></div>`).join('') || '<p>Aucun sigle trouvé.</p>'; };
     $('#rs').oninput = rendre; rendre(); return;
   }
-  const ordre = [...FRAGILES, ...Object.keys(CATS).filter(c => !FRAGILES.includes(c))];
+  const ordre = [...FRAGILES, ...Object.keys(CATS).filter(c => !FRAGILES.includes(c)).flatMap(c => c === 'gouv' ? [c, 'structures'] : c)];
   app.innerHTML = `<h1 class="titre-page">Fiches</h1><p>Une page par domaine. Lis-la avant la série de questions, puis reviens-y après tes erreurs.</p>
   <p><button class="secondaire" id="demande">Poser une question à Claude</button></p><div id="dialogue"></div>
-  <ul class="liste-fiches">${ordre.filter(c => fiches[c] || c === 'sigles').map(c => { const b = bilan(etat, banque.filter(q => q.cat === c)); return `<li><a href="#fiches.${c}"><b>${esc(c === 'sigles' ? 'Glossaire des sigles' : fiches[c].titre)}</b><span>${b.vues ? Math.round(b.part * 100) + ' % acquis' : 'à découvrir'}</span></a></li>`; }).join('')}</ul>`;
+  <ul class="liste-fiches">${ordre.filter(c => fiches[c] || c === 'sigles').map(c => { const b = bilan(etat, duDomaine(c)); return `<li><a href="#fiches.${c}"><b>${esc(c === 'sigles' ? 'Glossaire des sigles' : fiches[c].titre)}</b><span>${b.vues ? Math.round(b.part * 100) + ' % acquis' : 'à découvrir'}</span></a></li>`; }).join('')}</ul>`;
   brancherDialogue($('#demande'), $('#dialogue'), () => '');
 }
 
@@ -539,7 +579,7 @@ function vueProgres() {
   const debut = actifs[0] < plusJours(auj, -13) ? plusJours(auj, -13) : actifs[0];
   const jours = []; for (let d = debut; d <= auj; d = plusJours(d, 1)) jours.push([d, jour(d)]);
   const max = Math.max(...jours.map(x => x[1].n), 1), ms = Object.keys(etat.jours).reduce((s, d) => s + jour(d).ms, 0);
-  const cats = Object.keys(CATS).map(c => [c, bilan(etat, banque.filter(q => q.cat === c))]).sort((a, b) => a[1].part - b[1].part || b[1].total - a[1].total);
+  const cats = Object.keys(CATS).map(c => [c, bilan(etat, banque.filter(q => q.cat === c))]).filter(([, b]) => b.total).sort((a, b) => a[1].part - b[1].part || b[1].total - a[1].total);
   const faibles = cats.filter(([, b]) => b.n >= 5 && b.taux < .7).sort((a, b) => a[1].taux - b[1].taux).slice(0, 3);
   const dures = banque.filter(q => etat.q[q.id] && etat.q[q.id].n - etat.q[q.id].ok >= 2).sort((a, b) => (etat.q[b.id].n - etat.q[b.id].ok) - (etat.q[a.id].n - etat.q[a.id].ok)).slice(0, 8);
   app.innerHTML = `<h1 class="titre-page">${Math.round(tout.part * 100)} % de la banque acquis</h1>
@@ -551,14 +591,16 @@ function vueProgres() {
   <h2>Jour par jour</h2>
   <div class="jours">${jours.map(([d, x]) => `<div title="${esc(NOMJOUR(d))} : ${x.n} réponses, ${x.ok} justes"><b>${x.n || ''}</b><span style="height:${x.n / max * 100}%"><i style="height:${x.n ? x.ok / x.n * 100 : 0}%"></i></span><em>${enDate(d).getDate()}/${enDate(d).getMonth() + 1}</em></div>`).join('')}</div>
   <p class="aide">Nombre de réponses par jour. La partie pleine correspond aux réponses justes.</p>
-  ${dures.length ? `<h2>Questions qui résistent</h2><ul class="rates">${dures.map(q => `<li><b>${esc(q.q)}</b><span>${esc(q.exp)}</span></li>`).join('')}</ul>` : ''}`;
+  ${dures.length ? `<h2>Questions qui résistent</h2><ul class="rates">${dures.map((q, i) => `<li><b>${esc(q.q)}</b><span>${esc(q.exp)}</span><button class="lien" data-retirer="${i}">Retirer cette question</button></li>`).join('')}</ul>` : ''}`;
+  app.querySelectorAll('[data-retirer]').forEach(b => b.onclick = () => ouvrirRetrait(dures[+b.dataset.retirer], () => { const y = scrollY; vueProgres(); scrollTo(0, y); }));
   const f = $('#faible'); if (f) f.onclick = () => demarrer({ titre: 'Points faibles', liste: choisir(etat, banque, { cats: faibles.map(x => x[0]), n: 20 }) });
   app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => demarrer({ titre: CATS[b.dataset.c][0], liste: choisir(etat, banque, { cats: [b.dataset.c], n: 15 }) }));
 }
 
 /* ---------- Réglages ---------- */
 function vueReglages() {
-  const corrigees = Object.entries(etat.corr).filter(([id, c]) => c.nouveau && banque.some(q => q.id === id && q.corrigee));
+  const corrigees = Object.entries(etat.corr).filter(([id, c]) => c.nouveau && toutes.some(q => q.id === id && q.corrigee));
+  const retirees = toutes.filter(q => ecartee(etat, q.id)).sort((a, b) => etat.ecart[b.id].t - etat.ecart[a.id].t);
   const cle = lireCle(), c = conf(); let durable = true; try { durable = !cle || !!localStorage.getItem('capperdir.cle'); } catch { }
   app.innerHTML = `<h1 class="titre-page">Réglages</h1>
   <section><h2>Clé API Claude</h2><p>Facultative. Elle sert à écrire de nouvelles questions, à approfondir une correction, à préparer des situations, à vérifier un doute et à répondre à tes propres questions. Elle reste sur cet appareil et part uniquement vers l’API d’Anthropic. Elle ne figure pas dans les sauvegardes.</p>
@@ -572,14 +614,18 @@ function vueReglages() {
   <div class="actions"><button class="principal" id="exp">Envoyer ma sauvegarde</button><label class="secondaire fichier">Importer une sauvegarde<input type="file" id="imp" accept=".json,application/json"></label></div></section>
   <section><h2>Installer l’app</h2><p>Sur iPhone : ouvre le site dans Safari, bouton Partager, puis « Sur l’écran d’accueil ». Sur Mac : Safari, menu Fichier, puis « Ajouter au Dock ». Après une première ouverture, les questions fonctionnent sans connexion.</p></section>
   ${corrigees.length ? `<section><h2>Questions corrigées</h2><p>Corrections faites par Claude après un doute. Elles passent d’un appareil à l’autre avec la sauvegarde.</p>${corrigees.map(([id, c]) => `<details><summary>${esc(c.nouveau.q)}</summary><p>Ton doute : ${esc(c.doute)}</p>${enHtml(c.analyse)}<div class="contexte">${enTexte(c.nouveau)}</div><button class="secondaire" data-retablir="${esc(id)}">Rétablir l’ancienne version</button></details>`).join('')}</section>` : ''}
-  <section><h2>Repartir de zéro</h2><p>Efface les résultats, les situations et les questions de Claude sur cet appareil. La clé et les corrections sont conservées.</p><button class="secondaire" id="zero">Effacer mes résultats</button></section>`;
+  <section><h2>Questions retirées</h2>${retirees.length ? `<p>${pluriel(retirees.length, 'question ne t’est plus posée', 'questions ne te sont plus posées')}.${retirees.length > 1 ? ' <button class="lien" id="remettre-tout">Toutes les remettre</button>' : ''}</p>
+  <ul class="rates">${retirees.map(q => `<li><b>${esc(q.q)}</b><span>${esc(CATS[q.cat][0])}. ${MOTIFS[etat.ecart[q.id].motif] || 'Retirée'}.</span><button class="lien" data-remettre="${esc(q.id)}">Remettre</button></li>`).join('')}</ul>` : '<p>Aucune pour l’instant. Pendant une séance, touche « Retirer » au-dessus d’une question trop difficile ou non pertinente.</p>'}</section>
+  <section><h2>Repartir de zéro</h2><p>Efface les résultats, les situations et les questions de Claude sur cet appareil. La clé, les corrections et la liste des questions retirées sont conservées.</p><button class="secondaire" id="zero">Effacer mes résultats</button></section>`;
   $('#fcle').onsubmit = e => { e.preventDefault(); const v = $('#cle').value.trim() || cle; if (!v) return dire('Colle d’abord ta clé.'); if (!/^sk-ant-/.test(v)) return dire('Une clé Claude commence par sk-ant-.'); garderCle(v, $('#dur').checked); dire('Clé enregistrée sur cet appareil.'); vueReglages(); };
   const o = $('#oubli'); if (o) o.onclick = () => { garderCle(''); dire('Clé oubliée.'); vueReglages(); };
   $('#mod').onchange = e => { etat.conf.modele = e.target.value; enregistrer(); }; $('#web').onchange = e => { etat.conf.web = e.target.checked; enregistrer(); };
   $('#csuite').onchange = e => { etat.conf.suite = e.target.checked; enregistrer(); };
   app.querySelectorAll('[data-retablir]').forEach(b => b.onclick = () => { retablir(b.dataset.retablir); dire('Ancienne version rétablie.'); vueReglages(); });
+  app.querySelectorAll('[data-remettre]').forEach(b => b.onclick = () => { const y = scrollY; remettre([b.dataset.remettre]); dire('Question remise dans ta banque.'); vueReglages(); scrollTo(0, y); });
+  const rt = $('#remettre-tout'); if (rt) rt.onclick = () => { remettre(retirees.map(q => q.id)); dire('Questions remises dans ta banque.'); vueReglages(); };
   $('#exp').onclick = exporter; $('#imp').onchange = importer;
-  const z = $('#zero'); z.onclick = () => { if (!z.dataset.sur) { z.dataset.sur = 1; z.textContent = 'Confirmer : tout effacer'; return; } etat = Object.assign(etatVide(), { conf: etat.conf, corr: etat.corr }); reunir(); enregistrer(); dire('Résultats effacés.'); vueReglages(); };
+  const z = $('#zero'); z.onclick = () => { if (!z.dataset.sur) { z.dataset.sur = 1; z.textContent = 'Confirmer : tout effacer'; return; } etat = Object.assign(etatVide(), { conf: etat.conf, corr: etat.corr, ecart: etat.ecart }); reunir(); enregistrer(); dire('Résultats effacés.'); vueReglages(); };
 }
 async function exporter() {
   const nom = 'capperdir-' + jourISO() + '.json', f = new File([JSON.stringify(etat)], nom, { type: 'application/json' });
@@ -601,9 +647,9 @@ async function importer(e) {
   const lire = async n => { const r = await fetch('data/' + n + '.txt'); if (!r.ok) throw new Error(n); return insecables(await r.text()); };
   try {
     const noms = ['q1-discipline-lois', 'q2-budget-pro-ep', 'q3-eleves', 'q4-pilotage', 'q5-contexte', 'q6-strasbourg-actu', 'q7-internat-progres', 'q8-registres'];
-    const [s, plus, l, f, ...qs] = await Promise.all(['sigles', 'sigles-plus', 'lois', 'fiches', ...noms].map(lire));
+    const [s, plus, l, st, f, ...qs] = await Promise.all(['sigles', 'sigles-plus', 'lois', 'structures', 'fiches', ...noms].map(lire));
     sigles = lireSigles(s); const extra = lireSigles(plus);
-    parSigle = Object.fromEntries(sigles.concat(extra).map(x => [x.s, x])); motif = motifSigles(Object.values(parSigle)); fiches = lireFiches(f); lois = lireLois(l); base = qs.flatMap(lireQuestions).concat(questionsLois(lois), questionsSigles(sigles));
+    parSigle = Object.fromEntries(sigles.concat(extra).map(x => [x.s, x])); motif = motifSigles(Object.values(parSigle)); fiches = lireFiches(f); lois = lireLois(l); structures = lireStructures(st); base = qs.flatMap(lireQuestions).concat(questionsLois(lois), questionsSigles(sigles));
     sigles = Object.values(parSigle).sort((a, b) => a.s.localeCompare(b.s, 'fr')); reunir();
     exempleSit = await fetch('data/situation-exemple.json').then(r => r.ok ? r.text() : null).then(t => t && JSON.parse(insecables(t))).catch(() => null);
     router();

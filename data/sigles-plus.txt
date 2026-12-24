@@ -74,3 +74,11 @@ UE | Union européenne | lois | -
 ZEP | Zone d'éducation prioritaire | ep | -
 DTA | Dossier technique amiante | registres | -
 RSDGI | Registre spécial de danger grave et imminent | registres | -
+DELCOM | Délégation à la communication | structures | Au ministère
+DGESIP | Direction générale de l'enseignement supérieur et de l'insertion professionnelle | structures | Devenue DGESup fin 2026
+DRAFPICA | Délégation régionale académique à la formation professionnelle initiale et continue et à l'apprentissage | structures | Nom de la DRAFPIC dans le Grand Est
+ERAEI | Enseignant référent pour l'action européenne et internationale | structures | Dans l'établissement
+SIAAJ | Service interacadémique des affaires juridiques | structures | Grand Est, basé à Reims
+SIAC | Service interacadémique des concours | structures | Grand Est, basé à Strasbourg
+SIAS | Service interacadémique des statistiques | structures | Grand Est, basé à Reims
+RRUPN | Référent pour les ressources et usages pédagogiques numériques | num | Autre nom du RUPN

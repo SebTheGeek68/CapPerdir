@@ -13,15 +13,15 @@ BDE | Bureau des entreprises | lpro | Dans chaque lycée professionnel
 BFI | Baccalauréat français international | lgt | Remplace l'option internationale du bac
 CAEN | Conseil académique de l'Éducation nationale | gouv | Instance de concertation académique
 CAP | Commission administrative paritaire | rh | Situations individuelles des titulaires (aussi : certificat d'aptitude professionnelle)
-CARDIE | Cellule académique recherche, développement, innovation et expérimentation | peda | Accompagne les projets innovants
-CASNAV | Centre académique pour la scolarisation des élèves allophones et des enfants du voyage | inclusion | Appui aux UPE2A
+CARDIE | Cellule académique recherche, développement, innovation et expérimentation | structures | Accompagne les projets innovants
+CASNAV | Centre académique pour la scolarisation des élèves allophones et des enfants du voyage | structures | Appui aux UPE2A
 CAVL | Conseil académique de la vie lycéenne | instances | Présidé par le recteur
 CCF | Contrôle en cours de formation | lpro | Évaluation certificative pendant la formation
 CDAPH | Commission des droits et de l'autonomie des personnes handicapées | inclusion | Décide au sein de la MDPH
 CDEN | Conseil départemental de l'Éducation nationale | gouv | Consulté sur la carte scolaire
 CDOEASD | Commission départementale d'orientation vers les enseignements adaptés du second degré | inclusion | Avis d'orientation en SEGPA
 CEC | Conseil école-collège | instances | Continuité du cycle 3
-CEE | Conseil d'évaluation de l'école | peda | Cadre l'évaluation des établissements
+CEE | Conseil d'évaluation de l'école | structures | Cadre l'évaluation des établissements
 CESCE | Comité d'éducation à la santé, à la citoyenneté et à l'environnement | climat | Présidé par le chef d'établissement
 CFA | Centre de formation d'apprentis | lpro | -
 CGFP | Code général de la fonction publique | lois | En vigueur depuis mars 2022
@@ -38,31 +38,31 @@ CPS | Compétences psychosociales | climat | Cognitives, émotionnelles, sociale
 CRIP | Cellule de recueil des informations préoccupantes | climat | Au département
 CSA | Comité social d'administration | rh | Dialogue social depuis 2023
 CSE | Conseil supérieur de l'éducation | gouv | Consulté sur les textes nationaux
-CSEN | Conseil scientifique de l'éducation nationale | peda | Éclaire les pratiques par la recherche
-CSP | Conseil supérieur des programmes | gouv | Créé en 2013
+CSEN | Conseil scientifique de l'éducation nationale | structures | Éclaire les pratiques par la recherche
+CSP | Conseil supérieur des programmes | structures | Créé en 2013
 CVC | Conseil de vie collégienne | instances | Obligatoire depuis 2016
 CVL | Conseil de vie lycéenne | instances | Réuni avant chaque CA
-DAAC | Délégation académique à l'éducation artistique et culturelle | gouv | -
+DAAC | Délégation académique à l'éducation artistique et culturelle | structures | -
 DAR | Dispositif d'autorégulation | inclusion | Pour des élèves avec trouble du spectre de l'autisme
-DASEN | Directeur académique des services de l'Éducation nationale | gouv | Représente le recteur dans le département
+DASEN | Directeur académique des services de l'Éducation nationale | structures | Représente le recteur dans le département
 DBM | Décision budgétaire modificative | budget | Pour information ou pour vote
 DDFPT | Directeur délégué aux formations professionnelles et technologiques | lpro | Ancien chef de travaux
-DEPP | Direction de l'évaluation, de la prospective et de la performance | gouv | Statistiques du ministère
-DGESCO | Direction générale de l'enseignement scolaire | gouv | Politique éducative
+DEPP | Direction de l'évaluation, de la prospective et de la performance | structures | Statistiques du ministère
+DGESCO | Direction générale de l'enseignement scolaire | structures | Politique éducative
 DGF | Dotation globale de fonctionnement | budget | Versée par la collectivité
-DGRH | Direction générale des ressources humaines | gouv | -
+DGRH | Direction générale des ressources humaines | structures | -
 DHG | Dotation horaire globale | budget | Heures postes et HSA
 DNB | Diplôme national du brevet | lgt | 60 % terminal, 40 % continu
 DPD | Délégué à la protection des données | num | Au rectorat
-DRAFPIC | Délégation de région académique à la formation professionnelle initiale et continue | lpro | -
-DRAIO | Délégation de région académique à l'information et à l'orientation | orientation | Partenaire cité par le jury
-DRAJES | Délégation régionale académique à la jeunesse, à l'engagement et aux sports | gouv | -
-DRANE | Délégation de région académique au numérique éducatif | num | -
-DRAREIC | Délégation de région académique aux relations européennes, internationales et à la coopération | gouv | -
-DSDEN | Direction des services départementaux de l'Éducation nationale | gouv | -
+DRAFPIC | Délégation régionale académique à la formation professionnelle initiale et continue | structures | DRAFPICA dans le Grand Est
+DRAIO | Délégation régionale académique à l'information et à l'orientation | structures | Partenaire cité par le jury
+DRAJES | Délégation régionale académique à la jeunesse, à l'engagement et aux sports | structures | -
+DRANE | Délégation régionale académique au numérique éducatif | structures | Partenaire cité par le jury
+DRAREIC | Délégation régionale académique aux relations européennes et internationales et à la coopération | structures | Relais régional de la DREIC
+DSDEN | Direction des services départementaux de l'Éducation nationale | structures | -
 DUERP | Document unique d'évaluation des risques professionnels | rh | Mis à jour par l'employeur
 E3D | École ou établissement en démarche de développement durable | referents | Label
-EAFC | École académique de la formation continue | peda | Formation des personnels
+EAFC | École académique de la formation continue | structures | Formation des personnels
 EBEP | Élève à besoins éducatifs particuliers | inclusion | Notion plus large que le handicap
 EDT | Emploi du temps | peda | Aussi le nom d'un logiciel
 EDS | Enseignement de spécialité | lgt | 3 en première, 2 en terminale
@@ -88,8 +88,8 @@ HSE | Heure supplémentaire effective | rh | Ponctuelle
 IA-IPR | Inspecteur d'académie, inspecteur pédagogique régional | rh | Second degré
 IEN | Inspecteur de l'Éducation nationale | rh | Premier degré ou voie professionnelle
 IEN-IO | Inspecteur de l'Éducation nationale chargé de l'information et de l'orientation | orientation | Partenaire cité par le jury
-IGÉSR | Inspection générale de l'éducation, du sport et de la recherche | gouv | -
-IH2EF | Institut des hautes études de l'éducation et de la formation | gouv | Forme les cadres
+IGÉSR | Inspection générale de l'éducation, du sport et de la recherche | structures | -
+IH2EF | Institut des hautes études de l'éducation et de la formation | structures | Forme les cadres
 IME | Institut médico-éducatif | inclusion | -
 IMP | Indemnité pour mission particulière | rh | Avis du CA, décision du recteur
 INSPÉ | Institut national supérieur du professorat et de l'éducation | rh | Ex-ESPÉ
@@ -132,7 +132,7 @@ RCD | Remplacement de courte durée | rh | Absences de moins de quinze jours
 REP | Réseau d'éducation prioritaire | ep | -
 RGPD | Règlement général sur la protection des données | num | -
 RSST | Registre santé et sécurité au travail | rh | -
-RUPN | Référent aux usages pédagogiques numériques | num | -
+RUPN | Référent aux usages pédagogiques numériques | num | Le ministère écrit aussi RRUPN, avec les ressources
 SEGPA | Section d'enseignement général et professionnel adapté | inclusion | -
 SESSAD | Service d'éducation spéciale et de soins à domicile | inclusion | -
 SIECLE | Système d'information pour les élèves en collèges et lycées et pour les établissements | num | -
@@ -148,3 +148,13 @@ UNSS | Union nationale du sport scolaire | instances | -
 UPE2A | Unité pédagogique pour élèves allophones arrivants | inclusion | -
 VE | Vie de l'élève | budget | Service du budget : fonds sociaux, CESCE
 VSS | Violences sexistes et sexuelles | climat | -
+DAF | Direction des affaires financières | structures | Au secrétariat général du ministère
+DAJ | Direction des affaires juridiques | structures | Au secrétariat général du ministère
+DGESup | Direction générale de l'enseignement supérieur | structures | DGESIP jusqu'en novembre 2026
+DGRI | Direction générale de la recherche et de l'innovation | structures | Au ministère chargé de la recherche
+DJEPVA | Direction de la jeunesse, de l'éducation populaire et de la vie associative | structures | Relais régional : DRAJES
+DNE | Direction du numérique pour l'éducation | structures | Relais régional : DRANE
+DRARI | Délégation régionale académique à la recherche et à l'innovation | structures | -
+DRASI | Direction régionale académique des systèmes d'information | structures | -
+DREIC | Délégation aux relations européennes et internationales et à la coopération | structures | Relais régional : DRAREIC
+SDJES | Service départemental à la jeunesse, à l'engagement et aux sports | structures | Sous l'autorité du DASEN

@@ -1,0 +1,23 @@
+# Organigramme de la fiche « structures ». niveau | échelon | qui décide | ses services | exemple de Strasbourg | lien avec l'échelon suivant
+niveau | Ministère | Le ministre de l'Éducation nationale | DGESCO pour la pédagogie. Secrétariat général pour les moyens : DGRH, DAF, DAJ, DEPP, DREIC, et la DNE, partagée avec la DGESCO. IGÉSR pour l'inspection, placée à côté. | - | donne ses orientations aux recteurs
+niveau | Région académique | Le recteur de région académique, avec un secrétaire général | Les délégations régionales : DRAIO, DRANE, DRAFPIC, DRAREIC, DRAJES, DRARI. Les services de soutien : DRASI, achats, immobilier. | Grand Est, dirigé par le recteur de Nancy-Metz. La DRAREIC est à Strasbourg, la DRANE à Reims, les autres délégations à Nancy. | a autorité sur les recteurs d'académie de sa région
+niveau | Académie | Le recteur d'académie, avec un secrétaire général | Le rectorat : ressources humaines, moyens, examens. Les inspecteurs du second degré, les conseillers techniques, l'EAFC, la CARDIE, la DAAC, le CASNAV. | Rectorat à Strasbourg. Les adjoints académiques des délégations régionales y travaillent. | a autorité sur les DASEN
+niveau | Département | Le DASEN, adjoint du recteur | La DSDEN : IEN, IEN-IO, IEN-ASH, CIO, SDJES, pôle santé. Elle affecte les élèves. | Deux DSDEN : Bas-Rhin à Strasbourg, Haut-Rhin à Colmar. | suit les collèges au quotidien
+niveau | Établissement | Le chef d'établissement, représentant de l'État | L'équipe de direction, les référents, les professeurs principaux, la vie scolaire. | - | -
+# domaine | nom | ministère | région académique | académie | département | établissement. Un tiret : aucun relais propre trouvé dans les sources officielles.
+domaine | Orientation | DGESCO | DRAIO | Adjoint au DRAIO | IEN-IO, CIO | PsyEN, professeurs principaux
+domaine | Voie professionnelle et apprentissage | DGESCO | DRAFPIC | Adjoint au DRAFPIC, inspecteurs | - | DDFPT, bureau des entreprises
+domaine | Numérique éducatif | DNE | DRANE | Adjoint au DRANE | - | RUPN, appelé aussi RRUPN
+domaine | Europe et international | DREIC | DRAREIC | Adjoint au DRAREIC | - | ERAEI
+domaine | Jeunesse, engagement et sports | DJEPVA, direction des sports | DRAJES | - | SDJES | Volontaires en service civique
+domaine | Enseignement supérieur et recherche | DGESup, DGRI | Service de l'enseignement supérieur, DRARI | - | - | -
+domaine | Systèmes d'information | DNE | DRASI | Site de la DRASI | - | -
+domaine | Statistiques et évaluation | DEPP, CEE | SIAS dans le Grand Est | Recteur, pour l'évaluation des établissements | - | Auto-évaluation
+domaine | Affaires juridiques | DAJ | SIAAJ dans le Grand Est | - | - | Chef d'établissement, qui représente l'EPLE en justice
+domaine | Ressources humaines | DGRH, direction de l'encadrement | - | Direction des ressources humaines | Division du premier degré | Chef d'établissement
+domaine | Formation des personnels | DGESCO, IH2EF pour les cadres | - | EAFC | - | FIL, à la demande de l'établissement
+domaine | Innovation | DGESCO | - | CARDIE | - | Équipe porteuse du projet
+domaine | Arts et culture | DGESCO | - | DAAC | - | Référent culture
+domaine | Climat scolaire et sécurité | DGESCO | - | Conseiller établissements et vie scolaire, EMS | Référent harcèlement départemental | Coordonnateur harcèlement
+domaine | École inclusive et élèves allophones | DGESCO | - | Conseiller technique du recteur, CASNAV | IEN-ASH | Coordonnateur ULIS, professeur d'UPE2A
+domaine | Santé et social | DGESCO | - | Médecin et infirmier conseillers du recteur | Pôle santé, bien-être et protection de l'enfance | Infirmier, assistant de service social

@@ -97,7 +97,7 @@ textarea{font:inherit;color:inherit;width:100%;padding:10px 12px;border:1.5px so
 @media(hover:hover){.sigles-options{display:none}}
 #bulle{position:fixed;z-index:8;left:0;top:0;width:max-content;max-width:min(340px,calc(100vw - 24px));padding:10px 14px;border-radius:10px;background:var(--encre);color:var(--papier);font-size:16px;line-height:1.4;pointer-events:none;visibility:hidden;opacity:0;transition:opacity .12s}
 #bulle.vu{visibility:visible;opacity:1}#bulle b{display:block}#bulle span{display:block;margin-top:4px;font-size:15px;opacity:.85}
-.repere{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:none}.repere .lien{flex:none;margin:0;padding:8px 0;font-weight:400;font-size:15px}
+.repere{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:none}.outils{display:flex;flex:none;gap:18px}.repere .lien{flex:none;margin:0;padding:8px 0;font-weight:400;font-size:15px}
 #fdoute{width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;padding:22px;border:1px solid var(--ligne);border-radius:14px;background:var(--papier);color:var(--encre)}#fdoute::backdrop{background:#0b0a24a6}
 #fdoute h2{margin-top:0}#fdoute label{display:block;margin-bottom:6px}#fdoute textarea{margin-bottom:10px}#fdoute .actions{margin-bottom:0}#fdoute ol{padding-left:24px}
 #fdoute .moi{padding:10px 14px;border-left:3px solid var(--violet);background:var(--fond2);white-space:pre-wrap;overflow-wrap:anywhere}
@@ -140,3 +140,11 @@ summary{cursor:pointer;color:var(--violet);padding:8px 0;margin-bottom:6px}
 
 #toast{position:fixed;left:16px;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:9;max-width:520px;margin:auto;padding:13px 16px;border-radius:10px;background:var(--encre);color:var(--papier);opacity:0;visibility:hidden;transition:opacity .2s}#toast.vu{opacity:1;visibility:visible}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.organi{list-style:none;padding:0;margin:0}.organi li{margin:0}.echelon{border:1.5px solid var(--ligne);border-radius:10px;padding:12px 14px;background:var(--fond2)}
+.echelon h3{margin:0;font-size:15px;color:var(--doux);font-weight:650}.echelon p{margin:6px 0 0}.echelon .qui{margin:0;font-size:18px;font-weight:700;color:var(--violet)}.echelon .exemple{font-size:15px;border-top:1px solid var(--ligne);padding-top:6px}
+.lien-bas{position:relative;margin:0;padding:10px 0 14px 40px;font-size:15px;color:var(--doux)}.lien-bas:before{content:"";position:absolute;left:20px;top:0;bottom:4px;border-left:2px solid var(--violet)}.lien-bas:after{content:"";position:absolute;left:16px;bottom:3px;width:8px;height:8px;border:solid var(--violet);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.relais{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;line-height:1.4}.relais thead th{position:sticky;top:0;z-index:1;background:var(--papier);text-align:left;vertical-align:bottom;padding:8px 8px 8px 0;color:var(--doux);font-weight:650}
+.relais tbody th{text-align:left;padding:12px 0 2px;border-top:1px solid var(--ligne);font-size:16px}.relais td{vertical-align:top;padding:2px 8px 12px 0;overflow-wrap:break-word}.relais .vide{color:var(--doux)}
+@media(max-width:700px){.relais,.relais tbody,.relais tr,.relais tbody th,.relais td{display:block}.relais thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.relais td{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;padding:3px 0}.relais td:before{content:attr(data-n);color:var(--doux)}.relais .vide{display:none}.relais tbody{padding-bottom:12px}}
+.rates .lien{padding:8px 0}.note .lien{margin-right:0}

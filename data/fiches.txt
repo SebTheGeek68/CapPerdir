@@ -185,7 +185,7 @@
 # gouv | Gouvernance et partenaires
 ## L'organigramme
 - Ministre, recteur de région académique (18), recteur d'académie (30), DASEN, chef d'établissement.
-- DGESCO : pédagogie. DEPP : statistiques. IGÉSR : inspection. IH2EF : cadres.
+- DGESCO : pédagogie. DEPP : statistiques. IGÉSR : inspection. IH2EF : cadres. Le détail est dans la fiche « Structures du ministère et des académies ».
 ## Les collectivités
 - Commune : écoles. Département : collèges. Région : lycées.
 ## Les partenaires par thème
@@ -284,3 +284,44 @@
 - **DUERP** : évaluation des risques professionnels, mise à jour chaque année. **DTA** : dossier amiante, établi par le propriétaire. **PPMS** : plan de mise en sûreté.
 ## Dans la copie
 - Un registre est un outil de pilotage : il garde la trace, prouve la diligence du chef d'établissement et nourrit le diagnostic.
+
+# structures | Structures du ministère et des académies
+## Au ministère
+- **DGESCO** : direction générale de l'enseignement scolaire. Elle écrit la politique éducative, suit les programmes budgétaires et répartit les moyens entre les académies.
+- **Secrétariat général** : il regroupe les directions qui font fonctionner le ministère.
+- **DGRH** : ressources humaines. **Direction de l'encadrement** : cadres, dont les personnels de direction. **DAF** : finances. **DAJ** : affaires juridiques.
+- **DEPP** : statistiques et évaluation. **DNE** : numérique, partagée entre le secrétariat général et la DGESCO. **DREIC** : Europe et international. **DELCOM** : communication.
+- **Délégation à l'aménagement du territoire et à l'anticipation** : créée fin 2026, elle aide à anticiper la baisse du nombre d'élèves.
+- Pour les autres ministres : **DJEPVA** (jeunesse, éducation populaire, vie associative), **direction des sports**, **DGESup** (enseignement supérieur, DGESIP jusqu'en novembre 2026), **DGRI** (recherche et innovation).
+## À côté des directions
+- **IGÉSR** : inspection générale de l'éducation, du sport et de la recherche. Elle inspecte, contrôle, évalue et conseille, pour plusieurs ministres.
+- **CEE** : conseil d'évaluation de l'école. **CSP** : conseil supérieur des programmes. **CSEN** : conseil scientifique.
+- **Médiateur** de l'éducation nationale et de l'enseignement supérieur : il traite les litiges. Chaque académie a aussi ses médiateurs.
+- Établissements et services nationaux : **IH2EF** (formation des cadres), **Réseau Canopé** (ressources et formation), **CNED** (enseignement à distance), **ONISEP** (information sur les métiers).
+## Dans la région académique
+- **DRAIO** : information, orientation, lutte contre le décrochage. **DRANE** : numérique éducatif. **DRAREIC** : relations européennes et internationales.
+- **DRAFPIC** : formation professionnelle initiale et continue. Dans le Grand Est, elle s'appelle **DRAFPICA**, avec le A d'apprentissage.
+- **DRAJES** : jeunesse, engagement et sports. Elle dépend du recteur de région, et travaille aussi pour le préfet de région.
+- **DRARI** : recherche et innovation. **DRASI** : systèmes d'information. S'y ajoutent les achats et l'immobilier.
+- Services partagés entre académies, dans le Grand Est : **SIAC** (concours), **SIAS** (statistiques), **SIAAJ** (affaires juridiques).
+## Au rectorat
+- **EAFC** : formation continue des personnels. **CARDIE** : innovation. **DAAC** : arts et culture. **CASNAV** : élèves allophones et enfants du voyage. **EMS** : équipe mobile de sécurité.
+- **IA-IPR** et **IEN** du second degré : ils évaluent et accompagnent les enseignants. Les conseillers techniques du recteur couvrent la vie scolaire, la santé et le social.
+## Dans le département
+- **DSDEN** : les services dirigés par le **DASEN**. Ils suivent les écoles, les collèges et l'affectation des élèves. Le **SDJES** s'occupe de la jeunesse et des sports.
+- **IEN-IO** : il conseille le DASEN et anime les **CIO**. **Pôle santé, bien-être et protection de l'enfance** : service social, psychologue, infirmier et médecin, sous le pilotage du DASEN.
+## Cinq pièges
+- Le DRAIO n'est pas le chef des IEN-IO : ils travaillent ensemble, mais les IEN-IO et les CIO relèvent du département.
+- Le recteur de région académique a autorité sur les autres recteurs de sa région. Avant 2020, il ne faisait que coordonner.
+- Un inspecteur de l'académie dépend du recteur, pas de l'IGÉSR.
+- Certains domaines n'ont pas de délégation régionale : culture, innovation, formation des personnels. Le relais est alors au rectorat.
+- Un même sigle peut désigner le service et la personne qui le dirige : « la DRAIO » et « le DRAIO ».
+## Dans la copie
+- Cite le relais le plus proche de ton action, puis dis ce que tu lui demandes : « avec l'appui de l'IEN-IO » vaut mieux qu'une liste de sigles.
+## Sources et points non confirmés
+- Ministère : [organigramme de décembre 2026](https://www.education.gouv.fr/organigramme-de-l-administration-centrale-7475). Région : [Grand Est](https://www.ac-nancy-metz.fr/la-region-academique-grand-est-121460), [organisation des services régionaux](https://www.education.gouv.fr/bo/21/Hebdo29/MENG2119803C.htm).
+- Académie et département : [rectorat de Strasbourg, rentrée 2026](https://www.ac-strasbourg.fr/media/26497/download), [services du Bas-Rhin, septembre 2026](https://www.ac-strasbourg.fr/media/25111/download), [rôle du directeur académique](https://www.education.gouv.fr/etre-directeur-academique-des-services-de-l-education-nationale-dasen-6917).
+- Orientation : [rapport de l'inspection générale, juin 2026](https://www.education.gouv.fr/sites/default/files/document/les-services-de-l-orientation-en-r-gion-acad-mique-r-le-et-positionnement-des-ien-io-et-des-psyen-organisation-et-fonctionnement-des-cio-520015.pdf). International : [circulaire d'août 2026](https://www.education.gouv.fr/bo/2026/Hebdo31/MENC2621336C).
+- Établissement : [référent numérique](https://www.education.gouv.fr/referente-pour-les-ressources-et-usages-pedagogiques-numeriques-rrupn-416448), [référent culture](https://www.education.gouv.fr/referente-culture-416094), [harcèlement](https://www.education.gouv.fr/coordonnateur-coordonnatrice-harcelement-416459), [bureau des entreprises](https://www.education.gouv.fr/etre-responsable-du-bureau-des-entreprises-416712), [service civique](https://eduscol.education.gouv.fr/5046/le-service-civique-dans-l-education-nationale).
+- Santé : [pôle départemental](https://eduscol.education.gouv.fr/4965/la-protection-de-l-enfance-et-l-ecole). École inclusive : [circulaire de 2015 sur les unités localisées](https://www.education.gouv.fr/bo/15/Hebdo31/MENE1504950C.htm). Évaluation : [cadre de février 2026](https://www.education.gouv.fr/sites/default/files/document/cadre-de-l-valuation-des-tablissements-du-second-degr--480878.pdf).
+- **Non confirmé** : le détail des services du Haut-Rhin, et l'absence de relais là où le tableau montre un tiret. Les articles du code de l'éducation n'ont pas pu être relus sur Légifrance.
