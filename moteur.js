@@ -73,32 +73,33 @@ function lireSigles(texte) {
   });
 }
 
-/* Lois : date, nom, contenu. Un élément est donné, les deux autres sont à retrouver, chacun dans sa rubrique. */
+/* Lois : année, nom, contenu. Seule l'année est demandée ; la date exacte reste dans la source. Un élément est donné, les deux autres sont à retrouver, chacun dans sa rubrique. */
 const dateLongue = iso => { const [a, m, j] = iso.split('-').map(Number); return (j === 1 ? '1er' : j) + ' ' + 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split(' ')[m - 1] + ' ' + a; };
 function lireLois(texte) {
   return texte.split('\n').filter(l => l && l[0] !== '#').map(l => {
     const [iso, nom, contenu, num, niv, theme, note] = l.split(' | ');
-    return { iso, date: dateLongue(iso), nom, contenu, num: num === '-' ? '' : num, niv: +niv, theme, note };
+    return { iso, date: dateLongue(iso), annee: iso.slice(0, 4), nom, contenu, num: num === '-' ? '' : num, niv: +niv, theme, note };
   }).sort((a, b) => a.iso < b.iso ? -1 : 1);
 }
-const RUBRIQUES = { date: 'Date', nom: 'Nom', contenu: 'Contenu principal' };
+const RUBRIQUES = { annee: 'Année', nom: 'Nom', contenu: 'Contenu principal' };
 function questionsLois(lois) {
   const temps = x => enDate(x.iso).getTime(), out = [];
   for (const x of lois) {
-    // Leurres : deux textes de la même époque, puis un texte du même thème.
-    const reste = lois.filter(y => y !== x).sort((a, b) => Math.abs(temps(a) - temps(x)) - Math.abs(temps(b) - temps(x)));
-    const leurres = reste.slice(0, 2), parent = reste.slice(2).find(y => y.theme === x.theme) || reste[2];
+    // Leurres : deux textes de la même époque, puis un texte du même thème. Toujours quatre années différentes, sinon deux réponses seraient justes.
+    const reste = lois.filter(y => y.annee !== x.annee).sort((a, b) => Math.abs(temps(a) - temps(x)) - Math.abs(temps(b) - temps(x)));
+    const leurres = [reste[0], reste.find(y => y.annee !== reste[0].annee)];
+    const libres = reste.filter(y => leurres.every(z => z.annee !== y.annee)), parent = libres.find(y => y.theme === x.theme) || libres[0];
     const choix = lois.filter(y => y === x || y === parent || leurres.includes(y));
-    const exp = `${x.nom}, ${x.date}${x.num ? ` (n° ${x.num})` : ''} : ${x.contenu[0].toLowerCase() + x.contenu.slice(1)}. ${x.note}`;
+    const exp = `${x.nom}, ${x.annee}${x.num ? ` (n° ${x.num})` : ''} : ${x.contenu[0].toLowerCase() + x.contenu.slice(1)}. ${x.note}`;
     const src = x.num ? `${x.nom.startsWith('Ordonnance') ? 'Ordonnance' : 'Loi'} n° ${x.num} du ${x.date}` : `${x.nom}, ${x.date}`;
     const poser = (sens, niv, q) => {
       const r = Object.keys(RUBRIQUES).filter(k => k !== sens);
-      out.push({ id: 'L' + sens[0] + x.iso, cat: 'lois', serie: 'reperes', niv, type: 'assoc', q, exp, src, url: x.num ? 'https://www.legifrance.gouv.fr/search/all?tab_selection=all&searchField=ALL&query=' + x.num : '',
+      out.push({ id: 'L' + (sens === 'annee' ? 'd' : sens[0]) + x.iso, cat: 'lois', serie: 'reperes', niv, type: 'assoc', q, exp, src, url: x.num ? 'https://www.legifrance.gouv.fr/search/all?tab_selection=all&searchField=ALL&query=' + x.num : '',
         paires: r.map(k => [RUBRIQUES[k], x[k]]), groupes: Object.fromEntries(r.map(k => [RUBRIQUES[k], choix.map(y => y[k])])) });
     };
     poser('contenu', x.niv, `Quel texte correspond à ce contenu : « ${x.contenu} » ?`);
-    poser('nom', x.niv, `${x.nom} : de quand date ce texte, et que prévoit-il ?`);
-    poser('date', Math.min(3, x.niv + 1), `${x.date} : quel texte est adopté, et que prévoit-il ?`);
+    poser('nom', x.niv, `${x.nom} : de quelle année date ce texte, et que prévoit-il ?`);
+    poser('annee', Math.min(3, x.niv + 1), `${x.annee} : lequel de ces textes est adopté, et que prévoit-il ?`);
   }
   return out;
 }
@@ -334,7 +335,7 @@ const T = (cat, n) => ({ id: 't-' + cat, type: 'theme', cat, n, titre: CATS[cat]
 const F = cat => ({ id: 'f-' + cat, type: 'fiche', cat, n: 1, titre: 'Lire la fiche : ' + CATS[cat][0] });
 const REV = n => ({ id: 'rev', type: 'revoir', n, titre: 'Révisions du jour' });
 const SIG = n => ({ id: 'sig', type: 'theme', cat: 'sigles', n, titre: 'Sigles et acronymes' });
-const LOIS = n => ({ id: 'reperes', type: 'theme', cat: 'lois', serie: 'reperes', n, titre: 'Lois : date, nom, contenu' });
+const LOIS = n => ({ id: 'reperes', type: 'theme', cat: 'lois', serie: 'reperes', n, titre: 'Lois : année, nom, contenu' });
 const MIX = n => ({ id: 'mix', type: 'mix', n, titre: 'Mélange, tous domaines' });
 const ERR = n => ({ id: 'err', type: 'erreurs', n, titre: 'Reprendre mes erreurs' });
 const PROGRAMME = {

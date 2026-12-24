@@ -57,6 +57,7 @@ async function demander(consigne, message, { web = false, modele = 'claude-opus-
 
 const ROLE = `Tu prépares un candidat à l'écrit du concours interne de personnel de direction (CRPD), le 13 janvier 2027 : une note de synthèse de 5 heures suivie de pistes d'action concrètes. Il est faisant fonction de principal adjoint en collège depuis deux mois et maîtrise la méthode. Il révise ses connaissances du système éducatif, à la rentrée 2026-2027.
 Exactitude avant tout : appuie-toi sur les textes en vigueur. Si tu n'es pas certain d'un chiffre, d'un délai ou d'un article, ne l'utilise pas. Distingue ce qui est en vigueur, annoncé ou en débat. Reste neutre sur les débats politiques.
+Dans une question ou une proposition de réponse, désigne un texte par son nom et son année, et n'interroge jamais sur le jour ou le mois de son adoption. La date complète a sa place dans la source.
 Écris en français clair, tutoie le candidat, phrases courtes, sigles développés à la première occurrence.`;
 
 function verifierQuestions(brut, cat) {

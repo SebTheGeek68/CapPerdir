@@ -326,7 +326,7 @@ F
 > La loi d'orientation du 23 avril 2005 crée le socle, les PPRE et le conseil pédagogique. La loi de 2013 rénovera le socle « de connaissances, de compétences et de culture ».
 
 @lois 1 | Loi n° 2005-102 du 11 février 2005
-? Quel est l'apport central de la loi du 11 février 2005 ?
+? Quel est l'apport central de la loi de 2005 sur le handicap ?
 + Le droit à la scolarisation en milieu ordinaire, dans l'établissement de référence
 - La création des SEGPA, pour les élèves en grande difficulté scolaire durable
 - L'interdiction des signes religieux ostensibles dans les écoles publiques
@@ -362,7 +362,7 @@ F
 + Dans le code général de la fonction publique
 - Dans le code de l'éducation, livre IV
 - Dans le code du travail
-- Dans la loi du 13 juillet 1983, inchangée
+- Dans la loi de 1983, inchangée
 > Point à corriger dans beaucoup de fiches, dont les tiennes : la loi de 1983 est codifiée depuis le 1er mars 2022. Cite « le CGFP, issu de la loi Le Pors » dans ta copie.
 
 @lois 2 | CGFP, articles L121-1 à L121-10
@@ -375,11 +375,11 @@ F
 > Secret : informations sur les personnes, sanction pénale. Discrétion : faits de service, sanction disciplinaire. L'obligation de réserve, elle, vient de la jurisprudence.
 
 @lois 2 | Loi n° 85-97 du 25 janvier 1985 ; décret n° 85-924 du 30 août 1985 ; code de l'éducation L421-1
-? Quel texte de 1985 fixe l'organisation des EPLE, aujourd'hui codifié ?
-+ Le décret du 30 août 1985
-- La loi du 10 juillet 1989
-- L'ordonnance du 6 janvier 1959
-- La circulaire du 23 mai 1997
+? Quel texte fixe l'organisation des EPLE, aujourd'hui codifié ?
++ Le décret de 1985
+- La loi de 1989
+- L'ordonnance de 1959
+- La circulaire de 1997
 > L'EPLE naît des lois de décentralisation (1983-1985). Le décret n° 85-924 est codifié dans la partie réglementaire, livre IV (R421-1 et suivants).
 
 @lois 2 | Code de l'éducation L401-1
@@ -431,7 +431,7 @@ F
 > L'État garde l'affectation et la définition de la politique d'orientation. La région organise l'information sur les métiers et les formations. Conséquence en établissement : le partenariat région-État devient incontournable.
 
 @lois 2 | Loi n° 2021-1109 du 24 août 2021
-? Que prévoit la loi du 24 août 2021 confortant le respect des principes de la République ?
+? Que prévoit la loi de 2021 confortant le respect des principes de la République ?
 + L'autorisation préalable pour l'instruction en famille
 + La désignation de référents laïcité dans les administrations
 - L'interdiction du voile pour les parents accompagnateurs
@@ -439,7 +439,7 @@ F
 > L'instruction en famille passe d'un régime de déclaration à un régime d'autorisation, accordée pour des motifs limités (santé, sport ou arts, itinérance, situation propre à l'enfant).
 
 @lois 2 | Loi n° 2022-299 du 2 mars 2022 ; code de l'éducation L111-6
-? Que crée la loi du 2 mars 2022 visant à combattre le harcèlement scolaire ?
+? Que crée la loi de 2022 visant à combattre le harcèlement scolaire ?
 + Un délit de harcèlement scolaire
 - Le programme pHARe
 - Le numéro 3018
@@ -455,7 +455,7 @@ F
 > L'autorité est limitée aux missions relevant de la collectivité (restauration, entretien, hébergement…). L'adjoint gestionnaire reste un agent de l'État, sous l'autorité hiérarchique du chef d'établissement.
 
 @lois 2 | Loi n° 2026-813 du 24 août 2026
-? Quel est l'effet de la loi du 24 août 2026 dans les établissements ?
+? Quel est l'effet de la loi de 2026 sur la protection des mineurs en ligne dans les établissements ?
 + L'interdiction d'utiliser le téléphone portable est étendue aux lycées
 - L'accès aux réseaux sociaux est interdit avant 15 ans
 - La simple détention d'un téléphone est interdite au collège

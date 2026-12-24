@@ -358,10 +358,10 @@ F
 
 @climat 1 | Téléphone portable
 ? Au collège, l'interdiction du téléphone portable découle…
-+ de la loi du 3 août 2018
++ de la loi de 2018
 - d'une circulaire de 2025
 - du seul règlement intérieur
-- de la loi du 26 juillet 2019
+- de la loi de 2019
 > L511-5. « Portable en pause » ajoute une mise à l'écart physique de l'appareil. Des exceptions existent : usage pédagogique, élève handicapé ou malade. Le lycée est concerné depuis la loi du 24 août 2026.
 
 @climat 3 | Mini-cas

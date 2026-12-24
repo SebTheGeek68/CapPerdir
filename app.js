@@ -120,7 +120,7 @@ function prochaine() {
   if (q.type === 'ordre' && s.options.join() === q.ordre.join()) s.options.push(s.options.shift());
   if (q.type === 'assoc') { s.gauche = q.groupes ? q.paires.map(p => p[0]) : melange(q.paires.map(p => p[0])); s.choix = Object.fromEntries(s.gauche.map(g => [g, ''])); }
   // Les dates restent dans l'ordre chronologique, plus facile à parcourir.
-  s.groupes = q.groupes ? s.gauche.flatMap(g => (g === 'Date' ? q.groupes[g] : melange(q.groupes[g])).map(o => [g, o])) : null;
+  s.groupes = q.groupes ? s.gauche.flatMap(g => (g === 'Année' ? q.groupes[g] : melange(q.groupes[g])).map(o => [g, o])) : null;
   vueQuestion(); scrollTo(0, 0);
 }
 const CONSIGNE = { qcm: '<b>Une seule</b> bonne réponse', multi: '<b>Plusieurs</b> bonnes réponses : coche-les toutes', vf: 'Vrai ou faux', ordre: 'Touche les étapes dans l’ordre', assoc: 'Associe chaque élément' };
@@ -461,8 +461,8 @@ function vueEntrainement() {
     <label>Niveau<select id="niv">${['Automatique', 'Bases', 'Maîtrise', 'Expert'].map((t, i) => `<option value="${i}"${i === filtre.niveau ? ' selected' : ''}>${t}</option>`).join('')}</select></label>
   </div>
   <button class="principal" id="go">Lancer la séance</button>
-  <h2>Lois : date, nom, contenu</h2>
-  <p>On te donne une date, un nom ou un contenu. À toi de retrouver les deux autres.</p>
+  <h2>Lois : année, nom, contenu</h2>
+  <p>On te donne une année, un nom ou un contenu. À toi de retrouver les deux autres.</p>
   <p><button class="secondaire" id="reperes">S’entraîner sur 15 repères</button></p>
   <h2>Nouvelles questions avec Claude</h2>
   <p>Claude écrit des questions inédites à partir de ta fiche, de tes erreurs et, si tu le veux, d’une recherche sur les sites officiels. Elles rejoignent ta banque.</p>
@@ -485,7 +485,7 @@ function vueEntrainement() {
   const d = $('#gdel'); if (d) d.onclick = () => { if (d.dataset.sur) { const ids = new Set(etat.ia.map(q => q.id)); etat.ia = []; for (const i of ids) delete etat.q[i]; reunir(); enregistrer(); vueEntrainement(); } else { d.dataset.sur = 1; d.textContent = 'Confirmer la suppression'; } };
 }
 
-const lancerReperes = () => demarrer({ titre: 'Lois : date, nom, contenu', liste: choisir(etat, banque, { cats: ['lois'], serie: 'reperes', n: 15 }) });
+const lancerReperes = () => demarrer({ titre: 'Lois : année, nom, contenu', liste: choisir(etat, banque, { cats: ['lois'], serie: 'reperes', n: 15 }) });
 
 async function generer(cat, n, precision, web) {
   const z = $('#getat');
@@ -511,8 +511,8 @@ function vueFiches(cat) {
   if (f) {
     app.innerHTML = `<p class="retour"><a href="#fiches">Toutes les fiches</a></p><article class="fiche"><h1 class="titre-page">${esc(f.titre)}</h1>
     ${f.sections.map(s => `<section><h2>${esc(s.titre)}</h2><ul>${s.points.map(p => `<li>${sigler(gras(p))}</li>`).join('')}</ul></section>`).join('')}
-    ${cat === 'lois' ? `<section><h2>Toutes les lois à situer</h2><dl class="frise">${lois.map(x => `<div><dt>${esc(x.date)}</dt><dd><b>${esc(x.nom)}</b> ${sigler(esc(x.contenu))}</dd></div>`).join('')}</dl></section>` : ''}</article>
-    <div class="actions"><button class="principal" id="q">M’interroger sur cette fiche</button>${cat === 'lois' ? '<button class="secondaire" id="reperes">Date, nom, contenu : 15 repères</button>' : ''}<button class="secondaire" id="demande">Poser une question à Claude</button><a class="secondaire" href="#jour">Revenir au programme</a></div><div id="dialogue"></div>`;
+    ${cat === 'lois' ? `<section><h2>Toutes les lois à situer</h2><dl class="frise">${lois.map(x => `<div><dt>${esc(x.annee)}</dt><dd><b>${esc(x.nom)}</b> ${sigler(esc(x.contenu))}</dd></div>`).join('')}</dl></section>` : ''}</article>
+    <div class="actions"><button class="principal" id="q">M’interroger sur cette fiche</button>${cat === 'lois' ? '<button class="secondaire" id="reperes">Année, nom, contenu : 15 repères</button>' : ''}<button class="secondaire" id="demande">Poser une question à Claude</button><a class="secondaire" href="#jour">Revenir au programme</a></div><div id="dialogue"></div>`;
     brancherDialogue($('#demande'), $('#dialogue'), () => contexteFiche(f));
     if (cat === 'lois') $('#reperes').onclick = lancerReperes;
     $('#q').onclick = () => demarrer({ titre: f.titre, liste: choisir(etat, banque, { cats: [cat], n: 15 }) });
